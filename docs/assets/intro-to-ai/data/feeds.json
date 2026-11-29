@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:06:52.425492+00:00",
+  "generatedAt": "2026-11-29T19:04:39.118500+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+          "date": "Sun, 29 Nov 2026 18:23:27 +0000"
+        },
+        {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
           "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
           "date": "Sat, 28 Nov 2026 12:00:20 +0000"
@@ -412,11 +417,6 @@
           "title": "Books, bikes, and The Burbs: These are Ars staff\u2019s holiday gift picks for 2026",
           "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
           "date": "Fri, 27 Nov 2026 11:30:04 +0000"
-        },
-        {
-          "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-          "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
-          "date": "Fri, 27 Nov 2026 08:00:53 +0000"
         }
       ],
       "error": null
