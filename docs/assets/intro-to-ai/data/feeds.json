@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:05:42.788843+00:00",
+  "generatedAt": "2026-11-29T15:05:03.209445+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,11 @@
           "date": "Sat, 28 Nov 2026 18:37:22 GMT"
         },
         {
+          "title": "This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+          "link": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+          "date": "Sun, 29 Nov 2026 15:00:11 GMT"
+        },
+        {
           "title": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
           "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
           "date": "Sun, 29 Nov 2026 13:00:11 GMT"
@@ -482,11 +487,6 @@
           "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
           "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
           "date": "Sun, 29 Nov 2026 06:00:03 GMT"
-        },
-        {
-          "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-          "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-          "date": "Sat, 28 Nov 2026 17:09:41 GMT"
         }
       ],
       "error": null
