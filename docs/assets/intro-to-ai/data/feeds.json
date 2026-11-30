@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:06:58.886265+00:00",
+  "generatedAt": "2026-11-30T11:06:15.319368+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -328,34 +328,8 @@
     {
       "name": "Analytics India Magazine",
       "url": "https://analyticsindiamag.com/feed/",
-      "items": [
-        {
-          "title": "Kroger Begins Layoffs in US, Builds Bengaluru Centre to Consolidate Corporate Work",
-          "link": "https://analyticsindiamag.com/ai-news/how-india-fits-into-krogers-restructuring-with-3000-us-jobs-in-the-balance",
-          "date": "Mon, 30 Nov 2026 08:48:06 GMT"
-        },
-        {
-          "title": "Astrobase Raises $75 Million in Series A Funding Led by Peak XV",
-          "link": "https://analyticsindiamag.com/ai-news/astrobase-raises-75-million-in-series-a-funding-led-by-peak-xv",
-          "date": "Mon, 30 Nov 2026 06:31:30 GMT"
-        },
-        {
-          "title": "How Agentic AI is Changing the Way Data Centres Work",
-          "link": "https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work",
-          "date": "Mon, 30 Nov 2026 06:24:43 GMT"
-        },
-        {
-          "title": "Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback",
-          "link": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
-          "date": "Mon, 30 Nov 2026 04:37:39 GMT"
-        },
-        {
-          "title": "Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group",
-          "link": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
-          "date": "Mon, 30 Nov 2026 04:26:19 GMT"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "<unknown>:2:0: syntax error"
     },
     {
       "name": "Hugging Face Blog",
