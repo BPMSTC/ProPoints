@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:07:04.555715+00:00",
+  "generatedAt": "2026-11-30T17:05:39.124028+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,21 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
+          "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "date": "Mon, 30 Nov 2026 17:00:00 +0000"
+        },
+        {
+          "title": "Google backtracks on controversial AI training policy",
+          "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "date": "Mon, 30 Nov 2026 16:44:41 +0000"
+        },
+        {
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "date": "Mon, 30 Nov 2026 16:15:45 +0000"
+        },
+        {
           "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
           "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
           "date": "Mon, 30 Nov 2026 15:59:45 +0000"
@@ -116,21 +131,6 @@
           "title": "Taiwan\u2019s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
           "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
           "date": "Mon, 30 Nov 2026 15:45:19 +0000"
-        },
-        {
-          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-          "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-          "date": "Mon, 30 Nov 2026 15:05:53 +0000"
-        },
-        {
-          "title": "This startup uses AI to predict building and bridge collapses from space",
-          "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-          "date": "Mon, 30 Nov 2026 14:23:06 +0000"
-        },
-        {
-          "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-          "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-          "date": "Mon, 30 Nov 2026 14:11:43 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,8 +254,8 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
-          "title": "AWS introduces AI-native office suite and Kiro integration for Amazon Quick",
-          "link": "https://siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-amazon-quick/",
+          "title": "AWS introduces AI-native office suite and Kiro integration for Quick",
+          "link": "https://siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-quick/",
           "date": "Mon, 30 Nov 2026 16:05:02 +0000"
         },
         {
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "link": "https://huggingface.co/blog/allenai/olmicro",
+          "date": "Mon, 30 Nov 2026 16:17:39 GMT"
+        },
+        {
           "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
           "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
           "date": "Mon, 30 Nov 2026 15:10:01 GMT"
@@ -380,11 +385,6 @@
           "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
           "link": "https://huggingface.co/blog/video-trainium3",
           "date": "Fri, 27 Nov 2026 00:00:00 GMT"
-        },
-        {
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "date": "Thu, 26 Nov 2026 11:37:17 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,11 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+          "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+          "date": "Mon, 30 Nov 2026 16:31:39 +0000"
+        },
         {
           "title": "OpenAI says Apple is trying to crush its hardware ambitions",
           "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
@@ -412,11 +417,6 @@
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
           "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
           "date": "Sat, 28 Nov 2026 12:00:20 +0000"
-        },
-        {
-          "title": "The best Black Friday deals Ars could find",
-          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-          "date": "Fri, 27 Nov 2026 17:05:37 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Mon, 30 Nov 2026 15:45:27 GMT"
         },
         {
+          "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+          "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+          "date": "Mon, 30 Nov 2026 16:26:09 GMT"
+        },
+        {
           "title": "In the west, people think AI will destroy the world. In China, they see it very differently | Lavender Au",
           "link": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
           "date": "Mon, 30 Nov 2026 12:23:38 GMT"
@@ -482,11 +487,6 @@
           "title": "Blanchett, Winslet and McKellen call for action against \u2018malicious\u2019 AI deepfakes",
           "link": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
           "date": "Mon, 30 Nov 2026 08:00:33 GMT"
-        },
-        {
-          "title": "Hear the eerily human AI bots cold calling Australians about their super",
-          "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
-          "date": "Mon, 30 Nov 2026 06:00:30 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Rumors of an Apocalyptic Cryptography Vulnerability at a Top AI Lab Gain Traction as German Cybersecurity Agency Warns RSA May Have Been Cracked",
+          "link": "https://futurism.com/future-society/rumors-cryptography-vulnerability-ai-lab-rsa",
+          "date": "Mon, 30 Nov 2026 11:16:38 -0500"
+        },
+        {
           "title": "North Korea Deploys Its Own AI Chatbot, and We Are Terrified for Whoever Is Responsible for It Not Saying Anything Bad About Kim Jong Un",
           "link": "https://futurism.com/artificial-intelligence/north-korea-chatbot-fountain-of-wisdom",
           "date": "Sat, 28 Nov 2026 13:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Meta\u2019s Content Moderation Said to Be Severely Broken After Moving to Human Reviewers to AI",
           "link": "https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai",
           "date": "Fri, 27 Nov 2026 14:51:00 -0500"
-        },
-        {
-          "title": "Top Treasury Official Is Too Busy Vibe Coding a Crappy Video Game Clone Instead of Addressing a Historic Hack",
-          "link": "https://futurism.com/artificial-intelligence/top-treasury-official-vibe-coding-hack",
-          "date": "Fri, 27 Nov 2026 12:50:00 -0500"
         }
       ],
       "error": null
