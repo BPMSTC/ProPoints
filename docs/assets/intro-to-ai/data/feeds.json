@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-11-30T17:05:39.124028+00:00",
+  "generatedAt": "2026-11-30T18:07:50.488544+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
+          "link": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+          "date": "Mon, 30 Nov 2026 17:30:00 GMT"
+        },
+        {
+          "title": "Waymo Is Trying To Find Whoever Left a Loaded Gun in One of Its Cars",
+          "link": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/",
+          "date": "Mon, 30 Nov 2026 17:20:06 GMT"
+        },
         {
           "title": "SUPPORT CYBER JOURNALISM",
           "link": "https://www.404media.co/support-cyber-journalism/",
@@ -19,16 +29,6 @@
           "title": "Scientists Discovered a Mysterious Lost Human Species",
           "link": "https://www.404media.co/scientists-discovered-a-mysterious-lost-human-species/",
           "date": "Sat, 28 Nov 2026 13:00:00 GMT"
-        },
-        {
-          "title": "Grand Thanksgiving Autumn",
-          "link": "https://www.404media.co/grand-thanksgiving-autumn/",
-          "date": "Thu, 26 Nov 2026 13:00:00 GMT"
-        },
-        {
-          "title": "Pass the Controller: How Single Console Households Split 'GTA VI'",
-          "link": "https://www.404media.co/gta-vi-sharing-playstation-console-accounts/",
-          "date": "Thu, 26 Nov 2026 12:00:00 GMT"
         }
       ],
       "error": null
@@ -128,7 +128,7 @@
           "date": "Mon, 30 Nov 2026 15:59:45 +0000"
         },
         {
-          "title": "Taiwan\u2019s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+          "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
           "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
           "date": "Mon, 30 Nov 2026 15:45:19 +0000"
         }
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+          "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+          "date": "Mon, 30 Nov 2026 17:39:34 +0000"
+        },
+        {
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "date": "Mon, 30 Nov 2026 17:22:08 +0000"
+        },
+        {
           "title": "F1 in Qatar: You can tell this track was made for motorbikes",
           "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
           "date": "Mon, 30 Nov 2026 16:31:39 +0000"
@@ -407,16 +417,6 @@
           "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
           "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
           "date": "Mon, 30 Nov 2026 12:00:18 +0000"
-        },
-        {
-          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-          "date": "Sun, 29 Nov 2026 18:23:27 +0000"
-        },
-        {
-          "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-          "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-          "date": "Sat, 28 Nov 2026 12:00:20 +0000"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+          "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "date": "Mon, 30 Nov 2026 18:02:03 +0000"
+        },
+        {
           "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived\u2014Sort Of",
           "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
           "date": "Mon, 30 Nov 2026 08:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
           "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
           "date": "Thu, 26 Nov 2026 10:51:27 +0000"
-        },
-        {
-          "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-          "link": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-          "date": "Wed, 25 Nov 2026 11:30:00 +0000"
         }
       ],
       "error": null
