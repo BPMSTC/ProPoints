@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:06:13.347519+00:00",
+  "generatedAt": "2026-11-30T23:05:45.856107+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "date": "Mon, 30 Nov 2026 22:15:02 GMT"
+        },
+        {
           "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
           "link": "https://huggingface.co/blog/allenai/olmicro",
           "date": "Mon, 30 Nov 2026 16:17:39 GMT"
@@ -380,11 +385,6 @@
           "title": "Edge AI in wonderland",
           "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
           "date": "Mon, 30 Nov 2026 11:16:32 GMT"
-        },
-        {
-          "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-          "link": "https://huggingface.co/blog/video-trainium3",
-          "date": "Fri, 27 Nov 2026 00:00:00 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,16 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+          "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+          "date": "Mon, 30 Nov 2026 22:19:21 +0000"
+        },
+        {
+          "title": "China\u2019s new export rules may block US access to robotics hardware",
+          "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+          "date": "Mon, 30 Nov 2026 22:07:30 +0000"
+        },
         {
           "title": "Apple launches its first (RED) products in three years",
           "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
@@ -407,16 +417,6 @@
           "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
           "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
           "date": "Mon, 30 Nov 2026 19:45:37 +0000"
-        },
-        {
-          "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-          "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-          "date": "Mon, 30 Nov 2026 19:38:05 +0000"
-        },
-        {
-          "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-          "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-          "date": "Mon, 30 Nov 2026 18:28:09 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
+          "link": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name",
+          "date": "Mon, 30 Nov 2026 18:01:00 -0500"
+        },
+        {
           "title": "Anthropic Stock Spiking as Rumors Fly That It\u2019s Discovered Something Earth-Shaking",
           "link": "https://futurism.com/artificial-intelligence/anthropic-stock-spiking-rumors-discovered-encryption",
           "date": "Mon, 30 Nov 2026 16:25:08 -0500"
@@ -546,11 +551,6 @@
           "title": "Rumors of an Apocalyptic Cryptography Vulnerability at a Top AI Lab Gain Traction as German Cybersecurity Agency Warns RSA May Have Been Cracked",
           "link": "https://futurism.com/future-society/rumors-cryptography-vulnerability-ai-lab-rsa",
           "date": "Mon, 30 Nov 2026 11:16:38 -0500"
-        },
-        {
-          "title": "North Korea Deploys Its Own AI Chatbot, and We Are Terrified for Whoever Is Responsible for It Not Saying Anything Bad About Kim Jong Un",
-          "link": "https://futurism.com/artificial-intelligence/north-korea-chatbot-fountain-of-wisdom",
-          "date": "Sat, 28 Nov 2026 13:50:00 -0500"
         }
       ],
       "error": null
