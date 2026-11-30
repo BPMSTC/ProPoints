@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:06:15.319368+00:00",
+  "generatedAt": "2026-11-30T12:09:19.088825+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
+          "link": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
+          "date": "Mon, 30 Nov 2026 12:00:29 +0000"
+        },
+        {
           "title": "Predictions 2027 and beyond: Amazon\u2019s Werner Vogels on the human advantage in AI",
           "link": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
           "date": "Sat, 28 Nov 2026 17:51:12 +0000"
@@ -272,11 +277,6 @@
           "title": "Report sheds light on China ties of some US-based Nvidia partners",
           "link": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
           "date": "Thu, 26 Nov 2026 21:13:23 +0000"
-        },
-        {
-          "title": "Your AI agents can be fully authorized and still do damage",
-          "link": "https://siliconangle.com/2026/11/25/your-ai-agents-can-be-fully-authorized-and-still-do-damage/",
-          "date": "Thu, 26 Nov 2026 02:52:26 +0000"
         }
       ],
       "error": null
@@ -328,13 +328,44 @@
     {
       "name": "Analytics India Magazine",
       "url": "https://analyticsindiamag.com/feed/",
-      "items": [],
-      "error": "<unknown>:2:0: syntax error"
+      "items": [
+        {
+          "title": "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale",
+          "link": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+          "date": "Mon, 30 Nov 2026 12:06:23 GMT"
+        },
+        {
+          "title": "Amazon Takes On Microsoft Office With New AI-Powered Workplace Apps",
+          "link": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps",
+          "date": "Mon, 30 Nov 2026 10:28:32 GMT"
+        },
+        {
+          "title": "Kroger Begins Layoffs in US, Builds Bengaluru Centre to Consolidate Corporate Work",
+          "link": "https://analyticsindiamag.com/ai-news/how-india-fits-into-krogers-restructuring-with-3000-us-jobs-in-the-balance",
+          "date": "Mon, 30 Nov 2026 08:48:06 GMT"
+        },
+        {
+          "title": "Astrobase Raises $75 Million in Series A Funding Led by Peak XV",
+          "link": "https://analyticsindiamag.com/ai-news/astrobase-raises-75-million-in-series-a-funding-led-by-peak-xv",
+          "date": "Mon, 30 Nov 2026 06:31:30 GMT"
+        },
+        {
+          "title": "How Agentic AI is Changing the Way Data Centres Work",
+          "link": "https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work",
+          "date": "Mon, 30 Nov 2026 06:24:43 GMT"
+        }
+      ],
+      "error": null
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
+        {
+          "title": "Edge AI in wonderland",
+          "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "date": "Mon, 30 Nov 2026 11:16:32 GMT"
+        },
         {
           "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
           "link": "https://huggingface.co/blog/video-trainium3",
@@ -354,11 +385,6 @@
           "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
           "link": "https://huggingface.co/blog/training-swarms",
           "date": "Thu, 26 Nov 2026 00:00:00 GMT"
-        },
-        {
-          "title": "Where scientists draw the line on AI agents",
-          "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-          "date": "Wed, 25 Nov 2026 18:52:55 GMT"
         }
       ],
       "error": null
@@ -367,6 +393,11 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+          "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+          "date": "Mon, 30 Nov 2026 12:00:18 +0000"
+        },
         {
           "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
           "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
@@ -386,11 +417,6 @@
           "title": "Intel faced a choice: Give Trump 10% or face the consequences",
           "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
           "date": "Fri, 27 Nov 2026 12:05:01 +0000"
-        },
-        {
-          "title": "Books, bikes, and The Burbs: These are Ars staff\u2019s holiday gift picks for 2026",
-          "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-          "date": "Fri, 27 Nov 2026 11:30:04 +0000"
         }
       ],
       "error": null
@@ -443,6 +469,11 @@
           "date": "Sun, 29 Nov 2026 17:59:01 GMT"
         },
         {
+          "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+          "link": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+          "date": "Mon, 30 Nov 2026 12:00:52 GMT"
+        },
+        {
           "title": "Blanchett, Winslet and McKellen call for action against \u2018malicious\u2019 AI deepfakes",
           "link": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
           "date": "Mon, 30 Nov 2026 08:00:33 GMT"
@@ -456,11 +487,6 @@
           "title": "This US small business hasn\u2019t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
           "link": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
           "date": "Sun, 29 Nov 2026 15:00:11 GMT"
-        },
-        {
-          "title": "I\u2019ve joined the Muse mafia: but Meta\u2019s new AI assistant is basically a protection racket | Emily Bell",
-          "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
-          "date": "Sun, 29 Nov 2026 13:00:11 GMT"
         }
       ],
       "error": null
