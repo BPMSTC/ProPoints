@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:07:52.871633+00:00",
+  "generatedAt": "2026-11-30T05:07:29.794589+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback",
+          "link": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
+          "date": "Mon, 30 Nov 2026 04:37:39 GMT"
+        },
+        {
+          "title": "Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group",
+          "link": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
+          "date": "Mon, 30 Nov 2026 04:26:19 GMT"
+        },
+        {
           "title": "More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester",
           "link": "https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester",
           "date": "Mon, 30 Nov 2026 03:25:00 GMT"
@@ -343,16 +353,6 @@
           "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
           "link": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
           "date": "Sat, 28 Nov 2026 09:17:12 GMT"
-        },
-        {
-          "title": "From Alibaba to BharatGen, 10 Small Language Models That Rivalled LLMs in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/from-alibaba-to-bharatgen-10-small-language-models-that-rivalled-llms-in-2026",
-          "date": "Fri, 27 Nov 2026 13:30:00 GMT"
-        },
-        {
-          "title": "Anthropic Ditches Python for Rust in Messages API, Cuts CPU Usage by 70% and Memory by Over 80%",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-ditches-python-for-rust-in-messages-api-cuts-cpu-usage-by-70-and-memory-by-over-80",
-          "date": "Fri, 27 Nov 2026 12:00:10 GMT"
         }
       ],
       "error": null
