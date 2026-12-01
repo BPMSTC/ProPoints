@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:22:21.340046+00:00",
+  "generatedAt": "2026-12-01T01:20:16.011099+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "IBM\u2019s watsonx Orchestrate and AWS aim to move AI agents from pilots into production",
+          "link": "https://siliconangle.com/2026/11/30/watsonx-orchestrate-ibm-s-four-pillar-ai-operating-model-awsreinvent/",
+          "date": "Tue, 01 Dec 2026 01:06:12 +0000"
+        },
+        {
           "title": "Demo isn\u2019t production: Why Elastic is moving to the center of the AI agent stack",
           "link": "https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/",
           "date": "Mon, 30 Nov 2026 23:30:03 +0000"
@@ -272,11 +277,6 @@
           "title": "AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents",
           "link": "https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/",
           "date": "Mon, 30 Nov 2026 20:43:08 +0000"
-        },
-        {
-          "title": "AWS and Salesforce bring trusted business data and AI agents together",
-          "link": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
-          "date": "Mon, 30 Nov 2026 17:00:03 +0000"
         }
       ],
       "error": null
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
+          "link": "https://theconversation.com/your-email-may-be-read-by-an-ai-agent-instead-of-a-human-should-you-write-for-the-machine-297829",
+          "date": "2026-12-01T00:45:24Z"
+        },
+        {
           "title": "Should Australia slow down the data centre boom to fight inflation?",
           "link": "https://theconversation.com/should-australia-slow-down-the-data-centre-boom-to-fight-inflation-297649",
           "date": "2026-11-30T19:09:09Z"
@@ -450,11 +455,6 @@
           "title": "AI could be used to write your child\u2019s report. Is this a problem?",
           "link": "https://theconversation.com/ai-could-be-used-to-write-your-childs-report-is-this-a-problem-297517",
           "date": "2026-11-26T19:15:26Z"
-        },
-        {
-          "title": "We built an AI you can dance with. It taught us about developing the technology responsibly",
-          "link": "https://theconversation.com/we-built-an-ai-you-can-dance-with-it-taught-us-about-developing-the-technology-responsibly-295348",
-          "date": "2026-11-26T19:15:14Z"
         }
       ],
       "error": null
