@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:05:45.856107+00:00",
+  "generatedAt": "2026-12-01T00:22:21.340046+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,16 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Demo isn\u2019t production: Why Elastic is moving to the center of the AI agent stack",
+          "link": "https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/",
+          "date": "Mon, 30 Nov 2026 23:30:03 +0000"
+        },
+        {
+          "title": "From copilots to autonomous agents: HPE and Deliverance AI build in governance",
+          "link": "https://siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum/",
+          "date": "Mon, 30 Nov 2026 23:16:58 +0000"
+        },
+        {
           "title": "Dario Amodei outlines AI policy suggestions, Anthropic\u2019s internal safety efforts",
           "link": "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
           "date": "Mon, 30 Nov 2026 21:28:11 +0000"
@@ -267,16 +277,6 @@
           "title": "AWS and Salesforce bring trusted business data and AI agents together",
           "link": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
           "date": "Mon, 30 Nov 2026 17:00:03 +0000"
-        },
-        {
-          "title": "AWS introduces AI-native office suite and Kiro integration for Quick",
-          "link": "https://siliconangle.com/2026/11/30/aws-introduces-ai-native-office-suite-and-kiro-integration-for-quick/",
-          "date": "Mon, 30 Nov 2026 16:05:02 +0000"
-        },
-        {
-          "title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
-          "link": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
-          "date": "Mon, 30 Nov 2026 12:00:29 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+          "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+          "date": "Mon, 30 Nov 2026 23:29:26 +0000"
+        },
+        {
           "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
           "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
           "date": "Mon, 30 Nov 2026 22:19:21 +0000"
@@ -412,11 +417,6 @@
           "title": "Amazon takes another shot at productivity software, this time with AI agents",
           "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
           "date": "Mon, 30 Nov 2026 20:13:36 +0000"
-        },
-        {
-          "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-          "date": "Mon, 30 Nov 2026 19:45:37 +0000"
         }
       ],
       "error": null
@@ -466,7 +466,12 @@
         {
           "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
           "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-          "date": "Mon, 30 Nov 2026 19:13:30 GMT"
+          "date": "Mon, 30 Nov 2026 23:48:14 GMT"
+        },
+        {
+          "title": "Anthropic says it has cracked form of advanced data protection encryption",
+          "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+          "date": "Tue, 01 Dec 2026 00:00:21 GMT"
         },
         {
           "title": "UK's Burnham confirms AI enabled hack on government - video",
@@ -482,11 +487,6 @@
           "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
           "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
           "date": "Mon, 30 Nov 2026 19:44:56 GMT"
-        },
-        {
-          "title": "Welcome to the liaison committee, home to Andy Burnham\u2019s cosy AI apocalypse | John Crace",
-          "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
-          "date": "Mon, 30 Nov 2026 19:12:22 GMT"
         }
       ],
       "error": null
