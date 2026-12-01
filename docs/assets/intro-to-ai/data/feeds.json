@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:08:58.504629+00:00",
+  "generatedAt": "2026-12-01T06:14:20.709313+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
+          "link": "https://analyticsindiamag.com/ai-news/apple-alleges-481-trade-secrets-stolen-names-openai-hardware-chief-in-filing",
+          "date": "Tue, 01 Dec 2026 06:08:15 GMT"
+        },
+        {
+          "title": "Anthropic Claude Finds Mathematical Weakness in 2 Post-Quantum Encryption Standards",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-claude-finds-mathematical-weakness-in-two-post-quantum-encryption-standards",
+          "date": "Tue, 01 Dec 2026 05:54:08 GMT"
+        },
+        {
+          "title": "SpaceX Rebrands Cursor as Grok Build",
+          "link": "https://analyticsindiamag.com/ai-news/goodbye-cursor-spacex-rebrands-ai-coding-tool-as-grok-build",
+          "date": "Tue, 01 Dec 2026 05:50:23 GMT"
+        },
+        {
+          "title": "[Webinar Alert] Inside Production Inference: The Engineering and Economics of Serving AI at Scale",
+          "link": "https://analyticsindiamag.com/ai-highlights/webinar-alert-inside-production-inference-the-engineering-and-economics-of-serving-ai-at-scale",
+          "date": "Tue, 01 Dec 2026 05:40:33 GMT"
+        },
+        {
           "title": "Where Builders Meet Agentic AI: What to Expect at the Intuit India AI Summit This December",
           "link": "https://analyticsindiamag.com/ai-highlights/where-builders-meet-agentic-ai-what-to-expect-at-the-intuit-india-ai-summit-this-december",
           "date": "Mon, 30 Nov 2026 14:15:12 GMT"
-        },
-        {
-          "title": "Prodapt Certified as Best Firm for Forward-Deployed Engineers",
-          "link": "https://analyticsindiamag.com/ai-news/prodapt-certified-as-best-firm-for-forward-deployed-engineers",
-          "date": "Mon, 30 Nov 2026 14:02:28 GMT"
-        },
-        {
-          "title": "Yubi Certified as Best Firm for Data Scientists",
-          "link": "https://analyticsindiamag.com/ai-highlights/yubi-certified-as-best-firm-for-data-scientists",
-          "date": "Mon, 30 Nov 2026 13:51:23 GMT"
-        },
-        {
-          "title": "\u200b\u200bAt 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale",
-          "link": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
-          "date": "Mon, 30 Nov 2026 12:06:23 GMT"
-        },
-        {
-          "title": "Amazon Takes On Microsoft Office With New AI-Powered Workplace Apps",
-          "link": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps",
-          "date": "Mon, 30 Nov 2026 10:28:32 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
-          "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-          "date": "Mon, 30 Nov 2026 23:48:14 GMT"
+          "title": "AI experts to be embedded around England to link up public services",
+          "link": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+          "date": "Tue, 01 Dec 2026 06:00:15 GMT"
         },
         {
           "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
@@ -484,9 +484,9 @@
           "date": "Tue, 01 Dec 2026 00:00:21 GMT"
         },
         {
-          "title": "UK's Burnham confirms AI enabled hack on government - video",
-          "link": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
-          "date": "Mon, 30 Nov 2026 20:42:21 GMT"
+          "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
+          "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+          "date": "Mon, 30 Nov 2026 23:48:14 GMT"
         }
       ],
       "error": null
