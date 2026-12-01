@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:13:01.735005+00:00",
+  "generatedAt": "2026-12-01T11:07:06.786566+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Gemini Neon Wins over Developers as Claude Comes Under Fire",
+          "link": "https://analyticsindiamag.com/ai-trends/gemini-neon-wins-over-developers-as-claude-comes-under-fire",
+          "date": "Tue, 01 Dec 2026 10:55:53 GMT"
+        },
+        {
+          "title": "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
+          "link": "https://analyticsindiamag.com/ai-news/canada-warns-of-cyber-threats-as-ai-linked-breach-hits-government-network",
+          "date": "Tue, 01 Dec 2026 10:31:39 GMT"
+        },
+        {
+          "title": "IN-SPACe, BISAG-N Expand Geospatial Tech Data Access to Startups",
+          "link": "https://analyticsindiamag.com/ai-news/in-space-bisag-n-partner-for-private-sector-participation-in-geospatial-technology",
+          "date": "Tue, 01 Dec 2026 10:17:14 GMT"
+        },
+        {
           "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
           "link": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
           "date": "Tue, 01 Dec 2026 10:06:42 GMT"
@@ -338,21 +353,6 @@
           "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
           "link": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
           "date": "Tue, 01 Dec 2026 09:58:01 GMT"
-        },
-        {
-          "title": "Birlasoft, PTC Expand Partnership With Focus on AI in Engineering, Manufacturing",
-          "link": "https://analyticsindiamag.com/ai-news/birlasoft-ptc-expand-partnership-with-focus-on-ai-in-engineering-manufacturing",
-          "date": "Tue, 01 Dec 2026 09:16:09 GMT"
-        },
-        {
-          "title": "After Year-Long Push, Soket AI Closes $27 Mn Seed Funding Round",
-          "link": "https://analyticsindiamag.com/ai-news/soket-ai-raises-6-million-in-equity-reaches-27-million-in-total-backing-as-it-unveils-eka-1",
-          "date": "Tue, 01 Dec 2026 09:13:42 GMT"
-        },
-        {
-          "title": "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
-          "link": "https://analyticsindiamag.com/ai-news/nvidia-creates-three-senior-security-roles",
-          "date": "Tue, 01 Dec 2026 09:05:11 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Tue, 01 Dec 2026 06:00:15 GMT"
         },
         {
+          "title": "California\u2019s consumer czar Rohit Chopra is coming for the chatbots",
+          "link": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+          "date": "Tue, 01 Dec 2026 11:00:51 GMT"
+        },
+        {
           "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
           "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
           "date": "Tue, 01 Dec 2026 03:19:08 GMT"
@@ -482,11 +487,6 @@
           "title": "Anthropic says it has cracked form of advanced data protection encryption",
           "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
           "date": "Tue, 01 Dec 2026 00:00:21 GMT"
-        },
-        {
-          "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
-          "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
-          "date": "Mon, 30 Nov 2026 23:48:14 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,16 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi\u2019s New Favorite Duo",
+          "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+          "date": "Tue, 01 Dec 2026 11:00:00 +0000"
+        },
+        {
+          "title": "The Inside Story of How \u2018Blade Runner 2099\u2019 Re-Creates One of Sci-Fi\u2019s Most Iconic Worlds",
+          "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+          "date": "Tue, 01 Dec 2026 11:00:00 +0000"
+        },
+        {
           "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
           "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
           "date": "Mon, 30 Nov 2026 18:02:03 +0000"
@@ -573,16 +583,6 @@
           "title": "\u2018Like Being Friends With Your Drug Dealer\u2019:    Inside AA for AI",
           "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
           "date": "Mon, 30 Nov 2026 07:00:00 +0000"
-        },
-        {
-          "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-          "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-          "date": "Fri, 27 Nov 2026 07:00:00 +0000"
-        },
-        {
-          "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-          "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-          "date": "Thu, 26 Nov 2026 10:51:27 +0000"
         }
       ],
       "error": null
