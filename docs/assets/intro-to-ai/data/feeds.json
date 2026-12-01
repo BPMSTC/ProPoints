@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-01T18:09:50.018096+00:00",
+  "generatedAt": "2026-12-01T19:06:28.196150+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Who asked for this?",
+          "link": "https://www.404media.co/who-asked-for-this/",
+          "date": "Tue, 01 Dec 2026 18:20:57 GMT"
+        },
         {
           "title": "We Are Living in a Golden Era of Stupid Tech Advertisements",
           "link": "https://www.404media.co/the-golden-era-of-bad-tech-ads/",
@@ -24,11 +29,6 @@
           "title": "SUPPORT CYBER JOURNALISM",
           "link": "https://www.404media.co/support-cyber-journalism/",
           "date": "Mon, 30 Nov 2026 15:49:03 GMT"
-        },
-        {
-          "title": "Support CYBER JOURNALISM With Our Cyber Monday Sale",
-          "link": "https://www.404media.co/support-cyber-journalism-with-our-cyber-monday-sale/",
-          "date": "Mon, 30 Nov 2026 14:28:00 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "date": "Tue, 01 Dec 2026 18:59:25 +0000"
+        },
+        {
           "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
           "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
           "date": "Tue, 01 Dec 2026 17:45:00 +0000"
@@ -126,11 +131,6 @@
           "title": "Huang defends China chip strategy, denies national security violations",
           "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
           "date": "Tue, 01 Dec 2026 15:10:22 +0000"
-        },
-        {
-          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-          "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-          "date": "Tue, 01 Dec 2026 14:00:00 +0000"
         }
       ],
       "error": null
@@ -254,6 +254,16 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "As AI attackers gain speed, the traditional patch cycle faces a new reality",
+          "link": "https://siliconangle.com/2026/12/01/vulnerability-management-must-shift-runtime-mitigation-awsreinvent/",
+          "date": "Tue, 01 Dec 2026 18:26:58 +0000"
+        },
+        {
+          "title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "link": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "date": "Tue, 01 Dec 2026 18:15:33 +0000"
+        },
+        {
           "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
           "link": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/",
           "date": "Tue, 01 Dec 2026 17:45:54 +0000"
@@ -267,16 +277,6 @@
           "title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
           "link": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
           "date": "Tue, 01 Dec 2026 16:22:37 +0000"
-        },
-        {
-          "title": "Startup altspark launches an affordable AI context layer for businesses without data teams",
-          "link": "https://siliconangle.com/2026/12/01/startup-altspark-launches-an-affordable-ai-context-layer-for-businesses-without-data-teams/",
-          "date": "Tue, 01 Dec 2026 14:56:15 +0000"
-        },
-        {
-          "title": "Netomi launches Agentic Digital Experience Studio to adapt websites to each customer",
-          "link": "https://siliconangle.com/2026/12/01/netomi-launches-agentic-digital-experience-studio-to-adapt-websites-to-each-customer/",
-          "date": "Tue, 01 Dec 2026 14:00:26 +0000"
         }
       ],
       "error": null
@@ -394,29 +394,29 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "December Android drop brings expanded theme colors, Family Link improvements, and more",
+          "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+          "date": "Tue, 01 Dec 2026 19:00:41 +0000"
+        },
+        {
+          "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+          "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+          "date": "Tue, 01 Dec 2026 18:40:54 +0000"
+        },
+        {
+          "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+          "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+          "date": "Tue, 01 Dec 2026 18:30:04 +0000"
+        },
+        {
+          "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+          "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+          "date": "Tue, 01 Dec 2026 18:07:21 +0000"
+        },
+        {
           "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
           "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
           "date": "Tue, 01 Dec 2026 17:32:56 +0000"
-        },
-        {
-          "title": "Is accountability coming for Trump administration's war on science?",
-          "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-          "date": "Tue, 01 Dec 2026 15:14:44 +0000"
-        },
-        {
-          "title": "Earth just spent a full week above 2\u00b0 C of warming for the first time",
-          "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
-          "date": "Tue, 01 Dec 2026 14:15:12 +0000"
-        },
-        {
-          "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-          "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-          "date": "Mon, 30 Nov 2026 23:29:26 +0000"
-        },
-        {
-          "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-          "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-          "date": "Mon, 30 Nov 2026 22:19:21 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Tue, 01 Dec 2026 18:07:21 GMT"
         },
         {
+          "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+          "date": "Tue, 01 Dec 2026 18:32:33 GMT"
+        },
+        {
           "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
           "link": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
           "date": "Tue, 01 Dec 2026 17:00:06 GMT"
@@ -482,11 +487,6 @@
           "title": "\u2018Why are people\u2019s bowels in an uproar?\u2019 David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
           "link": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
           "date": "Tue, 01 Dec 2026 13:00:00 GMT"
-        },
-        {
-          "title": "California\u2019s consumer czar Rohit Chopra is coming for the chatbots",
-          "link": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
-          "date": "Tue, 01 Dec 2026 11:00:51 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Trump\u2019s Deep Financial Ties to Nvidia Should Be a National Scandal",
+          "link": "https://futurism.com/future-society/trump-deep-financial-ties-nvidia-national-scandal",
+          "date": "Tue, 01 Dec 2026 13:56:31 -0500"
+        },
+        {
           "title": "Sam Altman Says He\u2019s Deeply Concerned AI Is Progressing Too Fast",
           "link": "https://futurism.com/artificial-intelligence/sam-altman-concerned-ai-progressing-too-fast",
           "date": "Tue, 01 Dec 2026 13:02:42 -0500"
@@ -546,11 +551,6 @@
           "title": "David Fincher Considers Ending Career After Setting His Reputation on Fire By Embracing AI",
           "link": "https://futurism.com/artificial-intelligence/david-fincher-end-career-embrace-ai",
           "date": "Tue, 01 Dec 2026 08:47:13 -0500"
-        },
-        {
-          "title": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
-          "link": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name",
-          "date": "Mon, 30 Nov 2026 18:01:00 -0500"
         }
       ],
       "error": null
