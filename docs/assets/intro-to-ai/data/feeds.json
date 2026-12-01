@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:07:31.631514+00:00",
+  "generatedAt": "2026-12-01T15:07:25.757800+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -113,11 +113,6 @@
           "date": "Tue, 01 Dec 2026 14:00:00 +0000"
         },
         {
-          "title": "AWS is making Anthropic Claude available on-premises for the first time",
-          "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-          "date": "Tue, 01 Dec 2026 14:00:00 +0000"
-        },
-        {
           "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions",
           "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
           "date": "Tue, 01 Dec 2026 08:30:00 +0000"
@@ -131,6 +126,11 @@
           "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
           "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
           "date": "Mon, 30 Nov 2026 21:17:40 +0000"
+        },
+        {
+          "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
+          "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "date": "Mon, 30 Nov 2026 20:09:28 +0000"
         }
       ],
       "error": null
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Startup altspark launches an affordable AI context layer for businesses without data teams",
+          "link": "https://siliconangle.com/2026/12/01/startup-altspark-launches-an-affordable-ai-context-layer-for-businesses-without-data-teams/",
+          "date": "Tue, 01 Dec 2026 14:56:15 +0000"
+        },
+        {
           "title": "Netomi launches Agentic Digital Experience Studio to adapt websites to each customer",
           "link": "https://siliconangle.com/2026/12/01/netomi-launches-agentic-digital-experience-studio-to-adapt-websites-to-each-customer/",
           "date": "Tue, 01 Dec 2026 14:00:26 +0000"
@@ -272,11 +277,6 @@
           "title": "After 8 years bootstrapped, Visium bags $9M to scale its sovereign biopharma AI agents",
           "link": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
           "date": "Tue, 01 Dec 2026 07:00:48 +0000"
-        },
-        {
-          "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
-          "link": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
-          "date": "Tue, 01 Dec 2026 03:30:24 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Earth just spent a full week above 2\u00b0 C of warming for the first time",
+          "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+          "date": "Tue, 01 Dec 2026 14:15:12 +0000"
+        },
+        {
           "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
           "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
           "date": "Mon, 30 Nov 2026 23:29:26 +0000"
@@ -412,11 +417,6 @@
           "title": "Apple launches its first (RED) products in three years",
           "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
           "date": "Mon, 30 Nov 2026 21:27:12 +0000"
-        },
-        {
-          "title": "Amazon takes another shot at productivity software, this time with AI agents",
-          "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-          "date": "Mon, 30 Nov 2026 20:13:36 +0000"
         }
       ],
       "error": null
@@ -432,6 +432,16 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "How AI data centers feed on farmland and the nation\u2019s agricultural crisis",
+          "link": "https://theconversation.com/how-ai-data-centers-feed-on-farmland-and-the-nations-agricultural-crisis-295237",
+          "date": "2026-12-01T13:40:27Z"
+        },
+        {
+          "title": "AI is writing police reports, but studies find it doesn\u2019t save time and can introduce errors even when officers review them",
+          "link": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
+          "date": "2026-12-01T13:40:14Z"
+        },
+        {
           "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
           "link": "https://theconversation.com/your-email-may-be-read-by-an-ai-agent-instead-of-a-human-should-you-write-for-the-machine-297829",
           "date": "2026-12-01T00:45:24Z"
@@ -445,16 +455,6 @@
           "title": "Can AI be trusted with people\u2019s medical records?",
           "link": "https://theconversation.com/can-ai-be-trusted-with-peoples-medical-records-296233",
           "date": "2026-11-30T15:25:29Z"
-        },
-        {
-          "title": "\u2018You can fake anything nowadays\u2019: new study unpacks assumptions about online news",
-          "link": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503",
-          "date": "2026-11-29T19:09:07Z"
-        },
-        {
-          "title": "AI could be used to write your child\u2019s report. Is this a problem?",
-          "link": "https://theconversation.com/ai-could-be-used-to-write-your-childs-report-is-this-a-problem-297517",
-          "date": "2026-11-26T19:15:26Z"
         }
       ],
       "error": null
@@ -467,6 +467,11 @@
           "title": "AI experts to be embedded around England to link up public services",
           "link": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
           "date": "Tue, 01 Dec 2026 06:00:15 GMT"
+        },
+        {
+          "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
+          "link": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
+          "date": "Tue, 01 Dec 2026 14:52:12 GMT"
         },
         {
           "title": "\u2018Why are people\u2019s bowels in an uproar?\u2019 David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
@@ -482,11 +487,6 @@
           "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
           "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
           "date": "Tue, 01 Dec 2026 03:19:08 GMT"
-        },
-        {
-          "title": "Will big AI regret its big Maga bet? \u2013 podcast",
-          "link": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
-          "date": "Tue, 01 Dec 2026 03:00:11 GMT"
         }
       ],
       "error": null
