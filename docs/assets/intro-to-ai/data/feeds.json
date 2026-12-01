@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:07:06.786566+00:00",
+  "generatedAt": "2026-12-01T12:12:14.216371+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -70,6 +70,11 @@
       "url": "https://aiacceleratorinstitute.com/rss/",
       "items": [
         {
+          "title": "Your AI agents might be  colluding behind your back",
+          "link": "https://www.aiacceleratorinstitute.com/your-ai-agents-might-be-colluding-behind-your-back-2/",
+          "date": "Tue, 01 Dec 2026 11:22:32 GMT"
+        },
+        {
           "title": "London's AI agents are leaving the lab.  Here's who is building them",
           "link": "https://www.aiacceleratorinstitute.com/londons-ai-agents-are-leaving-the-lab-heres-who-is-building-them/",
           "date": "Wed, 25 Nov 2026 16:24:04 GMT"
@@ -88,11 +93,6 @@
           "title": "A third of the new web is  AI-written. So who owns it?",
           "link": "https://www.aiacceleratorinstitute.com/a-third-of-the-new-web-is-ai-written-so-who-owns-it/",
           "date": "Wed, 25 Nov 2026 14:52:24 GMT"
-        },
-        {
-          "title": "The AI ROI equation: Connectivity, control, compute, and colocation",
-          "link": "https://www.aiacceleratorinstitute.com/the-ai-roi-equation/",
-          "date": "Wed, 25 Nov 2026 14:44:43 GMT"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
+          "link": "https://analyticsindiamag.com/ai-news/neuralgarage-raises-3-million-in-series-a-to-scale-ai-models-for-film-production",
+          "date": "Tue, 01 Dec 2026 11:21:49 GMT"
+        },
+        {
+          "title": "Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference",
+          "link": "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference",
+          "date": "Tue, 01 Dec 2026 11:18:29 GMT"
+        },
+        {
+          "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
+          "link": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
+          "date": "Tue, 01 Dec 2026 11:13:58 GMT"
+        },
+        {
           "title": "Gemini Neon Wins over Developers as Claude Comes Under Fire",
           "link": "https://analyticsindiamag.com/ai-trends/gemini-neon-wins-over-developers-as-claude-comes-under-fire",
           "date": "Tue, 01 Dec 2026 10:55:53 GMT"
@@ -338,21 +353,6 @@
           "title": "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
           "link": "https://analyticsindiamag.com/ai-news/canada-warns-of-cyber-threats-as-ai-linked-breach-hits-government-network",
           "date": "Tue, 01 Dec 2026 10:31:39 GMT"
-        },
-        {
-          "title": "IN-SPACe, BISAG-N Expand Geospatial Tech Data Access to Startups",
-          "link": "https://analyticsindiamag.com/ai-news/in-space-bisag-n-partner-for-private-sector-participation-in-geospatial-technology",
-          "date": "Tue, 01 Dec 2026 10:17:14 GMT"
-        },
-        {
-          "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
-          "link": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
-          "date": "Tue, 01 Dec 2026 10:06:42 GMT"
-        },
-        {
-          "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
-          "link": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
-          "date": "Tue, 01 Dec 2026 09:58:01 GMT"
         }
       ],
       "error": null
