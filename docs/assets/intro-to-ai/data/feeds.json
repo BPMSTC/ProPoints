@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:09:22.184463+00:00",
+  "generatedAt": "2026-12-01T10:13:01.735005+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Persistent Joins Microsoft to Roll Out Forward Deployed Engineering Programme",
+          "link": "https://analyticsindiamag.com/ai-news/persistent-launches-forward-deployed-engineering-programme-with-microsoft",
+          "date": "Tue, 01 Dec 2026 10:06:42 GMT"
+        },
+        {
+          "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
+          "link": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
+          "date": "Tue, 01 Dec 2026 09:58:01 GMT"
+        },
+        {
+          "title": "Birlasoft, PTC Expand Partnership With Focus on AI in Engineering, Manufacturing",
+          "link": "https://analyticsindiamag.com/ai-news/birlasoft-ptc-expand-partnership-with-focus-on-ai-in-engineering-manufacturing",
+          "date": "Tue, 01 Dec 2026 09:16:09 GMT"
+        },
+        {
+          "title": "After Year-Long Push, Soket AI Closes $27 Mn Seed Funding Round",
+          "link": "https://analyticsindiamag.com/ai-news/soket-ai-raises-6-million-in-equity-reaches-27-million-in-total-backing-as-it-unveils-eka-1",
+          "date": "Tue, 01 Dec 2026 09:13:42 GMT"
+        },
+        {
           "title": "In Damage Control Mode, NVIDIA Appoints Three New Security Czars",
           "link": "https://analyticsindiamag.com/ai-news/nvidia-creates-three-senior-security-roles",
           "date": "Tue, 01 Dec 2026 09:05:11 GMT"
-        },
-        {
-          "title": "OpenAI is Struggling to Close a $20 Billion Funding Round: Report",
-          "link": "https://analyticsindiamag.com/ai-news/openai-is-struggling-to-close-a-20-billion-funding-round-report",
-          "date": "Tue, 01 Dec 2026 09:03:13 GMT"
-        },
-        {
-          "title": "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
-          "link": "https://analyticsindiamag.com/ai-news/apple-alleges-481-trade-secrets-stolen-names-openai-hardware-chief-in-filing",
-          "date": "Tue, 01 Dec 2026 06:08:15 GMT"
-        },
-        {
-          "title": "Anthropic Claude Finds Mathematical Weakness in 2 Post-Quantum Encryption Standards",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-claude-finds-mathematical-weakness-in-two-post-quantum-encryption-standards",
-          "date": "Tue, 01 Dec 2026 05:54:08 GMT"
-        },
-        {
-          "title": "Goodbye, Cursor: SpaceX Rebrands it as Grok Build",
-          "link": "https://analyticsindiamag.com/ai-news/goodbye-cursor-spacex-rebrands-ai-coding-tool-as-grok-build",
-          "date": "Tue, 01 Dec 2026 05:50:23 GMT"
         }
       ],
       "error": null
