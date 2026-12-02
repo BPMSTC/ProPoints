@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-02T14:08:59.751597+00:00",
+  "generatedAt": "2026-12-02T15:06:50.517870+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "The 'Dataset Farmers' Market' is Bushwick\u2019s Answer to AI Slop",
+          "link": "https://www.404media.co/dataset-farmers-market-bushwick/",
+          "date": "Wed, 02 Dec 2026 14:40:21 GMT"
+        },
         {
           "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
           "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
@@ -24,11 +29,6 @@
           "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
           "link": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
           "date": "Mon, 30 Nov 2026 17:30:00 GMT"
-        },
-        {
-          "title": "Waymo Is Trying To Find Whoever Left a Loaded Gun in One of Its Cars",
-          "link": "https://www.404media.co/waymo-is-trying-to-find-whoever-left-a-loaded-gun-in-one-of-its-cars/",
-          "date": "Mon, 30 Nov 2026 17:20:06 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "date": "Wed, 02 Dec 2026 14:35:00 +0000"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "date": "Wed, 02 Dec 2026 14:00:00 +0000"
+        },
+        {
           "title": "Ambani\u2019s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
           "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
           "date": "Wed, 02 Dec 2026 13:01:50 +0000"
@@ -121,16 +131,6 @@
           "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
           "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
           "date": "Wed, 02 Dec 2026 13:00:00 +0000"
-        },
-        {
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-          "date": "Tue, 01 Dec 2026 23:45:58 +0000"
-        },
-        {
-          "title": "You can now use Claude by talking to your Apple Watch",
-          "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-          "date": "Tue, 01 Dec 2026 23:25:16 +0000"
         }
       ],
       "error": null
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "DWP hack: data may not have been stolen, but the damage was done in other ways",
+          "link": "https://theconversation.com/dwp-hack-data-may-not-have-been-stolen-but-the-damage-was-done-in-other-ways-298032",
+          "date": "2026-12-02T14:57:58Z"
+        },
+        {
           "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
           "link": "https://theconversation.com/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether-294632",
           "date": "2026-12-02T13:35:53Z"
@@ -450,11 +455,6 @@
           "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
           "link": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
           "date": "2026-12-01T19:47:12Z"
-        },
-        {
-          "title": "Social media\u2019s AI chatbots can now shape our conversations \u2013 but researchers struggle to study what they are saying",
-          "link": "https://theconversation.com/social-medias-ai-chatbots-can-now-shape-our-conversations-but-researchers-struggle-to-study-what-they-are-saying-296883",
-          "date": "2026-12-01T16:51:09Z"
         }
       ],
       "error": null
@@ -463,6 +463,16 @@
       "name": "Artificial intelligence (AI) | The Guardian",
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
+        {
+          "title": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
+          "link": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+          "date": "Wed, 02 Dec 2026 15:00:34 GMT"
+        },
+        {
+          "title": "Did Anthropic just break encryption? \u2013 podcast",
+          "link": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+          "date": "Wed, 02 Dec 2026 14:18:23 GMT"
+        },
         {
           "title": "\u2018A line in the sand\u2019: how Andy Burnham woke up to AI risks",
           "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
@@ -477,16 +487,6 @@
           "title": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
           "link": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
           "date": "Wed, 02 Dec 2026 02:38:36 GMT"
-        },
-        {
-          "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips \u2013 and why it still needs them",
-          "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-          "date": "Wed, 02 Dec 2026 00:50:46 GMT"
-        },
-        {
-          "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-          "date": "Tue, 01 Dec 2026 18:32:33 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
+          "link": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china",
+          "date": "Wed, 02 Dec 2026 09:51:27 -0500"
+        },
+        {
           "title": "Academics Say AI Bubble May Be Bursting at This Exact Moment",
           "link": "https://futurism.com/future-society/academic-economists-ai-bubble-bursting-finance-journalism",
           "date": "Tue, 01 Dec 2026 15:54:30 -0500"
@@ -546,11 +551,6 @@
           "title": "Sam Altman Says He\u2019s Deeply Concerned AI Is Progressing Too Fast",
           "link": "https://futurism.com/artificial-intelligence/sam-altman-concerned-ai-progressing-too-fast",
           "date": "Tue, 01 Dec 2026 13:02:42 -0500"
-        },
-        {
-          "title": "Did the New York Times Just Accidentally Publish an AI-Generated Article?",
-          "link": "https://futurism.com/artificial-intelligence/new-york-times-ai-generated-article",
-          "date": "Tue, 01 Dec 2026 11:43:24 -0500"
         }
       ],
       "error": null
