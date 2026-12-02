@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:06:45.338816+00:00",
+  "generatedAt": "2026-12-02T00:19:48.477410+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "date": "Tue, 01 Dec 2026 23:45:58 +0000"
+        },
+        {
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "date": "Tue, 01 Dec 2026 23:25:16 +0000"
+        },
+        {
           "title": "SpaceX is planning to launch $19 billion of chips into space every year",
           "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
           "date": "Tue, 01 Dec 2026 21:31:12 +0000"
@@ -121,16 +131,6 @@
           "title": "There\u2019s a lot of open-source robotics data all of a sudden",
           "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
           "date": "Tue, 01 Dec 2026 20:50:04 +0000"
-        },
-        {
-          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-          "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-          "date": "Tue, 01 Dec 2026 20:16:23 +0000"
-        },
-        {
-          "title": "Meta\u2019s Muse Charm is officially on sale",
-          "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-          "date": "Tue, 01 Dec 2026 20:11:18 +0000"
         }
       ],
       "error": null
@@ -214,34 +214,8 @@
     {
       "name": "AI Now Institute",
       "url": "https://ainowinstitute.org/category/news/feed",
-      "items": [
-        {
-          "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
-          "link": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations",
-          "date": "Tue, 24 Nov 2026 16:48:31 +0000"
-        },
-        {
-          "title": "6 Questions About Jensen Huang\u2019s Stunning Return as Nvidia CEO",
-          "link": "https://ainowinstitute.org/news/press/6-questions-about-jensen-huangs-stunning-return-as-nvidia-ceo",
-          "date": "Mon, 23 Nov 2026 21:39:29 +0000"
-        },
-        {
-          "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
-          "link": "https://ainowinstitute.org/news/press/schumer-puts-nvidia-trump-on-notice-after-huang-reinstatement",
-          "date": "Mon, 23 Nov 2026 21:35:16 +0000"
-        },
-        {
-          "title": "Gig Work Is Invading Nursing Homes. The Risks Can Be Deadly",
-          "link": "https://ainowinstitute.org/news/press/gig-work-is-invading-nursing-homes-the-risks-can-be-deadly",
-          "date": "Thu, 19 Nov 2026 21:51:15 +0000"
-        },
-        {
-          "title": "Union Nurses Tell Researchers That AI Can Make Their Jobs Harder",
-          "link": "https://ainowinstitute.org/news/press/union-nurses-tell-researchers-that-ai-can-make-their-jobs-harder",
-          "date": "Wed, 18 Nov 2026 15:25:56 +0000"
-        }
-      ],
-      "error": null
+      "items": [],
+      "error": "<unknown>:26:113: not well-formed (invalid token)"
     },
     {
       "name": "Ai Prompt Programming",
@@ -253,6 +227,16 @@
       "name": "AI \u2013 SiliconANGLE",
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
+        {
+          "title": "Forget tokens: how AWS and enterprises are shifting AI ROI to real business metrics",
+          "link": "https://siliconangle.com/2026/12/01/forget-tokens-aws-shifts-enterprise-ai-business-metrics-awsreinvent/",
+          "date": "Wed, 02 Dec 2026 00:09:21 +0000"
+        },
+        {
+          "title": "The AI fragmentation tax: why disconnected infrastructure is costing enterprises",
+          "link": "https://siliconangle.com/2026/12/01/ai-fragmentation-tax-disconnected-infrastructure-awsreinvent/",
+          "date": "Tue, 01 Dec 2026 23:54:25 +0000"
+        },
         {
           "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
           "link": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
@@ -267,16 +251,6 @@
           "title": "Why AI agents mark a platform shift for AWS and the cloud",
           "link": "https://siliconangle.com/2026/12/01/anthropic-ai-agents-aws-bets-next-platform-shift-awsreinvent-awsreinventai-agents-new-customers-cloud-platform-shift-awsreinvent/",
           "date": "Tue, 01 Dec 2026 19:44:51 +0000"
-        },
-        {
-          "title": "Why Grok Bot and other AI assistants need a new kind of antivirus",
-          "link": "https://siliconangle.com/2026/12/01/grok-bot-security-gen-digital-eyes-antivirus-ai-assistants-awsreinvent/",
-          "date": "Tue, 01 Dec 2026 19:25:33 +0000"
-        },
-        {
-          "title": "As AI attackers gain speed, the traditional patch cycle faces a new reality",
-          "link": "https://siliconangle.com/2026/12/01/vulnerability-management-must-shift-runtime-mitigation-awsreinvent/",
-          "date": "Tue, 01 Dec 2026 18:26:58 +0000"
         }
       ],
       "error": null
@@ -394,7 +368,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
-          "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+          "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
           "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
           "date": "Tue, 01 Dec 2026 22:51:08 +0000"
         },
