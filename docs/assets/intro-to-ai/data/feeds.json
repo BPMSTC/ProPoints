@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-02T15:06:50.517870+00:00",
+  "generatedAt": "2026-12-02T16:09:13.114481+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "My Apple Watch Recorded Other Peoples\u2019 Conversations",
+          "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+          "date": "Wed, 02 Dec 2026 15:47:13 GMT"
+        },
         {
           "title": "The 'Dataset Farmers' Market' is Bushwick\u2019s Answer to AI Slop",
           "link": "https://www.404media.co/dataset-farmers-market-bushwick/",
@@ -24,11 +29,6 @@
           "title": "We Are Living in a Golden Era of Stupid Tech Advertisements",
           "link": "https://www.404media.co/the-golden-era-of-bad-tech-ads/",
           "date": "Tue, 01 Dec 2026 16:51:06 GMT"
-        },
-        {
-          "title": "Government Malware Was Just Sitting on the Apple App Store for Months",
-          "link": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
-          "date": "Mon, 30 Nov 2026 17:30:00 GMT"
         }
       ],
       "error": null
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+          "link": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+          "date": "Wed, 02 Dec 2026 15:30:36 +0000"
+        },
+        {
           "title": "AWS and Anthropic bring frontier AI to customers\u2019 on-premises environments",
           "link": "https://siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments/",
           "date": "Wed, 02 Dec 2026 14:00:40 +0000"
@@ -272,11 +277,6 @@
           "title": "The AI fragmentation tax: why disconnected infrastructure is costing enterprises",
           "link": "https://siliconangle.com/2026/12/01/ai-fragmentation-tax-disconnected-infrastructure-awsreinvent/",
           "date": "Tue, 01 Dec 2026 23:54:25 +0000"
-        },
-        {
-          "title": "Agents at the center: AWS unveils technology structure for supporting its growing autonomous customers",
-          "link": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
-          "date": "Tue, 01 Dec 2026 22:23:00 +0000"
         }
       ],
       "error": null
@@ -362,9 +362,14 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "date": "Tue, 01 Dec 2026 15:56:55 GMT"
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2",
+          "date": "Wed, 02 Dec 2026 15:59:23 GMT"
+        },
+        {
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "date": "Wed, 02 Dec 2026 15:06:47 GMT"
         },
         {
           "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -380,11 +385,6 @@
           "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
           "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
           "date": "Mon, 30 Nov 2026 15:10:01 GMT"
-        },
-        {
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "link": "https://huggingface.co/blog/nvidia/autofa",
-          "date": "Mon, 30 Nov 2026 13:56:10 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 02 Dec 2026 15:00:34 GMT"
         },
         {
+          "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+          "link": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+          "date": "Wed, 02 Dec 2026 15:27:49 GMT"
+        },
+        {
           "title": "Did Anthropic just break encryption? \u2013 podcast",
           "link": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
           "date": "Wed, 02 Dec 2026 14:18:23 GMT"
@@ -482,11 +487,6 @@
           "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
           "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
           "date": "Wed, 02 Dec 2026 06:00:25 GMT"
-        },
-        {
-          "title": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
-          "link": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
-          "date": "Wed, 02 Dec 2026 02:38:36 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Former OpenAI Researcher Says Superintelligent AI Is About to Make Gold Worthless",
+          "link": "https://futurism.com/future-society/former-openai-researcher-gold-worthless",
+          "date": "Wed, 02 Dec 2026 10:45:00 -0500"
+        },
+        {
           "title": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
           "link": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china",
           "date": "Wed, 02 Dec 2026 09:51:27 -0500"
@@ -546,11 +551,6 @@
           "title": "Trump\u2019s Deep Financial Ties to Nvidia Should Be a National Scandal",
           "link": "https://futurism.com/future-society/trump-deep-financial-ties-nvidia-national-scandal",
           "date": "Tue, 01 Dec 2026 13:56:31 -0500"
-        },
-        {
-          "title": "Sam Altman Says He\u2019s Deeply Concerned AI Is Progressing Too Fast",
-          "link": "https://futurism.com/artificial-intelligence/sam-altman-concerned-ai-progressing-too-fast",
-          "date": "Tue, 01 Dec 2026 13:02:42 -0500"
         }
       ],
       "error": null
