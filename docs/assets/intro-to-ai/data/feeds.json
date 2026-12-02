@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:07:38.183043+00:00",
+  "generatedAt": "2026-12-02T11:07:41.740348+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Rocket.new\u2019s Fall Exposes How AI Startups Mistake a Good Month for a Trajectory",
+          "link": "https://analyticsindiamag.com/ai-startups/rocketnews-fall-exposes-how-ai-startups-mistake-a-good-month-for-a-trajectory",
+          "date": "Wed, 02 Dec 2026 10:58:16 GMT"
+        },
+        {
+          "title": "Coforge Unveils Seven-Stage ADLC Platform to Scale AI Agents Safely",
+          "link": "https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production",
+          "date": "Wed, 02 Dec 2026 10:56:40 GMT"
+        },
+        {
           "title": "AWS Turns to DuckDB to Speed Up Data Queries for AI Agents",
           "link": "https://analyticsindiamag.com/ai-news/aws-turns-to-duckdb-to-speed-up-data-queries-for-ai-agents",
           "date": "Wed, 02 Dec 2026 09:55:33 GMT"
@@ -343,16 +353,6 @@
           "title": "Pune-Based Unbox Robotics Partners with Germany's BUDDE Group to Expand in Europe",
           "link": "https://analyticsindiamag.com/ai-news/punes-unbox-robotics-partners-with-germanys-budde-group-to-expand-in-europe",
           "date": "Wed, 02 Dec 2026 09:06:59 GMT"
-        },
-        {
-          "title": "After Months of Denials, Jensen Huang Admits NVIDIA Chips Were Funnelled to China",
-          "link": "https://analyticsindiamag.com/ai-news/jensen-huang-admits-nvidia-chips-were-diverted-to-china-during-12-hour-congressional-questioning",
-          "date": "Wed, 02 Dec 2026 08:20:00 GMT"
-        },
-        {
-          "title": "Building GenAI Apps and AI Agents? Intel Can Tell How to Do It On Your Laptop",
-          "link": "https://analyticsindiamag.com/ai-highlights/building-genai-apps-and-ai-agents-intel-can-tell-how-to-do-it-on-your-laptop",
-          "date": "Wed, 02 Dec 2026 06:58:45 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+          "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+          "date": "Wed, 02 Dec 2026 11:00:00 +0000"
+        },
+        {
           "title": "Elon Musk\u2019s Neuralink Widens Its Lead in the Brain Implant Race",
           "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
           "date": "Tue, 01 Dec 2026 20:42:45 +0000"
@@ -578,11 +583,6 @@
           "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
           "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
           "date": "Tue, 01 Dec 2026 14:00:00 +0000"
-        },
-        {
-          "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi\u2019s New Favorite Duo",
-          "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-          "date": "Tue, 01 Dec 2026 11:00:00 +0000"
         }
       ],
       "error": null
