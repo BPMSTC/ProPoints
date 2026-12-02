@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:09:19.987690+00:00",
+  "generatedAt": "2026-12-02T05:08:00.128636+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies",
+          "link": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
+          "date": "Wed, 02 Dec 2026 05:03:07 GMT"
+        },
+        {
+          "title": "OpenAI is Burning Billions, Yet it is America's Biggest Charity: Report",
+          "link": "https://analyticsindiamag.com/ai-news/openai-is-burning-through-billions-but-it-is-now-americas-richest-charity",
+          "date": "Wed, 02 Dec 2026 04:54:15 GMT"
+        },
+        {
           "title": "Logic Pursuits Certified as Best Firm for Women in Tech",
           "link": "https://analyticsindiamag.com/ai-highlights/logic-pursuits-certified-as-best-firm-for-women-in-tech",
           "date": "Tue, 01 Dec 2026 13:45:00 GMT"
@@ -343,16 +353,6 @@
           "title": "Google Expands AI Manufacturing, Logistics, Energy Investments in Andhra Pradesh",
           "link": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
           "date": "Tue, 01 Dec 2026 13:38:40 GMT"
-        },
-        {
-          "title": "NVIDIA's AI Chips Will Now Power SpaceX's 1 Million Data Centre Satellites",
-          "link": "https://analyticsindiamag.com/ai-news/nvidia-partners-with-spacex-to-take-ai-data-centres-into-orbit",
-          "date": "Tue, 01 Dec 2026 12:31:34 GMT"
-        },
-        {
-          "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
-          "link": "https://analyticsindiamag.com/ai-news/neuralgarage-raises-3-million-in-series-a-to-scale-ai-models-for-film-production",
-          "date": "Tue, 01 Dec 2026 11:21:49 GMT"
         }
       ],
       "error": null
