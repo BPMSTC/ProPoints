@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:07:15.493793+00:00",
+  "generatedAt": "2026-12-02T22:07:22.054430+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -254,6 +254,21 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic",
+          "link": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
+          "date": "Wed, 02 Dec 2026 21:57:31 +0000"
+        },
+        {
+          "title": "Forward-deployed engineering helps AWS move physical AI into production",
+          "link": "https://siliconangle.com/2026/12/02/forward-deployed-engineering-moves-physical-ai-production-awsreinvent/",
+          "date": "Wed, 02 Dec 2026 21:54:38 +0000"
+        },
+        {
+          "title": "AI brings new intelligence to legacy industrial automation systems",
+          "link": "https://siliconangle.com/2026/12/02/plcs-ai-industrial-automation-neo4jdatatoknowledge/",
+          "date": "Wed, 02 Dec 2026 21:37:48 +0000"
+        },
+        {
           "title": "The next AI battleground isn\u2019t the model. It\u2019s the enterprise",
           "link": "https://siliconangle.com/2026/12/02/ai-enterprise-operating-model-ibmtransformationedgeseries/",
           "date": "Wed, 02 Dec 2026 20:58:44 +0000"
@@ -262,21 +277,6 @@
           "title": "Graph technology helps Cummins navigate tariffs and supply chain challenge",
           "link": "https://siliconangle.com/2026/12/02/graph-technology-cummins-ai-thecube-neo4jdatatoknowledge/",
           "date": "Wed, 02 Dec 2026 20:54:10 +0000"
-        },
-        {
-          "title": "AI is turning cloud recovery from a yearly drill into a routine",
-          "link": "https://siliconangle.com/2026/12/02/cloud-application-backup-must-revive-apps-just-data-awsreinvent/",
-          "date": "Wed, 02 Dec 2026 19:30:58 +0000"
-        },
-        {
-          "title": "ATD cuts workload costs up to 50% by consolidating on Oracle, clearing a path for AI agents",
-          "link": "https://siliconangle.com/2026/12/02/enterprise-automation-atd-oracle-consolidation-cuts-costs-oracleaiworld/",
-          "date": "Wed, 02 Dec 2026 19:03:34 +0000"
-        },
-        {
-          "title": "Context layers put the graph back at the center of the enterprise data stack",
-          "link": "https://siliconangle.com/2026/12/02/graph-embeddings-expose-fraud-rings-give-ai-agents-context-awsreinvent/",
-          "date": "Wed, 02 Dec 2026 18:24:29 +0000"
         }
       ],
       "error": null
@@ -372,6 +372,11 @@
           "date": "Wed, 02 Dec 2026 15:06:47 GMT"
         },
         {
+          "title": "Voice Code Bench joins the Open ASR Leaderboard",
+          "link": "https://huggingface.co/blog/voice-code-bench",
+          "date": "Wed, 02 Dec 2026 00:00:00 GMT"
+        },
+        {
           "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
           "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
           "date": "Tue, 01 Dec 2026 15:50:26 GMT"
@@ -380,11 +385,6 @@
           "title": "State of Open Source on Hugging Face: Fall 2026",
           "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
           "date": "Mon, 30 Nov 2026 22:15:02 GMT"
-        },
-        {
-          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-          "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-          "date": "Mon, 30 Nov 2026 15:10:01 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,16 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "Our 24 favorite Michael Caine performances",
+          "link": "https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/",
+          "date": "Wed, 02 Dec 2026 21:59:12 +0000"
+        },
+        {
+          "title": "Independent test shows Army detonation didn\u2019t spread lead through Iowa",
+          "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+          "date": "Wed, 02 Dec 2026 21:41:40 +0000"
+        },
         {
           "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
           "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
@@ -407,16 +417,6 @@
           "title": "How new materials can beat copper for internal chip wiring",
           "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
           "date": "Wed, 02 Dec 2026 17:05:18 +0000"
-        },
-        {
-          "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-          "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-          "date": "Wed, 02 Dec 2026 16:32:33 +0000"
-        },
-        {
-          "title": "Professor says West Point fired him for challenging climate science censorship",
-          "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-          "date": "Wed, 02 Dec 2026 14:01:21 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,16 @@
           "date": "Wed, 02 Dec 2026 15:00:34 GMT"
         },
         {
+          "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
+          "date": "Wed, 02 Dec 2026 21:29:49 GMT"
+        },
+        {
+          "title": "'Better safer than sorry': Bernie Sanders declares AI a \u2018national emergency\u2019 \u2013 video",
+          "link": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
+          "date": "Wed, 02 Dec 2026 21:12:38 GMT"
+        },
+        {
           "title": "Anthony Albanese\u2019s reading list: which six books should the PM be reading this summer?",
           "link": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
           "date": "Wed, 02 Dec 2026 20:16:04 GMT"
@@ -477,16 +487,6 @@
           "title": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
           "link": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
           "date": "Wed, 02 Dec 2026 20:01:10 GMT"
-        },
-        {
-          "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal \u2013 video",
-          "link": "https://www.theguardian.com/technology/video/2026/dec/02/jensen-huang-speaks-at-nvidia-conference-after-company-scandal-video",
-          "date": "Wed, 02 Dec 2026 19:57:07 GMT"
-        },
-        {
-          "title": "Bernie Sanders declares AI \u2018national emergency\u2019 in US Senate speech",
-          "link": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-          "date": "Wed, 02 Dec 2026 19:37:59 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Amazon Removing AI-Powered Toys After Series of \u201cChucky\u201d-Like Incidents",
+          "link": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
+          "date": "Wed, 02 Dec 2026 17:05:27 -0500"
+        },
+        {
           "title": "OpenAI Is Hitting Serious Financial Trouble",
           "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
           "date": "Wed, 02 Dec 2026 14:59:49 -0500"
@@ -546,11 +551,6 @@
           "title": "Former OpenAI Researcher Says Superintelligent AI Is About to Make Gold Worthless",
           "link": "https://futurism.com/future-society/former-openai-researcher-gold-worthless",
           "date": "Wed, 02 Dec 2026 10:45:00 -0500"
-        },
-        {
-          "title": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
-          "link": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china",
-          "date": "Wed, 02 Dec 2026 09:51:27 -0500"
         }
       ],
       "error": null
