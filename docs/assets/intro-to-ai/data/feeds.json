@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:13:44.197144+00:00",
+  "generatedAt": "2026-12-02T07:13:05.369014+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -216,16 +216,6 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
-          "title": "AI Now Team Updates",
-          "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
-          "date": "Tue, 01 Dec 2026 20:27:25 +0000"
-        },
-        {
-          "title": "Autonomous weapons are here. Can we control them?",
-          "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
-          "date": "Tue, 01 Dec 2026 19:49:52 +0000"
-        },
-        {
           "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
           "link": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations",
           "date": "Tue, 24 Nov 2026 16:48:31 +0000"
@@ -239,6 +229,16 @@
           "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
           "link": "https://ainowinstitute.org/news/press/schumer-puts-nvidia-trump-on-notice-after-huang-reinstatement",
           "date": "Mon, 23 Nov 2026 21:35:16 +0000"
+        },
+        {
+          "title": "Gig Work Is Invading Nursing Homes. The Risks Can Be Deadly",
+          "link": "https://ainowinstitute.org/news/press/gig-work-is-invading-nursing-homes-the-risks-can-be-deadly",
+          "date": "Thu, 19 Nov 2026 21:51:15 +0000"
+        },
+        {
+          "title": "Union Nurses Tell Researchers That AI Can Make Their Jobs Harder",
+          "link": "https://ainowinstitute.org/news/press/union-nurses-tell-researchers-that-ai-can-make-their-jobs-harder",
+          "date": "Wed, 18 Nov 2026 15:25:56 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Building GenAI Apps and AI Agents? Intel Can Tell How to Do It On Your Laptop",
+          "link": "https://analyticsindiamag.com/ai-highlights/building-genai-apps-and-ai-agents-intel-can-tell-how-to-do-it-on-your-laptop",
+          "date": "Wed, 02 Dec 2026 06:58:45 GMT"
+        },
+        {
+          "title": "Waymo Taps AMD for Onboard Computing as Robotaxi Network Expands",
+          "link": "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands",
+          "date": "Wed, 02 Dec 2026 06:53:21 GMT"
+        },
+        {
+          "title": "Zoho Schools Drops Stipends for 2026 Intake Amid SaaS Sector Disruption",
+          "link": "https://analyticsindiamag.com/ai-news/zoho-schools-drops-stipends-for-2026-intake-as-saas-sector-faces-disruption",
+          "date": "Wed, 02 Dec 2026 06:41:05 GMT"
+        },
+        {
           "title": "Amazon Unveils Trainium3SR Chip to Speed Up AI Inference",
           "link": "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference",
           "date": "Wed, 02 Dec 2026 05:32:11 GMT"
@@ -338,21 +353,6 @@
           "title": "OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats",
           "link": "https://analyticsindiamag.com/ai-news/openai-is-giving-away-25-million-in-aws-credits-to-help-businesses-fight-cyber-threats",
           "date": "Wed, 02 Dec 2026 05:21:41 GMT"
-        },
-        {
-          "title": "Anthropic Investor Amazon Unveils Ergo, a 1.1-Trillion-Parameter Open-Weights Model",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model",
-          "date": "Wed, 02 Dec 2026 05:16:54 GMT"
-        },
-        {
-          "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies",
-          "link": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
-          "date": "Wed, 02 Dec 2026 05:03:07 GMT"
-        },
-        {
-          "title": "OpenAI is Burning Billions, Yet it is America's Biggest Charity: Report",
-          "link": "https://analyticsindiamag.com/ai-news/openai-is-burning-through-billions-but-it-is-now-americas-richest-charity",
-          "date": "Wed, 02 Dec 2026 04:54:15 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "OpenAI frontier model cracks UK\u2019s most sophisticated cyber-test in five hours",
-          "link": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-          "date": "Tue, 01 Dec 2026 18:07:21 GMT"
+          "title": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+          "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+          "date": "Wed, 02 Dec 2026 07:00:26 GMT"
         },
         {
           "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
