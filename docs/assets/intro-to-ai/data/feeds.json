@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:08:00.128636+00:00",
+  "generatedAt": "2026-12-02T06:13:44.197144+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -215,6 +215,16 @@
       "name": "AI Now Institute",
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
+        {
+          "title": "AI Now Team Updates",
+          "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
+          "date": "Tue, 01 Dec 2026 20:27:25 +0000"
+        },
+        {
+          "title": "Autonomous weapons are here. Can we control them?",
+          "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
+          "date": "Tue, 01 Dec 2026 19:49:52 +0000"
+        },
         {
           "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
           "link": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations",
@@ -229,16 +239,6 @@
           "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
           "link": "https://ainowinstitute.org/news/press/schumer-puts-nvidia-trump-on-notice-after-huang-reinstatement",
           "date": "Mon, 23 Nov 2026 21:35:16 +0000"
-        },
-        {
-          "title": "Gig Work Is Invading Nursing Homes. The Risks Can Be Deadly",
-          "link": "https://ainowinstitute.org/news/press/gig-work-is-invading-nursing-homes-the-risks-can-be-deadly",
-          "date": "Thu, 19 Nov 2026 21:51:15 +0000"
-        },
-        {
-          "title": "Union Nurses Tell Researchers That AI Can Make Their Jobs Harder",
-          "link": "https://ainowinstitute.org/news/press/union-nurses-tell-researchers-that-ai-can-make-their-jobs-harder",
-          "date": "Wed, 18 Nov 2026 15:25:56 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Amazon Unveils Trainium3SR Chip to Speed Up AI Inference",
+          "link": "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference",
+          "date": "Wed, 02 Dec 2026 05:32:11 GMT"
+        },
+        {
+          "title": "OpenAI is Giving Away $25 Million in AWS Credits to Help Businesses Fight Cyber Threats",
+          "link": "https://analyticsindiamag.com/ai-news/openai-is-giving-away-25-million-in-aws-credits-to-help-businesses-fight-cyber-threats",
+          "date": "Wed, 02 Dec 2026 05:21:41 GMT"
+        },
+        {
+          "title": "Anthropic Investor Amazon Unveils Ergo, a 1.1-Trillion-Parameter Open-Weights Model",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model",
+          "date": "Wed, 02 Dec 2026 05:16:54 GMT"
+        },
+        {
           "title": "Google DeepMind Unveils Open-Source AI Model to Unlock New Cancer Therapies",
           "link": "https://analyticsindiamag.com/ai-news/google-deepmind-launches-cellgemma-to-identify-cancer-treatment-candidates",
           "date": "Wed, 02 Dec 2026 05:03:07 GMT"
@@ -338,21 +353,6 @@
           "title": "OpenAI is Burning Billions, Yet it is America's Biggest Charity: Report",
           "link": "https://analyticsindiamag.com/ai-news/openai-is-burning-through-billions-but-it-is-now-americas-richest-charity",
           "date": "Wed, 02 Dec 2026 04:54:15 GMT"
-        },
-        {
-          "title": "Logic Pursuits Certified as Best Firm for Women in Tech",
-          "link": "https://analyticsindiamag.com/ai-highlights/logic-pursuits-certified-as-best-firm-for-women-in-tech",
-          "date": "Tue, 01 Dec 2026 13:45:00 GMT"
-        },
-        {
-          "title": "Anthropic Tie-Up, AI Cops, and AI Ministers: Inside India's GovTech Push in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/anthropic-tie-up-ai-cops-and-ai-ministers-inside-indias-govtech-push-in-2026",
-          "date": "Tue, 01 Dec 2026 13:40:46 GMT"
-        },
-        {
-          "title": "Google Expands AI Manufacturing, Logistics, Energy Investments in Andhra Pradesh",
-          "link": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
-          "date": "Tue, 01 Dec 2026 13:38:40 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Tue, 01 Dec 2026 18:07:21 GMT"
         },
         {
+          "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+          "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+          "date": "Wed, 02 Dec 2026 06:00:25 GMT"
+        },
+        {
           "title": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
           "link": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
           "date": "Wed, 02 Dec 2026 02:38:36 GMT"
@@ -482,11 +487,6 @@
           "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
           "date": "Tue, 01 Dec 2026 18:32:33 GMT"
-        },
-        {
-          "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
-          "link": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
-          "date": "Tue, 01 Dec 2026 17:00:06 GMT"
         }
       ],
       "error": null
