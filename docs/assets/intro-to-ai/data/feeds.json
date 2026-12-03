@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:08:55.790648+00:00",
+  "generatedAt": "2026-12-03T05:08:18.315255+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Google\u2019s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+          "link": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+          "date": "Thu, 03 Dec 2026 03:16:16 +0000"
+        },
+        {
           "title": "Jeff Dean\u2019s Discovery Loop raises $1.2B seed round to accelerate scientific research",
           "link": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
           "date": "Thu, 03 Dec 2026 00:10:51 +0000"
@@ -272,11 +277,6 @@
           "title": "BonusX relies on graphs and AI to help users uncover public benefits and navigate bureaucracies",
           "link": "https://siliconangle.com/2026/12/02/bonusx-relies-graphs-ai-help-users-uncover-public-benefits-navigate-bureaucraciesi-neo4jdatatoknowledge/",
           "date": "Wed, 02 Dec 2026 22:17:06 +0000"
-        },
-        {
-          "title": "AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure",
-          "link": "https://siliconangle.com/2026/12/02/business-data-dell-ai-data-platform-thecube-aifactoriesdatacenters/",
-          "date": "Wed, 02 Dec 2026 22:14:23 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Jeff Dean\u2019s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Research",
+          "link": "https://analyticsindiamag.com/ai-news/jeff-deans-discovery-loop-raises-12-bn-to-accelerate-scientific-research",
+          "date": "Thu, 03 Dec 2026 05:08:04 GMT"
+        },
+        {
+          "title": "A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build",
+          "link": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
+          "date": "Thu, 03 Dec 2026 05:04:22 GMT"
+        },
+        {
           "title": "2026: The Year India\u2019s GCCs Evolved Into AICCs\u2014and Shed \u2018Back-Office\u2019 Label Forever",
           "link": "https://analyticsindiamag.com/gcc/2026-the-year-indias-gccs-evolved-into-aiccs-and-shed-the-back-office-label-forever",
           "date": "Thu, 03 Dec 2026 03:30:00 GMT"
@@ -343,16 +353,6 @@
           "title": "Bengaluru to Get a GCC District Near Airport as Deloitte Drives Strategy",
           "link": "https://analyticsindiamag.com/ai-news/deloitte-bengaluru-airport-city-target-new-gccs-with-strategic-alliance",
           "date": "Wed, 02 Dec 2026 13:36:32 GMT"
-        },
-        {
-          "title": "You Can Finally Keep Your Google Search History Without Feeding Its AI",
-          "link": "https://analyticsindiamag.com/ai-news/google-lets-users-keep-search-history-without-feeding-its-ai",
-          "date": "Wed, 02 Dec 2026 13:29:44 GMT"
-        },
-        {
-          "title": "Accenture, Jio Bet $480 Mn to Sell Autonomous AI to US, European Giants",
-          "link": "https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture",
-          "date": "Wed, 02 Dec 2026 12:24:08 GMT"
         }
       ],
       "error": null
@@ -361,6 +361,11 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
+        {
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "date": "Thu, 03 Dec 2026 05:01:31 GMT"
+        },
         {
           "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
           "link": "https://huggingface.co/blog/allenai/molmoweb2",
@@ -380,11 +385,6 @@
           "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
           "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
           "date": "Tue, 01 Dec 2026 15:50:26 GMT"
-        },
-        {
-          "title": "State of Open Source on Hugging Face: Fall 2026",
-          "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "date": "Mon, 30 Nov 2026 22:15:02 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 02 Dec 2026 15:00:34 GMT"
         },
         {
+          "title": "AI boom in Europe could create as much annual pollution as Belgium",
+          "link": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
+          "date": "Thu, 03 Dec 2026 05:00:44 GMT"
+        },
+        {
           "title": "China clamps down on flood of \u2018vulgar\u2019 and \u2018homogeneous\u2019 AI microdramas",
           "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
           "date": "Thu, 03 Dec 2026 03:00:38 GMT"
@@ -482,11 +487,6 @@
           "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
           "date": "Wed, 02 Dec 2026 21:29:49 GMT"
-        },
-        {
-          "title": "'Better safer than sorry': Bernie Sanders declares AI a \u2018national emergency\u2019 \u2013 video",
-          "link": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
-          "date": "Wed, 02 Dec 2026 21:12:38 GMT"
         }
       ],
       "error": null
