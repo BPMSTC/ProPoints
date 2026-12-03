@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-03T19:06:26.512456+00:00",
+  "generatedAt": "2026-12-03T20:07:09.671102+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Podcast: Government Malware Was on Apple\u2019s App Store for Months",
+          "link": "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
+          "date": "Thu, 03 Dec 2026 19:39:03 GMT"
+        },
         {
           "title": "Alien Life on Mars Could Be Hiding Underground, Scientists Say",
           "link": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
@@ -24,11 +29,6 @@
           "title": "Flock to Layoff More Than a Quarter of Staff After the Company\u2019s \u2018Most Challenging\u2019 Year Yet",
           "link": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
           "date": "Wed, 02 Dec 2026 18:32:28 GMT"
-        },
-        {
-          "title": "My Apple Watch Recorded Other Peoples\u2019 Conversations",
-          "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
-          "date": "Wed, 02 Dec 2026 15:47:13 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "The most important indicator in AI hasn\u2019t turned red yet",
+          "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "date": "Thu, 03 Dec 2026 19:59:55 +0000"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "date": "Thu, 03 Dec 2026 19:52:11 +0000"
+        },
+        {
           "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
           "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
           "date": "Thu, 03 Dec 2026 17:36:34 +0000"
@@ -121,16 +131,6 @@
           "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
           "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
           "date": "Thu, 03 Dec 2026 16:27:49 +0000"
-        },
-        {
-          "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
-          "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-          "date": "Thu, 03 Dec 2026 15:48:02 +0000"
-        },
-        {
-          "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-          "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-          "date": "Thu, 03 Dec 2026 15:17:42 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,21 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Data analytics shifts to DuckDB as AI agents pick the tools",
+          "link": "https://siliconangle.com/2026/12/03/data-analytics-shifts-duckdb-ai-agents-pick-tools-awsreinvent/",
+          "date": "Thu, 03 Dec 2026 19:51:03 +0000"
+        },
+        {
+          "title": "Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud",
+          "link": "https://siliconangle.com/2026/12/03/ai-agent-surge-reshaping-aws-custom-silicon-awsreinvent/",
+          "date": "Thu, 03 Dec 2026 19:33:28 +0000"
+        },
+        {
+          "title": "Elastic develops armor for analysts as AI speeds up attackers",
+          "link": "https://siliconangle.com/2026/12/03/data-normalization-shapes-elastic-s-agentic-soc-analysts-awsreinvent/",
+          "date": "Thu, 03 Dec 2026 19:22:38 +0000"
+        },
+        {
           "title": "Agent orchestration becomes the harder AI problem as agents multiply",
           "link": "https://siliconangle.com/2026/12/03/agent-orchestration-ibm-ties-ai-costs-workloads-agents-awsreinvent/",
           "date": "Thu, 03 Dec 2026 19:01:00 +0000"
@@ -262,21 +277,6 @@
           "title": "Supabase rebuilds its backend for agent-native governance",
           "link": "https://siliconangle.com/2026/12/03/supabase-rebuilds-its-backend-agent-native-governance-awsreinvent/",
           "date": "Thu, 03 Dec 2026 18:41:31 +0000"
-        },
-        {
-          "title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
-          "link": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
-          "date": "Thu, 03 Dec 2026 18:19:24 +0000"
-        },
-        {
-          "title": "8 insights from AWS executives: Provable trust is moving AI agents into production",
-          "link": "https://siliconangle.com/2026/12/03/aws-executives-provable-trust-ai-agents-production-awsreinvent/",
-          "date": "Thu, 03 Dec 2026 18:16:55 +0000"
-        },
-        {
-          "title": "From Customer Zero to the agentic enterprise: Dell charts the economics of AI",
-          "link": "https://siliconangle.com/2026/12/03/ai-agents-dell-customer-zero-thecube-aifactoriesdatacenters/",
-          "date": "Thu, 03 Dec 2026 18:11:11 +0000"
         }
       ],
       "error": null
@@ -394,29 +394,29 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "First major Googlebook update improves virtual desktops, file management, and more",
+          "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "date": "Thu, 03 Dec 2026 20:01:42 +0000"
+        },
+        {
+          "title": "Ukraine\u2019s robot missions and Russian war casualties both reach record highs",
+          "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+          "date": "Thu, 03 Dec 2026 19:50:34 +0000"
+        },
+        {
+          "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+          "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+          "date": "Thu, 03 Dec 2026 19:28:02 +0000"
+        },
+        {
+          "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+          "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+          "date": "Thu, 03 Dec 2026 19:17:46 +0000"
+        },
+        {
           "title": "Microsoft sued by families sick of data center\u2019s 24/7 noise, high-pitched squealing",
           "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
           "date": "Thu, 03 Dec 2026 18:39:06 +0000"
-        },
-        {
-          "title": "Ford issues massive recall after exhaust leaks kill two",
-          "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-          "date": "Thu, 03 Dec 2026 15:00:02 +0000"
-        },
-        {
-          "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-          "date": "Thu, 03 Dec 2026 14:50:20 +0000"
-        },
-        {
-          "title": "Cheaper, better, more efficient? Ford\u2019s next hands-free assist.",
-          "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
-          "date": "Thu, 03 Dec 2026 14:00:19 +0000"
-        },
-        {
-          "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-          "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-          "date": "Thu, 03 Dec 2026 12:15:38 +0000"
         }
       ],
       "error": null
