@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:07:17.583930+00:00",
+  "generatedAt": "2026-12-03T16:08:46.255883+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
+          "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+          "date": "Thu, 03 Dec 2026 15:48:02 +0000"
+        },
+        {
+          "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
+          "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+          "date": "Thu, 03 Dec 2026 15:17:42 +0000"
+        },
+        {
           "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
           "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
           "date": "Thu, 03 Dec 2026 14:20:33 +0000"
@@ -121,16 +131,6 @@
           "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
           "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
           "date": "Wed, 02 Dec 2026 20:46:53 +0000"
-        },
-        {
-          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-          "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-          "date": "Wed, 02 Dec 2026 19:29:16 +0000"
-        },
-        {
-          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-          "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-          "date": "Wed, 02 Dec 2026 17:02:00 +0000"
         }
       ],
       "error": null
@@ -362,14 +362,14 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "link": "https://huggingface.co/blog/allenai/molmo3",
+          "date": "Thu, 03 Dec 2026 15:55:32 GMT"
+        },
+        {
           "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
           "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
           "date": "Thu, 03 Dec 2026 05:01:31 GMT"
-        },
-        {
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "link": "https://huggingface.co/blog/allenai/molmoweb2",
-          "date": "Wed, 02 Dec 2026 15:59:23 GMT"
         },
         {
           "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -394,7 +394,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
-          "title": "Ford recalls 704,000 light trucks after two deaths from carbon monoxide",
+          "title": "Ford issues massive recall after exhaust leaks kill two",
           "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
           "date": "Thu, 03 Dec 2026 15:00:02 +0000"
         },
@@ -464,29 +464,29 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "China proposes \u2018emotions kill switch\u2019 for robot companions",
-          "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-          "date": "Thu, 03 Dec 2026 14:59:11 GMT"
+          "title": "What are the concerns about encryption and what secrets are at stake?",
+          "link": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+          "date": "Thu, 03 Dec 2026 16:05:57 GMT"
         },
         {
-          "title": "No 10 says UK has \u2018some of strongest defences in world\u2019 after tech giants\u2019 encryption warning; Bitcoin tumbles most in four years \u2013 business live",
+          "title": "Is the UK government prepared for an AI attack? \u2013 podcast",
+          "link": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+          "date": "Thu, 03 Dec 2026 15:39:50 GMT"
+        },
+        {
+          "title": "China proposes \u2018emotions kill switch\u2019 for robot companions",
+          "link": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+          "date": "Thu, 03 Dec 2026 15:37:09 GMT"
+        },
+        {
+          "title": "No 10 says UK has \u2018some of strongest defences in world\u2019 after tech giants\u2019 encryption warning; Bitcoin tumbles most in four years \u2013 as it happened",
           "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-          "date": "Thu, 03 Dec 2026 14:56:34 GMT"
+          "date": "Thu, 03 Dec 2026 15:11:44 GMT"
         },
         {
           "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
           "date": "Thu, 03 Dec 2026 14:00:18 GMT"
-        },
-        {
-          "title": "Australia\u2019s planned AI copyright shake-up in doubt as Coalition declares it\u2019s \u2018not convinced\u2019",
-          "link": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-          "date": "Thu, 03 Dec 2026 14:00:18 GMT"
-        },
-        {
-          "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
-          "link": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
-          "date": "Thu, 03 Dec 2026 13:00:52 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "NSA Says AI Labs Have Broken Major Encryption Protocols, Tells Everyone to Drop Compromised Systems",
+          "link": "https://futurism.com/artificial-intelligence/nsa-ai-labs-broken-major-encryption-protocols",
+          "date": "Thu, 03 Dec 2026 10:22:10 -0500"
+        },
+        {
           "title": "Amazon Removing AI-Powered Toys After Series of \u201cChucky\u201d-Like Incidents",
           "link": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
           "date": "Wed, 02 Dec 2026 17:05:27 -0500"
@@ -546,11 +551,6 @@
           "title": "Politicians Scrambling to Ban Companies From Training AI on Your Work Emails",
           "link": "https://futurism.com/artificial-intelligence/politicians-ban-companies-ai-work-email-training",
           "date": "Wed, 02 Dec 2026 13:01:47 -0500"
-        },
-        {
-          "title": "Former OpenAI Researcher Says Superintelligent AI Is About to Make Gold Worthless",
-          "link": "https://futurism.com/future-society/former-openai-researcher-gold-worthless",
-          "date": "Wed, 02 Dec 2026 10:45:00 -0500"
         }
       ],
       "error": null
