@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:09:53.517583+00:00",
+  "generatedAt": "2026-12-03T04:08:55.790648+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "2026: The Year India\u2019s GCCs Evolved Into AICCs\u2014and Shed \u2018Back-Office\u2019 Label Forever",
+          "link": "https://analyticsindiamag.com/gcc/2026-the-year-indias-gccs-evolved-into-aiccs-and-shed-the-back-office-label-forever",
+          "date": "Thu, 03 Dec 2026 03:30:00 GMT"
+        },
+        {
           "title": "From Character.AI's Crisis to Rocket New's Shutdown: A Look Inside 2026's AI Graveyard",
           "link": "https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026",
           "date": "Wed, 02 Dec 2026 14:00:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Accenture, Jio Bet $480 Mn to Sell Autonomous AI to US, European Giants",
           "link": "https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture",
           "date": "Wed, 02 Dec 2026 12:24:08 GMT"
-        },
-        {
-          "title": "Celonis Unveils Enterprise AI Platform With New Context Model, Prediction Models",
-          "link": "https://analyticsindiamag.com/ai-news/celonis-unveils-enterprise-ai-platform-with-new-context-model-prediction-models",
-          "date": "Wed, 02 Dec 2026 11:56:33 GMT"
         }
       ],
       "error": null
