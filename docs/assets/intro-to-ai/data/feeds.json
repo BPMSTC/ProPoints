@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:13:16.381510+00:00",
+  "generatedAt": "2026-12-03T03:09:53.517583+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,11 @@
           "date": "Wed, 02 Dec 2026 15:00:34 GMT"
         },
         {
+          "title": "China clamps down on flood of \u2018vulgar\u2019 and \u2018homogeneous\u2019 AI microdramas",
+          "link": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "date": "Thu, 03 Dec 2026 03:00:38 GMT"
+        },
+        {
           "title": "Ministers announce CCTV camera trial in nurseries in England",
           "link": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
           "date": "Wed, 02 Dec 2026 22:30:33 GMT"
@@ -482,11 +487,6 @@
           "title": "'Better safer than sorry': Bernie Sanders declares AI a \u2018national emergency\u2019 \u2013 video",
           "link": "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
           "date": "Wed, 02 Dec 2026 21:12:38 GMT"
-        },
-        {
-          "title": "Anthony Albanese\u2019s reading list: which six books should the PM be reading this summer?",
-          "link": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
-          "date": "Wed, 02 Dec 2026 20:16:04 GMT"
         }
       ],
       "error": null
