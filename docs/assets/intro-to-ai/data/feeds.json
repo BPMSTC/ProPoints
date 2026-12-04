@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-04T13:06:29.603364+00:00",
+  "generatedAt": "2026-12-04T14:06:36.410394+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion",
+          "link": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/",
+          "date": "Fri, 04 Dec 2026 13:57:52 GMT"
+        },
         {
           "title": "Podcast: Government Malware Was on Apple\u2019s App Store for Months",
           "link": "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
@@ -24,11 +29,6 @@
           "title": "Graphic Designer for ISIS Sentenced to 15 Years in Prison",
           "link": "https://www.404media.co/graphic-designer-for-isis-sentenced-to-15-years-in-prison/",
           "date": "Thu, 03 Dec 2026 14:45:13 GMT"
-        },
-        {
-          "title": "Flock to Layoff More Than a Quarter of Staff After the Company\u2019s \u2018Most Challenging\u2019 Year Yet",
-          "link": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
-          "date": "Wed, 02 Dec 2026 18:32:28 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "date": "Fri, 04 Dec 2026 13:00:00 +0000"
+        },
+        {
           "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
           "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
           "date": "Fri, 04 Dec 2026 00:35:52 +0000"
@@ -126,11 +131,6 @@
           "title": "The most important indicator in AI hasn\u2019t turned red yet",
           "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
           "date": "Thu, 03 Dec 2026 19:59:55 +0000"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
-          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-          "date": "Thu, 03 Dec 2026 19:52:11 +0000"
         }
       ],
       "error": null
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "From chatbots to AI agents: Banco Guayaquil\u2019s next chapter in banking",
+          "link": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
+          "date": "Fri, 04 Dec 2026 13:59:30 +0000"
+        },
+        {
           "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
           "link": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
           "date": "Fri, 04 Dec 2026 10:49:11 +0000"
@@ -272,11 +277,6 @@
           "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
           "link": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
           "date": "Thu, 03 Dec 2026 23:08:39 +0000"
-        },
-        {
-          "title": "AI-accelerated attacks shrink a company takeover to four hours",
-          "link": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
-          "date": "Thu, 03 Dec 2026 21:59:36 +0000"
         }
       ],
       "error": null
@@ -464,6 +464,16 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "What\u2019s next for Nvidia and its beleaguered CEO Jensen Huang?",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+          "date": "Fri, 04 Dec 2026 13:15:27 GMT"
+        },
+        {
+          "title": "\u2018They\u2019re all trying to outsmart each other\u2019: how AI is distorting the jobs market for seekers and recruiters alike",
+          "link": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+          "date": "Fri, 04 Dec 2026 14:00:56 GMT"
+        },
+        {
           "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
           "link": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
           "date": "Fri, 04 Dec 2026 13:06:12 GMT"
@@ -477,16 +487,6 @@
           "title": "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
           "link": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
           "date": "Fri, 04 Dec 2026 10:00:42 GMT"
-        },
-        {
-          "title": "Plans for 140 datacentres in UK could see sector consume half country\u2019s 2025 electricity use",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-          "date": "Fri, 04 Dec 2026 07:00:38 GMT"
-        },
-        {
-          "title": "Trump seems more than willing to hand control to the Huang gang",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-          "date": "Fri, 04 Dec 2026 07:00:37 GMT"
         }
       ],
       "error": null
