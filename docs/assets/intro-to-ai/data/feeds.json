@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:09:37.779575+00:00",
+  "generatedAt": "2026-12-04T03:07:46.270538+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "link": "https://huggingface.co/blog/qwen4",
+          "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+        },
+        {
           "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "link": "https://huggingface.co/blog/allenai/molmo3",
           "date": "Thu, 03 Dec 2026 15:55:32 GMT"
@@ -380,11 +385,6 @@
           "title": "Voice Code Bench joins the Open ASR Leaderboard",
           "link": "https://huggingface.co/blog/voice-code-bench",
           "date": "Wed, 02 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-          "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "date": "Tue, 01 Dec 2026 15:50:26 GMT"
         }
       ],
       "error": null
