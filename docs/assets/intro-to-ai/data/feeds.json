@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:21:01.277816+00:00",
+  "generatedAt": "2026-12-04T01:27:37.275231+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+          "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "date": "Fri, 04 Dec 2026 00:35:52 +0000"
+        },
+        {
           "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
           "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
           "date": "Fri, 04 Dec 2026 00:14:12 +0000"
@@ -126,11 +131,6 @@
           "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
           "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
           "date": "Thu, 03 Dec 2026 19:52:11 +0000"
-        },
-        {
-          "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
-          "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-          "date": "Thu, 03 Dec 2026 17:36:34 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
