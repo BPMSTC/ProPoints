@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:07:49.102360+00:00",
+  "generatedAt": "2026-12-04T09:07:09.288260+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "LTM Opens Gemini Experience Centre in Bengaluru",
+          "link": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
+          "date": "Fri, 04 Dec 2026 08:55:06 GMT"
+        },
+        {
           "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
           "link": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
           "date": "Fri, 04 Dec 2026 06:00:12 GMT"
@@ -348,11 +353,6 @@
           "title": "India\u2019s Physical AI Data Boom Has a Dirty Secret",
           "link": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
           "date": "Thu, 03 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in \u2018Client Zero\u2019 Agentic AI Push",
-          "link": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
-          "date": "Thu, 03 Dec 2026 12:35:15 GMT"
         }
       ],
       "error": null
@@ -464,7 +464,12 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Thirst for power: rush to build 140 UK datacentres could blow up net zero goals",
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "date": "Fri, 04 Dec 2026 09:02:39 GMT"
+        },
+        {
+          "title": "Plans for 140 datacentres in UK could see sector consume half country\u2019s 2025 electricity use",
           "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
           "date": "Fri, 04 Dec 2026 07:00:38 GMT"
         },
@@ -482,11 +487,6 @@
           "title": "\u2018No longer a drill\u2019: has AI cracked encryption? \u2013 The Latest",
           "link": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
           "date": "Thu, 03 Dec 2026 17:48:00 GMT"
-        },
-        {
-          "title": "Ben Jennings on this year\u2019s Christmas list \u2013 cartoon",
-          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
-          "date": "Thu, 03 Dec 2026 17:41:34 GMT"
         }
       ],
       "error": null
