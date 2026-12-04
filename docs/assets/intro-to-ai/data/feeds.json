@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:05:17.420700+00:00",
+  "generatedAt": "2026-12-04T18:07:17.570498+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+          "date": "Fri, 04 Dec 2026 17:37:42 +0000"
+        },
+        {
+          "title": "Research roundup: 6 cool science stories we almost missed",
+          "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+          "date": "Fri, 04 Dec 2026 17:10:18 +0000"
+        },
+        {
           "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
           "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
           "date": "Fri, 04 Dec 2026 16:16:49 +0000"
@@ -407,16 +417,6 @@
           "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
           "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
           "date": "Fri, 04 Dec 2026 12:00:10 +0000"
-        },
-        {
-          "title": "The NSA's six steps to prepare for post-quantum cryptography",
-          "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-          "date": "Thu, 03 Dec 2026 22:46:16 +0000"
-        },
-        {
-          "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-          "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-          "date": "Thu, 03 Dec 2026 22:27:30 +0000"
         }
       ],
       "error": null
@@ -464,9 +464,14 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "From global regulation to \u2018kill switch\u2019: five ways the world could rein in AI",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-          "date": "Fri, 04 Dec 2026 14:47:55 GMT"
+          "title": "AI and the power to transform society",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+          "date": "Fri, 04 Dec 2026 17:30:44 GMT"
+        },
+        {
+          "title": "Last-minute scramble to inject more AI policies into Burnham\u2019s 10-year plan",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+          "date": "Fri, 04 Dec 2026 17:12:59 GMT"
         },
         {
           "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
@@ -479,14 +484,9 @@
           "date": "Fri, 04 Dec 2026 15:35:37 GMT"
         },
         {
-          "title": "King Charles warns \u2018little time to lose\u2019 to make AI safe at palace event",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-          "date": "Fri, 04 Dec 2026 14:40:51 GMT"
-        },
-        {
-          "title": "\u2018They\u2019re all trying to outsmart each other\u2019: how AI is distorting the jobs market for seekers and recruiters alike",
-          "link": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
-          "date": "Fri, 04 Dec 2026 14:00:56 GMT"
+          "title": "From global regulation to \u2018kill switch\u2019: five ways the world could rein in AI",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+          "date": "Fri, 04 Dec 2026 14:47:55 GMT"
         }
       ],
       "error": null
