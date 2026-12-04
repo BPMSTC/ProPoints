@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:07:31.917340+00:00",
+  "generatedAt": "2026-12-04T00:21:01.277816+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "date": "Fri, 04 Dec 2026 00:14:12 +0000"
+        },
+        {
           "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
           "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
           "date": "Thu, 03 Dec 2026 22:22:38 +0000"
@@ -126,11 +131,6 @@
           "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
           "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
           "date": "Thu, 03 Dec 2026 17:36:34 +0000"
-        },
-        {
-          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-          "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-          "date": "Thu, 03 Dec 2026 16:40:08 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,16 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "link": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "date": "Thu, 03 Dec 2026 23:46:33 +0000"
+        },
+        {
+          "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+          "link": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+          "date": "Thu, 03 Dec 2026 23:08:39 +0000"
+        },
+        {
           "title": "AI-accelerated attacks shrink a company takeover to four hours",
           "link": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
           "date": "Thu, 03 Dec 2026 21:59:36 +0000"
@@ -267,16 +277,6 @@
           "title": "Why math proofs are becoming essential as AI-powered attacks shrink to seconds",
           "link": "https://siliconangle.com/2026/12/03/math-proofs-essential-ai-attacks-speed-up-awsreinvent/",
           "date": "Thu, 03 Dec 2026 21:41:52 +0000"
-        },
-        {
-          "title": "Voice brings AI agent orchestration closer to customers",
-          "link": "https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/",
-          "date": "Thu, 03 Dec 2026 20:51:18 +0000"
-        },
-        {
-          "title": "Data agents and citizen developers advance shadow IT",
-          "link": "https://siliconangle.com/2026/12/03/data-agents-citizen-developers-shadow-it-awsreinvent/",
-          "date": "Thu, 03 Dec 2026 20:36:57 +0000"
         }
       ],
       "error": null
