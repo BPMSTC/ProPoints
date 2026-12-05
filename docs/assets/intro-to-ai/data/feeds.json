@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:06:38.723881+00:00",
+  "generatedAt": "2026-12-05T04:06:33.732022+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Satellite Internet Wants a Seat on India\u2019s Telecom Tower, Not Every Rooftop",
+          "link": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+          "date": "Sat, 05 Dec 2026 03:30:00 GMT"
+        },
+        {
           "title": "Huawei Could Make NVIDIA Irrelevant in China",
           "link": "https://analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china",
           "date": "Fri, 04 Dec 2026 12:49:32 GMT"
@@ -348,11 +353,6 @@
           "title": "The Jensen Huang Tragicomedy ft the US Senate",
           "link": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate",
           "date": "Fri, 04 Dec 2026 09:34:11 GMT"
-        },
-        {
-          "title": "LTM Opens Gemini Experience Centre in Bengaluru",
-          "link": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
-          "date": "Fri, 04 Dec 2026 08:55:06 GMT"
         }
       ],
       "error": null
