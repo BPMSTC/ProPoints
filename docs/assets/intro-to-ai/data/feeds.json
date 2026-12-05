@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:05:02.024865+00:00",
+  "generatedAt": "2026-12-05T12:07:38.628038+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "AI Can Build Almost Anything. But Can It Make It Good?",
+          "link": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+          "date": "Sat, 05 Dec 2026 11:30:00 GMT"
+        },
+        {
           "title": "Satellite Internet Wants a Seat on India\u2019s Telecom Tower, Not Every Rooftop",
           "link": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
           "date": "Sat, 05 Dec 2026 03:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
           "link": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
           "date": "Fri, 04 Dec 2026 10:36:35 GMT"
-        },
-        {
-          "title": "The Jensen Huang Tragicomedy ft the US Senate",
-          "link": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate",
-          "date": "Fri, 04 Dec 2026 09:34:11 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+          "date": "Sat, 05 Dec 2026 12:00:40 +0000"
+        },
+        {
           "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
           "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
           "date": "Fri, 04 Dec 2026 22:52:03 +0000"
@@ -412,11 +417,6 @@
           "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
           "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
           "date": "Fri, 04 Dec 2026 20:37:49 +0000"
-        },
-        {
-          "title": "Chrome will stop trusting popular HTTPS certificates in March",
-          "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-          "date": "Fri, 04 Dec 2026 20:09:20 +0000"
         }
       ],
       "error": null
@@ -464,9 +464,14 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-          "date": "Fri, 04 Dec 2026 22:13:48 GMT"
+          "title": "Trust me, I\u2019m a doctor \u2026 or am I? The AI medical influencers hawking you supplements you don\u2019t need",
+          "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+          "date": "Sat, 05 Dec 2026 12:00:27 GMT"
+        },
+        {
+          "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+          "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "date": "Sat, 05 Dec 2026 11:28:06 GMT"
         },
         {
           "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now\u2019s the time to decide | Gaby Hinsliff",
@@ -474,19 +479,14 @@
           "date": "Sat, 05 Dec 2026 07:00:19 GMT"
         },
         {
+          "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+          "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+          "date": "Fri, 04 Dec 2026 22:13:48 GMT"
+        },
+        {
           "title": "\u2018He has a very good bullshit detector\u2019: how Kanishka Narayan got the PM to take AI seriously",
           "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
           "date": "Fri, 04 Dec 2026 18:12:21 GMT"
-        },
-        {
-          "title": "AI and the power to transform society",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-          "date": "Fri, 04 Dec 2026 17:30:44 GMT"
-        },
-        {
-          "title": "Last-minute scramble to inject more AI policies into Burnham\u2019s 10-year plan",
-          "link": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-          "date": "Fri, 04 Dec 2026 17:12:59 GMT"
         }
       ],
       "error": null
