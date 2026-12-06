@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:06:01.552844+00:00",
+  "generatedAt": "2026-12-06T06:09:28.034409+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,11 @@
           "date": "Sat, 05 Dec 2026 15:20:27 GMT"
         },
         {
+          "title": "As datacentres multiply, so does the people\u2019s anger. The rebellion I witnessed is just the start | John Harris",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+          "date": "Sun, 06 Dec 2026 06:00:48 GMT"
+        },
+        {
           "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
           "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
           "date": "Sat, 05 Dec 2026 19:15:21 GMT"
@@ -482,11 +487,6 @@
           "title": "How a \u2018completely fake\u2019 phone call is linked to MI6 chief\u2019s warning about Russian cyber-attacks",
           "link": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
           "date": "Sat, 05 Dec 2026 13:31:47 GMT"
-        },
-        {
-          "title": "Trust me, I\u2019m a doctor \u2026 or am I? The AI medical influencers hawking you supplements you don\u2019t need",
-          "link": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
-          "date": "Sat, 05 Dec 2026 12:00:27 GMT"
         }
       ],
       "error": null
