@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:05:05.441558+00:00",
+  "generatedAt": "2026-12-06T14:05:12.035229+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs",
+          "link": "https://futurism.com/future-society/china-boss-ai-executive-replace-all-jobs",
+          "date": "Sun, 06 Dec 2026 08:50:00 -0500"
+        },
+        {
           "title": "Man Says He\u2019s Discovered a Top Tier Location for Panhandling: Directly Outside Anthropic\u2019s Headquarters in San Francisco",
           "link": "https://futurism.com/artificial-intelligence/anthropic-panhandling",
           "date": "Sun, 06 Dec 2026 06:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI",
           "link": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
           "date": "Sat, 05 Dec 2026 11:49:00 -0500"
-        },
-        {
-          "title": "Local Americans Beg Iran to Blow Up the Data Centers in Their Neighborhoods",
-          "link": "https://futurism.com/artificial-intelligence/local-americans-beg-iran-to-blow-up-the-data-centers-in-their-neighborhoods",
-          "date": "Sat, 05 Dec 2026 08:50:00 -0500"
         }
       ],
       "error": null
