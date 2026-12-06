@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-06T04:06:37.252191+00:00",
+  "generatedAt": "2026-12-06T05:06:01.552844+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
+          "link": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
+          "date": "Sun, 06 Dec 2026 04:41:24 GMT"
+        },
         {
           "title": "Behind the Blog: You Can Hear Everything",
           "link": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
@@ -24,11 +29,6 @@
           "title": "Alien Life on Mars Could Be Hiding Underground, Scientists Say",
           "link": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
           "date": "Thu, 03 Dec 2026 19:00:00 GMT"
-        },
-        {
-          "title": "'Challenging' might be an understatement",
-          "link": "https://www.404media.co/challenging-might-be-an-understatement/",
-          "date": "Thu, 03 Dec 2026 17:30:19 GMT"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
