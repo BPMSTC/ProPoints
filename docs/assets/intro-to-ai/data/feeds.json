@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:05:33.952660+00:00",
+  "generatedAt": "2026-12-06T17:04:40.103109+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+          "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "date": "Sun, 06 Dec 2026 16:32:36 +0000"
+        },
+        {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
           "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
           "date": "Sat, 05 Dec 2026 20:22:40 +0000"
@@ -126,11 +131,6 @@
           "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
           "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
           "date": "Sat, 05 Dec 2026 01:29:08 +0000"
-        },
-        {
-          "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-          "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "date": "Sat, 05 Dec 2026 00:14:47 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
