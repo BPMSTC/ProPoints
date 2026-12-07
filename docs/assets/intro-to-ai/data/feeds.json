@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:08:12.915739+00:00",
+  "generatedAt": "2026-12-07T05:07:13.517331+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
+          "link": "https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026",
+          "date": "Mon, 07 Dec 2026 04:30:00 GMT"
+        },
+        {
           "title": "No Wonder 'Slopaganda' is Oxford\u2019s Word of the Year for 2026",
           "link": "https://analyticsindiamag.com/ai-trends/no-wonder-slopaganda-was-oxfords-word-of-the-year-for-2026",
           "date": "Sun, 06 Dec 2026 07:02:26 GMT"
@@ -348,11 +353,6 @@
           "title": "Huawei Could Make NVIDIA Irrelevant in China",
           "link": "https://analyticsindiamag.com/global-tech/huawei-could-make-nvidia-irrelevant-in-china",
           "date": "Fri, 04 Dec 2026 12:49:32 GMT"
-        },
-        {
-          "title": "Samsung Says It Has Land Secured for 11 US Chip Factories",
-          "link": "https://analyticsindiamag.com/ai-news/samsung-says-it-has-land-secured-for-11-us-chip-factories",
-          "date": "Fri, 04 Dec 2026 12:01:19 GMT"
         }
       ],
       "error": null
