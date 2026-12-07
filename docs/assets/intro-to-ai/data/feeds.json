@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-07T15:06:07.550484+00:00",
+  "generatedAt": "2026-12-07T16:06:38.880641+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "State Attorneys General Are Looking Into Apple Watch\u2019s Always Listening AI Features",
+          "link": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+          "date": "Mon, 07 Dec 2026 15:51:01 GMT"
+        },
         {
           "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
           "link": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
@@ -24,11 +29,6 @@
           "title": "Podcast: Government Malware Was on Apple\u2019s App Store for Months",
           "link": "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
           "date": "Thu, 03 Dec 2026 19:39:03 GMT"
-        },
-        {
-          "title": "Alien Life on Mars Could Be Hiding Underground, Scientists Say",
-          "link": "https://www.404media.co/alien-life-on-mars-could-be-hiding-underground-scientists-say/",
-          "date": "Thu, 03 Dec 2026 19:00:00 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "date": "Mon, 07 Dec 2026 15:47:33 +0000"
+        },
+        {
           "title": "Tesla, SpaceX call off merger over disagreements on valuation",
           "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
           "date": "Mon, 07 Dec 2026 14:09:15 +0000"
@@ -126,11 +131,6 @@
           "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
           "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
           "date": "Sun, 06 Dec 2026 21:42:49 +0000"
-        },
-        {
-          "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
-          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-          "date": "Sun, 06 Dec 2026 21:03:40 +0000"
         }
       ],
       "error": null
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Harness Adapters for All, Now!",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "date": "Mon, 07 Dec 2026 00:00:00 GMT"
+        },
+        {
           "title": "Ash: a leading Physical AI model built for the edge",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "date": "Fri, 04 Dec 2026 15:30:06 GMT"
@@ -380,11 +385,6 @@
           "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
           "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
           "date": "Thu, 03 Dec 2026 05:01:31 GMT"
-        },
-        {
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "date": "Wed, 02 Dec 2026 15:06:47 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,11 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+          "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+          "date": "Mon, 07 Dec 2026 15:15:45 +0000"
+        },
         {
           "title": "A love letter to arcades: How I helped make Arcade Dreams",
           "link": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
@@ -412,11 +417,6 @@
           "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
           "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
           "date": "Mon, 07 Dec 2026 12:18:49 +0000"
-        },
-        {
-          "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-          "date": "Sun, 06 Dec 2026 17:29:12 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "Why Europe\u2019s progressive parties should use strategic foresight to reclaim the future",
+          "link": "https://theconversation.com/why-europes-progressive-parties-should-use-strategic-foresight-to-reclaim-the-future-297560",
+          "date": "2026-12-07T15:28:31Z"
+        },
         {
           "title": "Nvidia Jensen Huang scandal exemplifies Ayn Rand-inspired myth of the founder that puts tech\u2019s tremendous power in hands of a few idolized leaders",
           "link": "https://theconversation.com/nvidia-jensen-huang-scandal-exemplifies-ayn-rand-inspired-myth-of-the-founder-that-puts-techs-tremendous-power-in-hands-of-a-few-idolized-leaders-280883",
@@ -450,11 +455,6 @@
           "title": "Human babies are better than AI at learning language",
           "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
           "date": "2026-12-06T19:11:20Z"
-        },
-        {
-          "title": "China\u2019s AI industry may be helping to destabilise Western economies",
-          "link": "https://theconversation.com/chinas-ai-industry-may-be-helping-to-destabilise-western-economies-296801",
-          "date": "2026-12-04T10:55:46Z"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Bitcoin Has Collapsed Spectacularly as Fear Spreads of AI Cracking Its Cryptography",
+          "link": "https://futurism.com/future-society/bitcoin-collapsed-fear-ai-cryptography",
+          "date": "Mon, 07 Dec 2026 10:36:27 -0500"
+        },
+        {
           "title": "City Manager Prompts ChatGPT \u201cReword This Without Sound[ing] Like We Broke the Law\u201d While Doing the Funniest Possible Thing",
           "link": "https://futurism.com/artificial-intelligence/city-manager-chatgpt-ordinance-draft-ai-chatbot",
           "date": "Sun, 06 Dec 2026 13:49:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Man Says He\u2019s Discovered a Top Tier Location for Panhandling: Directly Outside Anthropic\u2019s Headquarters in San Francisco",
           "link": "https://futurism.com/artificial-intelligence/anthropic-panhandling",
           "date": "Sun, 06 Dec 2026 06:50:00 -0500"
-        },
-        {
-          "title": "This Specific AI Video Is Tearing Society Apart",
-          "link": "https://futurism.com/artificial-intelligence/ai-video-society-apart",
-          "date": "Sat, 05 Dec 2026 14:49:00 -0500"
         }
       ],
       "error": null
