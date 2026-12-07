@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:06:25.885695+00:00",
+  "generatedAt": "2026-12-07T11:10:21.139724+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "LG Energy Solution Resumes Production at 7 Plants After Cyberattack",
+          "link": "https://analyticsindiamag.com/ai-news/lg-energy-solution-resumes-production-at-seven-plants-after-cyberattack",
+          "date": "Mon, 07 Dec 2026 10:12:58 GMT"
+        },
+        {
           "title": "Satya Nadella Says AI\u2019s Economic Value Matters More Than Model Intelligence",
           "link": "https://analyticsindiamag.com/ai-news/satya-nadella-says-ais-economic-value-matters-more-than-model-intelligence",
           "date": "Mon, 07 Dec 2026 09:52:09 GMT"
@@ -348,11 +353,6 @@
           "title": "'AI is Making Software Cheap, IT Firms Must Sell Something Else,' Says Nagarro's Anurag Sahay",
           "link": "https://analyticsindiamag.com/ai-features/ai-is-making-software-cheap-it-firms-must-sell-something-else-says-nagarros-anurag-sahay",
           "date": "Mon, 07 Dec 2026 08:16:07 GMT"
-        },
-        {
-          "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026",
-          "date": "Mon, 07 Dec 2026 04:30:00 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "UK business secretary rejects calls for new law to regulate AI",
-          "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-          "date": "Sun, 06 Dec 2026 10:28:41 GMT"
+          "title": "A TV channel where I\u2019m the star? Great, as long as it\u2019s not based on my actual life",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
+          "date": "Mon, 07 Dec 2026 11:00:23 GMT"
         },
         {
           "title": "Magnifica Humanitas by Pope Leo review \u2013 an urgent message on AI that everyone should hear",
