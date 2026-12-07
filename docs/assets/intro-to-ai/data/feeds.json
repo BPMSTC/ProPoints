@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-07T16:06:38.880641+00:00",
+  "generatedAt": "2026-12-07T17:05:19.992177+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Do you hear what I hear?",
+          "link": "https://www.404media.co/do-you-hear-what-i-hear/",
+          "date": "Mon, 07 Dec 2026 16:17:48 GMT"
+        },
+        {
+          "title": "Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)",
+          "link": "https://www.404media.co/podcast-meta-muse-vanniall/",
+          "date": "Mon, 07 Dec 2026 16:08:32 GMT"
+        },
         {
           "title": "State Attorneys General Are Looking Into Apple Watch\u2019s Always Listening AI Features",
           "link": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
@@ -19,16 +29,6 @@
           "title": "Behind the Blog: You Can Hear Everything",
           "link": "https://www.404media.co/behind-the-blog-you-can-hear-everything/",
           "date": "Fri, 04 Dec 2026 16:29:13 GMT"
-        },
-        {
-          "title": "The U.S. Government Wants to Mine the Moon and Make $300 Billion",
-          "link": "https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/",
-          "date": "Fri, 04 Dec 2026 13:57:52 GMT"
-        },
-        {
-          "title": "Podcast: Government Malware Was on Apple\u2019s App Store for Months",
-          "link": "https://www.404media.co/podcast-government-malware-was-on-apples-app-store-for-months/",
-          "date": "Thu, 03 Dec 2026 19:39:03 GMT"
         }
       ],
       "error": null
@@ -70,7 +70,12 @@
       "url": "https://aiacceleratorinstitute.com/rss/",
       "items": [
         {
-          "title": "What a 400-screen migration reveals about the limits of AI-assisted development",
+          "title": "Nebius on open models,  inference, and owning your AI",
+          "link": "https://www.aiacceleratorinstitute.com/nebius-on-open-models-inference-and-owning-your-ai-2/",
+          "date": "Mon, 07 Dec 2026 16:47:09 GMT"
+        },
+        {
+          "title": "What a 400-screen migration  reveals about the limits of AI-assisted development",
           "link": "https://www.aiacceleratorinstitute.com/what-a-400-screen-migration-reveals-about-the-limits-of-ai-assisted-development/",
           "date": "Mon, 07 Dec 2026 08:59:30 GMT"
         },
@@ -88,11 +93,6 @@
           "title": "Your AI agents might be  colluding behind your back",
           "link": "https://www.aiacceleratorinstitute.com/your-ai-agents-might-be-colluding-behind-your-back-2/",
           "date": "Tue, 01 Dec 2026 11:22:32 GMT"
-        },
-        {
-          "title": "London's AI agents are leaving the lab.  Here's who is building them",
-          "link": "https://www.aiacceleratorinstitute.com/londons-ai-agents-are-leaving-the-lab-heres-who-is-building-them/",
-          "date": "Wed, 25 Nov 2026 16:24:04 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Ars Live: How to make sure AI benefits society",
+          "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "date": "Mon, 07 Dec 2026 16:00:39 +0000"
+        },
+        {
           "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
           "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
           "date": "Mon, 07 Dec 2026 15:15:45 +0000"
@@ -412,11 +417,6 @@
           "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
           "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
           "date": "Mon, 07 Dec 2026 13:20:40 +0000"
-        },
-        {
-          "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-          "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-          "date": "Mon, 07 Dec 2026 12:18:49 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "AI can sound like an expert scientist \u2013 but does it actually know what it\u2019s talking about?",
+          "link": "https://theconversation.com/ai-can-sound-like-an-expert-scientist-but-does-it-actually-know-what-its-talking-about-297312",
+          "date": "2026-12-07T16:17:16Z"
+        },
         {
           "title": "Why Europe\u2019s progressive parties should use strategic foresight to reclaim the future",
           "link": "https://theconversation.com/why-europes-progressive-parties-should-use-strategic-foresight-to-reclaim-the-future-297560",
@@ -450,11 +455,6 @@
           "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
           "link": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832",
           "date": "2026-12-06T19:11:32Z"
-        },
-        {
-          "title": "Human babies are better than AI at learning language",
-          "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
-          "date": "2026-12-06T19:11:20Z"
         }
       ],
       "error": null
