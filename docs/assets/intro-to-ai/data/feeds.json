@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:10:21.139724+00:00",
+  "generatedAt": "2026-12-07T12:08:49.553104+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Owning AI Infrastructure Won\u2019t Win Indian IT the Enterprise AI Budget",
+          "link": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget",
+          "date": "Mon, 07 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "title": "Vibe Coding Startup Anything Shuts AI App Builder, To Take Hosted Apps Offline on January 4",
+          "link": "https://analyticsindiamag.com/ai-news/vibe-coding-startup-anything-shuts-ai-app-builder-takes-hosted-apps-offline-on-january-4",
+          "date": "Mon, 07 Dec 2026 11:44:42 GMT"
+        },
+        {
+          "title": "Adani Group to Invest \u20b91 Lakh Crore in Telangana Data Centres Over 5 Years",
+          "link": "https://analyticsindiamag.com/ai-news/adani-group-to-invest-rs-1-lakh-crore-in-telangana-data-centres-over-five-years",
+          "date": "Mon, 07 Dec 2026 11:31:47 GMT"
+        },
+        {
+          "title": "Most Claude Models Did Not Need Supercomputer for Training",
+          "link": "https://analyticsindiamag.com/ai-news/most-claude-models-trained-below-10-flops-says-anthropic-co-founder",
+          "date": "Mon, 07 Dec 2026 11:29:27 GMT"
+        },
+        {
           "title": "LG Energy Solution Resumes Production at 7 Plants After Cyberattack",
           "link": "https://analyticsindiamag.com/ai-news/lg-energy-solution-resumes-production-at-seven-plants-after-cyberattack",
           "date": "Mon, 07 Dec 2026 10:12:58 GMT"
-        },
-        {
-          "title": "Satya Nadella Says AI\u2019s Economic Value Matters More Than Model Intelligence",
-          "link": "https://analyticsindiamag.com/ai-news/satya-nadella-says-ais-economic-value-matters-more-than-model-intelligence",
-          "date": "Mon, 07 Dec 2026 09:52:09 GMT"
-        },
-        {
-          "title": "HCLTech Explores $500 Million AI and Deeptech Investment Fund: Report",
-          "link": "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report",
-          "date": "Mon, 07 Dec 2026 08:53:35 GMT"
-        },
-        {
-          "title": "Shivnath Thukral to Join Google as VP of Government Affairs and Public Policy for India",
-          "link": "https://analyticsindiamag.com/ai-news/shivnath-thukral-to-join-google-as-vp-of-government-affairs-and-public-policy-for-india",
-          "date": "Mon, 07 Dec 2026 08:49:04 GMT"
-        },
-        {
-          "title": "'AI is Making Software Cheap, IT Firms Must Sell Something Else,' Says Nagarro's Anurag Sahay",
-          "link": "https://analyticsindiamag.com/ai-features/ai-is-making-software-cheap-it-firms-must-sell-something-else-says-nagarros-anurag-sahay",
-          "date": "Mon, 07 Dec 2026 08:16:07 GMT"
         }
       ],
       "error": null
