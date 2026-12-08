@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:07:42.258284+00:00",
+  "generatedAt": "2026-12-08T09:06:56.285904+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
+          "link": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+          "date": "Tue, 08 Dec 2026 08:59:56 GMT"
+        },
+        {
+          "title": "From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026",
+          "link": "https://analyticsindiamag.com/ai-features/from-radar-eyes-to-orbital-ai-indian-space-startups-that-reached-orbit-in-2026",
+          "date": "Tue, 08 Dec 2026 08:09:14 GMT"
+        },
+        {
           "title": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
           "link": "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media",
           "date": "Tue, 08 Dec 2026 07:30:00 GMT"
@@ -343,16 +353,6 @@
           "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
           "link": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
           "date": "Tue, 08 Dec 2026 05:23:41 GMT"
-        },
-        {
-          "title": "Every GCC That Opened in India in 2026",
-          "link": "https://analyticsindiamag.com/gcc/gccs-that-opened-in-india-2026",
-          "date": "Tue, 08 Dec 2026 04:30:00 GMT"
-        },
-        {
-          "title": "YourNest Ventures Backs Deep Tech With New \u20b91,500 Cr Fund IV",
-          "link": "https://analyticsindiamag.com/ai-news/yournest-ventures-backs-deep-tech-focus-with-new-1500-crore-fund-iv",
-          "date": "Tue, 08 Dec 2026 03:26:28 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
+          "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+          "date": "Tue, 08 Dec 2026 08:53:06 +0000"
+        },
+        {
           "title": "Tidal Is Building a Safe Haven From AI Music Slop",
           "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
           "date": "Sun, 06 Dec 2026 12:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
           "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
           "date": "Fri, 04 Dec 2026 10:30:00 +0000"
-        },
-        {
-          "title": "Jensen Huang\u2019s Story Keeps Changing",
-          "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-          "date": "Thu, 03 Dec 2026 22:13:08 +0000"
         }
       ],
       "error": null
