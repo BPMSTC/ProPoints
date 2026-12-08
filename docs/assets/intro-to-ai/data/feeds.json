@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:06:56.285904+00:00",
+  "generatedAt": "2026-12-08T10:06:32.602329+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on AI Models",
+          "link": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+          "date": "Tue, 08 Dec 2026 09:34:58 GMT"
+        },
+        {
           "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
           "link": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
           "date": "Tue, 08 Dec 2026 08:59:56 GMT"
@@ -348,11 +353,6 @@
           "title": "Mela Ventures Targets Deep Tech Startups With New \u20b91,000 Crore Fund",
           "link": "https://analyticsindiamag.com/ai-news/mela-ventures-targets-deep-tech-startups-with-new-1000-crore-fund",
           "date": "Tue, 08 Dec 2026 06:55:37 GMT"
-        },
-        {
-          "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
-          "link": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
-          "date": "Tue, 08 Dec 2026 05:23:41 GMT"
         }
       ],
       "error": null
