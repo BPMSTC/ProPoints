@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:15:45.152348+00:00",
+  "generatedAt": "2026-12-08T01:07:09.339065+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -464,7 +464,7 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "From tax cuts to AI: Schumer outlines Democrats\u2019 priorities for next Congress",
+          "title": "From healthcare to AI: Schumer outlines Democrats\u2019 priorities for next Congress",
           "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
           "date": "Mon, 07 Dec 2026 23:36:26 GMT"
         },
