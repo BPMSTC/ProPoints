@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:06:31.526332+00:00",
+  "generatedAt": "2026-12-08T08:07:42.258284+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+          "link": "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media",
+          "date": "Tue, 08 Dec 2026 07:30:00 GMT"
+        },
+        {
           "title": "Mela Ventures Targets Deep Tech Startups With New \u20b91,000 Crore Fund",
           "link": "https://analyticsindiamag.com/ai-news/mela-ventures-targets-deep-tech-startups-with-new-1000-crore-fund",
           "date": "Tue, 08 Dec 2026 06:55:37 GMT"
@@ -348,11 +353,6 @@
           "title": "YourNest Ventures Backs Deep Tech With New \u20b91,500 Cr Fund IV",
           "link": "https://analyticsindiamag.com/ai-news/yournest-ventures-backs-deep-tech-focus-with-new-1500-crore-fund-iv",
           "date": "Tue, 08 Dec 2026 03:26:28 GMT"
-        },
-        {
-          "title": "Apple Says TSMC Arizona Fab Will Make 100 Mn Chips for Its Products",
-          "link": "https://analyticsindiamag.com/ai-news/apple-says-tsmc-arizona-fab-will-make-100-mn-chips-for-its-products",
-          "date": "Tue, 08 Dec 2026 03:23:33 GMT"
         }
       ],
       "error": null
@@ -361,6 +361,11 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
+        {
+          "title": "Post-quantum SSH on the Hub",
+          "link": "https://huggingface.co/blog/ssh-post-quantum",
+          "date": "Tue, 08 Dec 2026 00:00:00 GMT"
+        },
         {
           "title": "Harness Adapters for All, Now!",
           "link": "https://huggingface.co/blog/harness-adapters-for-all",
@@ -380,11 +385,6 @@
           "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "link": "https://huggingface.co/blog/allenai/molmo3",
           "date": "Thu, 03 Dec 2026 15:55:32 GMT"
-        },
-        {
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "date": "Thu, 03 Dec 2026 05:01:31 GMT"
         }
       ],
       "error": null
