@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:05:30.984870+00:00",
+  "generatedAt": "2026-12-08T00:15:45.152348+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "date": "Mon, 07 Dec 2026 23:21:34 +0000"
+        },
+        {
           "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
           "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
           "date": "Mon, 07 Dec 2026 21:23:35 +0000"
@@ -126,11 +131,6 @@
           "title": "Tesla, SpaceX call off merger over disagreements on valuation",
           "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
           "date": "Mon, 07 Dec 2026 14:09:15 +0000"
-        },
-        {
-          "title": "Cohere updates its open source transcription model, launches a nano version",
-          "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-          "date": "Mon, 07 Dec 2026 14:00:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,12 +254,17 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "AI employee startup Viktor bags $100M in fresh funding",
+          "link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+          "date": "Mon, 07 Dec 2026 23:15:33 +0000"
+        },
+        {
           "title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
           "link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
           "date": "Mon, 07 Dec 2026 22:25:51 +0000"
         },
         {
-          "title": "SpaceX, Tesla end merger talks after price disagreements",
+          "title": "SpaceX, Tesla end merger talks after price disagreements, TSLA stock dives",
           "link": "https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/",
           "date": "Mon, 07 Dec 2026 21:15:29 +0000"
         },
@@ -272,11 +277,6 @@
           "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
           "link": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
           "date": "Mon, 07 Dec 2026 13:00:24 +0000"
-        },
-        {
-          "title": "Beyond AI experimentation: Banco Santa Cruz maps its agentic future",
-          "link": "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters/",
-          "date": "Sun, 06 Dec 2026 20:11:06 +0000"
         }
       ],
       "error": null
@@ -464,6 +464,11 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "From tax cuts to AI: Schumer outlines Democrats\u2019 priorities for next Congress",
+          "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+          "date": "Mon, 07 Dec 2026 23:36:26 GMT"
+        },
+        {
           "title": "Is this what life in wartime looks like? | Brief letters",
           "link": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
           "date": "Mon, 07 Dec 2026 17:30:18 GMT"
@@ -482,11 +487,6 @@
           "title": "Magnifica Humanitas by Pope Leo review \u2013 an urgent message on AI that everyone should hear",
           "link": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
           "date": "Mon, 07 Dec 2026 07:00:18 GMT"
-        },
-        {
-          "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
-          "link": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-          "date": "Mon, 07 Dec 2026 06:00:17 GMT"
         }
       ],
       "error": null
