@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-08T13:06:29.934176+00:00",
+  "generatedAt": "2026-12-08T14:06:23.679049+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Americans Don\u2019t Think Sentient AI Should Have Rights, Increasingly Hate It",
+          "link": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+          "date": "Tue, 08 Dec 2026 13:31:38 GMT"
+        },
         {
           "title": "\u2018War Thunder\u2019 Forum, Famous for Leaking Government Secrets, Is Shutting Down",
           "link": "https://www.404media.co/war-thunder-shutting-down/",
@@ -24,11 +29,6 @@
           "title": "State Attorneys General Are Looking Into Apple Watch\u2019s Always Listening AI Features",
           "link": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
           "date": "Mon, 07 Dec 2026 15:51:01 GMT"
-        },
-        {
-          "title": "This Animal Can Live Longer Than 1,000 Years, Scientists Discover",
-          "link": "https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/",
-          "date": "Sun, 06 Dec 2026 04:41:24 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+          "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+          "date": "Tue, 08 Dec 2026 14:00:00 +0000"
+        },
+        {
           "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
           "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
           "date": "Tue, 08 Dec 2026 11:00:00 +0000"
@@ -126,11 +131,6 @@
           "title": "Suno wants to redefine what counts as AI-generated music with new label",
           "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
           "date": "Mon, 07 Dec 2026 20:00:00 +0000"
-        },
-        {
-          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-          "date": "Mon, 07 Dec 2026 15:47:33 +0000"
         }
       ],
       "error": null
@@ -254,29 +254,29 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
-          "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
-          "link": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
-          "date": "Tue, 08 Dec 2026 01:49:28 +0000"
+          "title": "Inco AI raises $45M seed round to automate AI inference optimization at scale",
+          "link": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+          "date": "Tue, 08 Dec 2026 14:00:56 +0000"
         },
         {
-          "title": "AI employee startup Viktor bags $100M in fresh funding",
-          "link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
-          "date": "Mon, 07 Dec 2026 23:15:33 +0000"
+          "title": "LeapXpert Communications Platform 4.0 brings AI agents into live client conversations",
+          "link": "https://siliconangle.com/2026/12/08/leapxpert-communications-platform-4-0-brings-ai-agents-into-live-client-conversations/",
+          "date": "Tue, 08 Dec 2026 14:00:52 +0000"
         },
         {
-          "title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
-          "link": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
-          "date": "Mon, 07 Dec 2026 22:25:51 +0000"
+          "title": "Crystil raises $6M to tie enterprise AI spend to the teams and customers behind it",
+          "link": "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
+          "date": "Tue, 08 Dec 2026 14:00:36 +0000"
         },
         {
-          "title": "SpaceX, Tesla end merger talks after price disagreements, TSLA stock dives",
-          "link": "https://siliconangle.com/2026/12/07/spacex-tesla-end-merger-talks-after-price-disagreements/",
-          "date": "Mon, 07 Dec 2026 21:15:29 +0000"
+          "title": "Diagrid brings durable execution to AI agents on Amazon Bedrock AgentCore Runtime",
+          "link": "https://siliconangle.com/2026/12/08/diagrid-brings-durable-execution-to-ai-agents-on-amazon-bedrock-agentcore-runtime/",
+          "date": "Tue, 08 Dec 2026 14:00:23 +0000"
         },
         {
-          "title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
-          "link": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
-          "date": "Mon, 07 Dec 2026 17:22:57 +0000"
+          "title": "Red Hat expands AI platform to govern autonomous agents and distributed inference",
+          "link": "https://siliconangle.com/2026/12/08/red-hat-expands-ai-platform-to-govern-autonomous-agents-and-distributed-inference/",
+          "date": "Tue, 08 Dec 2026 14:00:10 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "After efficiency and performance, Lucid\u2019s new platform focuses on cost",
+          "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+          "date": "Tue, 08 Dec 2026 14:00:17 +0000"
+        },
+        {
           "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
           "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
           "date": "Tue, 08 Dec 2026 02:25:21 +0000"
@@ -412,11 +417,6 @@
           "title": "California orders wireless carriers to publish accurate signal strength maps",
           "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
           "date": "Mon, 07 Dec 2026 21:41:12 +0000"
-        },
-        {
-          "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-          "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-          "date": "Mon, 07 Dec 2026 19:02:43 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "AI might be skewing intelligence analysts\u2019 thinking",
+          "link": "https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942",
+          "date": "2026-12-08T13:14:03Z"
+        },
         {
           "title": "AI can sound like an expert scientist \u2013 but does it actually know what it\u2019s talking about?",
           "link": "https://theconversation.com/ai-can-sound-like-an-expert-scientist-but-does-it-actually-know-what-its-talking-about-297312",
@@ -450,11 +455,6 @@
           "title": "Soon, the tax office will have to tell businesses more about how it uses AI. But there\u2019s a catch",
           "link": "https://theconversation.com/soon-the-tax-office-will-have-to-tell-businesses-more-about-how-it-uses-ai-but-theres-a-catch-296679",
           "date": "2026-12-07T02:49:20Z"
-        },
-        {
-          "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
-          "link": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832",
-          "date": "2026-12-06T19:11:32Z"
         }
       ],
       "error": null
@@ -464,9 +464,14 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "AI is helping people break up - and also driving couples apart: \u2018Chat said, don\u2019t cheat on your girlfriend\u2019",
-          "link": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
-          "date": "Tue, 08 Dec 2026 12:00:38 GMT"
+          "title": "\u2018Build a preteen\u2019: how innocent photos of children are being turned into explicit sexual abuse material",
+          "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+          "date": "Tue, 08 Dec 2026 14:00:42 GMT"
+        },
+        {
+          "title": "Labor unions representing 200 million workers issue report calling for AI regulation and policymaking",
+          "link": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+          "date": "Tue, 08 Dec 2026 14:00:41 GMT"
         },
         {
           "title": "AI\u2019s cryptography breakthroughs present a danger \u2013 and an opportunity | Bruce Schneier",
@@ -474,19 +479,14 @@
           "date": "Tue, 08 Dec 2026 12:00:39 GMT"
         },
         {
+          "title": "AI is helping people break up - and also driving couples apart: \u2018Chat said, don\u2019t cheat on your girlfriend\u2019",
+          "link": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+          "date": "Tue, 08 Dec 2026 12:00:38 GMT"
+        },
+        {
           "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
           "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
           "date": "Tue, 08 Dec 2026 11:01:22 GMT"
-        },
-        {
-          "title": "OpenAI claims breakthrough on century-old mathematics question",
-          "link": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-          "date": "Tue, 08 Dec 2026 11:00:48 GMT"
-        },
-        {
-          "title": "\u2018British FBI\u2019 may fall outside freedom of information laws, rights groups warn",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
-          "date": "Tue, 08 Dec 2026 07:00:53 GMT"
         }
       ],
       "error": null
@@ -592,6 +592,11 @@
       "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml",
       "items": [
         {
+          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+          "date": "Tue, 08 Dec 2026 07:30:59 EST"
+        },
+        {
           "title": "A tiny electronic device that learns like the brain could transform AI",
           "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
           "date": "Tue, 01 Dec 2026 07:25:47 EST"
@@ -610,11 +615,6 @@
           "title": "Princeton scientists build a computer with living brain cells that could transform AI",
           "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
           "date": "Mon, 30 Nov 2026 19:06:49 EST"
-        },
-        {
-          "title": "What is a thought made of? Why human consciousness may be beyond AI\u2019s reach",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-          "date": "Wed, 25 Nov 2026 04:30:54 EST"
         }
       ],
       "error": null
