@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:06:21.758762+00:00",
+  "generatedAt": "2026-12-08T06:10:03.798137+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
+          "link": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
+          "date": "Tue, 08 Dec 2026 05:23:41 GMT"
+        },
+        {
           "title": "Every GCC That Opened in India in 2026",
           "link": "https://analyticsindiamag.com/gcc/gccs-that-opened-in-india-2026",
           "date": "Tue, 08 Dec 2026 04:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day",
           "link": "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day",
           "date": "Tue, 08 Dec 2026 03:22:21 GMT"
-        },
-        {
-          "title": "Owning AI Infrastructure Won\u2019t Win Indian IT the Enterprise AI Budget",
-          "link": "https://analyticsindiamag.com/ai-features/owning-ai-infrastructure-wont-win-indian-it-the-enterprise-ai-budget",
-          "date": "Mon, 07 Dec 2026 12:00:00 GMT"
         }
       ],
       "error": null
