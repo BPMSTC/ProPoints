@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:05:57.931918+00:00",
+  "generatedAt": "2026-12-09T23:06:12.331986+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "date": "Wed, 09 Dec 2026 22:26:39 +0000"
+        },
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "date": "Wed, 09 Dec 2026 22:19:32 +0000"
+        },
+        {
           "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
           "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
           "date": "Wed, 09 Dec 2026 21:48:56 +0000"
@@ -121,16 +131,6 @@
           "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
           "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
           "date": "Wed, 09 Dec 2026 20:53:13 +0000"
-        },
-        {
-          "title": "AI\u2019s Jevons paradox may be losing steam",
-          "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-          "date": "Wed, 09 Dec 2026 20:04:30 +0000"
-        },
-        {
-          "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
-          "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-          "date": "Wed, 09 Dec 2026 19:00:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "NASA's Mars Odyssey orbiter ends record-setting mission",
+          "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "date": "Wed, 09 Dec 2026 23:04:03 +0000"
+        },
+        {
+          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+          "date": "Wed, 09 Dec 2026 22:18:23 +0000"
+        },
+        {
           "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
           "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
           "date": "Wed, 09 Dec 2026 21:49:28 +0000"
@@ -407,16 +417,6 @@
           "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
           "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
           "date": "Wed, 09 Dec 2026 21:15:28 +0000"
-        },
-        {
-          "title": "Google will spin up quantum computer at MIT in 2028",
-          "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-          "date": "Wed, 09 Dec 2026 20:36:12 +0000"
-        },
-        {
-          "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-          "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-          "date": "Wed, 09 Dec 2026 20:25:04 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 09 Dec 2026 17:11:36 GMT"
         },
         {
+          "title": "Amazon trials step-climbing robot delivery dog in Texas",
+          "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+          "date": "Wed, 09 Dec 2026 22:39:12 GMT"
+        },
+        {
           "title": "Elizabeth Warren suggests jail time for AI executives who \u2018put people at risk\u2019",
           "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
           "date": "Wed, 09 Dec 2026 21:20:38 GMT"
@@ -482,11 +487,6 @@
           "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
           "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
           "date": "Wed, 09 Dec 2026 18:04:35 GMT"
-        },
-        {
-          "title": "Nicola Jennings on artificial intelligence \u2013 cartoon",
-          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
-          "date": "Wed, 09 Dec 2026 17:32:04 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+          "date": "Wed, 09 Dec 2026 22:45:59 +0000"
+        },
+        {
           "title": "OpenAI \u2018Power Users\u2019 Are Driving Up Water and Energy Use",
           "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
           "date": "Wed, 09 Dec 2026 21:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
           "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
           "date": "Wed, 09 Dec 2026 11:45:00 +0000"
-        },
-        {
-          "title": "Google Wants AI Art to Grow Up\u2014and Hired an Ex-Apple Designer to Lead the Effort",
-          "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-          "date": "Tue, 08 Dec 2026 17:00:00 +0000"
         }
       ],
       "error": null
