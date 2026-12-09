@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-09T16:08:01.765927+00:00",
+  "generatedAt": "2026-12-09T17:06:02.656428+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Is anyone ok this week?",
+          "link": "https://www.404media.co/air-force-ai-presentation/",
+          "date": "Wed, 09 Dec 2026 16:26:43 GMT"
+        },
         {
           "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
           "link": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
@@ -24,11 +29,6 @@
           "title": "Pour one out for the jobless AI agents",
           "link": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
           "date": "Tue, 08 Dec 2026 15:08:50 GMT"
-        },
-        {
-          "title": "'We Fought to Be There:' SlutWalk Miami Canceled After Police Hostility",
-          "link": "https://www.404media.co/slutwalk-miami-canceled/",
-          "date": "Tue, 08 Dec 2026 14:58:26 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "date": "Wed, 09 Dec 2026 16:30:00 +0000"
+        },
+        {
           "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
           "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
           "date": "Wed, 09 Dec 2026 15:25:26 +0000"
@@ -126,11 +131,6 @@
           "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
           "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
           "date": "Wed, 09 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
-          "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-          "date": "Tue, 08 Dec 2026 23:54:44 +0000"
         }
       ],
       "error": null
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "date": "Wed, 09 Dec 2026 17:04:49 GMT"
+        },
+        {
           "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
           "link": "https://huggingface.co/blog/recall-eval",
           "date": "Wed, 09 Dec 2026 00:00:00 GMT"
@@ -380,11 +385,6 @@
           "title": "Harness Adapters for All, Now!",
           "link": "https://huggingface.co/blog/harness-adapters-for-all",
           "date": "Mon, 07 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "date": "Fri, 04 Dec 2026 15:30:06 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Open-source Chinese AI found to be as good at cyber-attacks as restricted US models",
+          "title": "Chinese open-weights AI found to be as good at cyber-attacks as restricted US models",
           "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-          "date": "Wed, 09 Dec 2026 14:35:48 GMT"
+          "date": "Wed, 09 Dec 2026 16:42:25 GMT"
         },
         {
           "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don\u2019t Understand Called \u201cNeuralese\u201d",
+          "link": "https://futurism.com/artificial-intelligence/microsoft-president-ai-agents",
+          "date": "Wed, 09 Dec 2026 11:54:11 -0500"
+        },
+        {
           "title": "OpenAI Is Shopping Around a Replacement for Sam Altman",
           "link": "https://futurism.com/artificial-intelligence/openai-replacement-sam-altman",
           "date": "Wed, 09 Dec 2026 10:51:25 -0500"
@@ -546,11 +551,6 @@
           "title": "AI Labs Have Reportedly Made a Breakthrough That Threatens Today\u2019s Encryption, Not Just Far-Off Quantum Standards",
           "link": "https://futurism.com/artificial-intelligence/ai-labs-breakthrough-threatens-todays-encryption",
           "date": "Tue, 08 Dec 2026 13:53:30 -0500"
-        },
-        {
-          "title": "It Turns Out AI Data Centers Are Killing Hundreds of People Per Year",
-          "link": "https://futurism.com/artificial-intelligence/data-centers-killing-hundreds-air-pollution",
-          "date": "Mon, 07 Dec 2026 14:36:56 -0500"
         }
       ],
       "error": null
