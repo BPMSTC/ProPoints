@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:07:18.241145+00:00",
+  "generatedAt": "2026-12-09T11:06:16.925826+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
+          "link": "https://analyticsindiamag.com/ai-news/rbi-proposes-setu-framework-to-prepare-financial-sector-for-quantum-era",
+          "date": "Wed, 09 Dec 2026 11:04:12 GMT"
+        },
+        {
+          "title": "BHASHINI Partners With LIC to Bring Indic Language AI to Insurance",
+          "link": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance",
+          "date": "Wed, 09 Dec 2026 10:19:35 GMT"
+        },
+        {
           "title": "TCS Selected to Build BIS' AI-Powered Digital Portal",
           "link": "https://analyticsindiamag.com/ai-news/tcs-selected-to-build-ai-powered-digital-platform-for-bis",
           "date": "Wed, 09 Dec 2026 10:01:52 GMT"
@@ -343,16 +353,6 @@
           "title": "Kimberly-Clark Weighs Sale of India GCC, With Genpact Among Potential Buyers",
           "link": "https://analyticsindiamag.com/ai-news/kimberly-clark-weighs-sale-of-india-gcc-with-genpact-among-potential-buyers",
           "date": "Wed, 09 Dec 2026 08:13:33 GMT"
-        },
-        {
-          "title": "Claude Looks to the Stars and Finds a New Dwarf Planet",
-          "link": "https://analyticsindiamag.com/ai-news/anthropics-claude-discovers-new-dwarf-planet-in-public-telescope-data",
-          "date": "Wed, 09 Dec 2026 07:05:20 GMT"
-        },
-        {
-          "title": "Google Pushes Into Canva\u2019s Turf With Layer-Based AI Image Editing in Nano Banana 3",
-          "link": "https://analyticsindiamag.com/ai-news/googles-nano-banana-3-brings-layer-based-editing-to-ai-images",
-          "date": "Wed, 09 Dec 2026 05:51:24 GMT"
         }
       ],
       "error": null
