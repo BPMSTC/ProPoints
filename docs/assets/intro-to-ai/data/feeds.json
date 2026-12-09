@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:10:18.671850+00:00",
+  "generatedAt": "2026-12-09T13:07:35.576477+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "date": "Wed, 09 Dec 2026 12:00:00 +0000"
+        },
+        {
           "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
           "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
           "date": "Tue, 08 Dec 2026 23:54:44 +0000"
@@ -126,11 +131,6 @@
           "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
           "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
           "date": "Tue, 08 Dec 2026 20:08:46 +0000"
-        },
-        {
-          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-          "date": "Tue, 08 Dec 2026 19:45:07 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "AI sales agent startup Gojiberry raises $4M after hitting $5M in recurring revenue",
+          "link": "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
+          "date": "Wed, 09 Dec 2026 13:00:36 +0000"
+        },
+        {
           "title": "DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme",
           "link": "https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/",
           "date": "Wed, 09 Dec 2026 01:44:55 +0000"
@@ -272,11 +277,6 @@
           "title": "Denver Broncos show customer service AI should resolve problems, not deflect them more efficiently",
           "link": "https://siliconangle.com/2026/12/08/denver-broncos-show-customer-service-ai-should-resolve-problems-not-deflect-them-more-efficiently/",
           "date": "Tue, 08 Dec 2026 21:46:54 +0000"
-        },
-        {
-          "title": "AI agent safety startup White Circle closes $60M investment",
-          "link": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
-          "date": "Tue, 08 Dec 2026 21:11:47 +0000"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+          "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+          "date": "Wed, 09 Dec 2026 13:00:00 +0000"
+        },
+        {
           "title": "The Ex-Bot Saved Me From Hitting Up My Ex\u2014and Annoying My Friends",
           "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
           "date": "Wed, 09 Dec 2026 11:45:00 +0000"
@@ -578,11 +583,6 @@
           "title": "Tidal Is Building a Safe Haven From AI Music Slop",
           "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
           "date": "Sun, 06 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-          "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-          "date": "Sat, 05 Dec 2026 13:00:00 +0000"
         }
       ],
       "error": null
