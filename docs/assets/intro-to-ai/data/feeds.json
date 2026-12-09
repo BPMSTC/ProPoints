@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:09:30.524564+00:00",
+  "generatedAt": "2026-12-09T09:08:15.361625+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Microsoft Chief Raises Alarm Over AI Agents Communicating in 'Neuralese'",
+          "link": "https://analyticsindiamag.com/ai-news/microsoft-chief-raises-alarm-over-ai-agents-communicating-in-neuralese",
+          "date": "Wed, 09 Dec 2026 08:31:58 GMT"
+        },
+        {
+          "title": "Kimberly-Clark Weighs Sale of India GCC, With Genpact Among Potential Buyers",
+          "link": "https://analyticsindiamag.com/ai-news/kimberly-clark-weighs-sale-of-india-gcc-with-genpact-among-potential-buyers",
+          "date": "Wed, 09 Dec 2026 08:13:33 GMT"
+        },
+        {
           "title": "Claude Looks to the Stars and Finds a New Dwarf Planet",
           "link": "https://analyticsindiamag.com/ai-news/anthropics-claude-discovers-new-dwarf-planet-in-public-telescope-data",
           "date": "Wed, 09 Dec 2026 07:05:20 GMT"
@@ -343,16 +353,6 @@
           "title": "Meta Releases Muse Ember 1.1 With 30% Lower API Pricing",
           "link": "https://analyticsindiamag.com/ai-news/meta-releases-muse-ember-11-with-30-lower-api-pricing",
           "date": "Wed, 09 Dec 2026 05:50:56 GMT"
-        },
-        {
-          "title": "Samsung's Biggest Acquisition is a $14.5 Bn Bet on AI Data Centre Cooling",
-          "link": "https://analyticsindiamag.com/ai-news/samsung-to-acquire-modexus-for-145-billion-in-ai-data-centre-cooling-push",
-          "date": "Wed, 09 Dec 2026 05:35:52 GMT"
-        },
-        {
-          "title": "After Identifying Cryptographic Weakness, Anthropic Tightens Guardrails Around Claude",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography",
-          "date": "Wed, 09 Dec 2026 05:15:29 GMT"
         }
       ],
       "error": null
