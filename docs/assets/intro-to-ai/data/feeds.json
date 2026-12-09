@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-09T17:06:02.656428+00:00",
+  "generatedAt": "2026-12-09T18:07:34.537802+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Cloudflare Says Its \u2018Operating Normally\u2019, Despite What a Wave of Crypto Boosters Want You to Think",
+          "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+          "date": "Wed, 09 Dec 2026 17:53:14 GMT"
+        },
         {
           "title": "Is anyone ok this week?",
           "link": "https://www.404media.co/air-force-ai-presentation/",
@@ -24,11 +29,6 @@
           "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
           "link": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
           "date": "Tue, 08 Dec 2026 20:00:32 GMT"
-        },
-        {
-          "title": "Pour one out for the jobless AI agents",
-          "link": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
-          "date": "Tue, 08 Dec 2026 15:08:50 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,21 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+          "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "date": "Wed, 09 Dec 2026 17:50:19 +0000"
+        },
+        {
+          "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+          "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "date": "Wed, 09 Dec 2026 17:47:47 +0000"
+        },
+        {
+          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "date": "Wed, 09 Dec 2026 17:00:00 +0000"
+        },
+        {
           "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
           "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
           "date": "Wed, 09 Dec 2026 16:30:00 +0000"
@@ -116,21 +131,6 @@
           "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
           "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
           "date": "Wed, 09 Dec 2026 15:25:26 +0000"
-        },
-        {
-          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-          "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-          "date": "Wed, 09 Dec 2026 14:30:00 +0000"
-        },
-        {
-          "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
-          "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-          "date": "Wed, 09 Dec 2026 14:00:00 +0000"
-        },
-        {
-          "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
-          "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-          "date": "Wed, 09 Dec 2026 12:00:00 +0000"
         }
       ],
       "error": null
@@ -254,6 +254,21 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "World Mechanics debuts with $30M to open the black box of physical AI",
+          "link": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+          "date": "Wed, 09 Dec 2026 18:00:05 +0000"
+        },
+        {
+          "title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+          "link": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+          "date": "Wed, 09 Dec 2026 17:55:01 +0000"
+        },
+        {
+          "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
+          "link": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+          "date": "Wed, 09 Dec 2026 17:40:23 +0000"
+        },
+        {
           "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
           "link": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
           "date": "Wed, 09 Dec 2026 16:00:55 +0000"
@@ -262,21 +277,6 @@
           "title": "AI sales agent startup Gojiberry raises $4M after hitting $5M in recurring revenue",
           "link": "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
           "date": "Wed, 09 Dec 2026 13:00:36 +0000"
-        },
-        {
-          "title": "DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme",
-          "link": "https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/",
-          "date": "Wed, 09 Dec 2026 01:44:55 +0000"
-        },
-        {
-          "title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
-          "link": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
-          "date": "Tue, 08 Dec 2026 23:54:21 +0000"
-        },
-        {
-          "title": "Google\u2019s Nano Banana 3 image model launches with more precise editing tools",
-          "link": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/",
-          "date": "Tue, 08 Dec 2026 23:30:44 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+          "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+          "date": "Wed, 09 Dec 2026 17:57:19 +0000"
+        },
+        {
           "title": "Chiding EPA, scientists say it\u2019s clear climate change impacts health",
           "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
           "date": "Wed, 09 Dec 2026 15:13:00 +0000"
@@ -412,11 +417,6 @@
           "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
           "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
           "date": "Tue, 08 Dec 2026 23:27:28 +0000"
-        },
-        {
-          "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-          "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-          "date": "Tue, 08 Dec 2026 23:09:00 +0000"
         }
       ],
       "error": null
@@ -464,9 +464,19 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Chinese open-weights AI found to be as good at cyber-attacks as restricted US models",
+          "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
           "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-          "date": "Wed, 09 Dec 2026 16:42:25 GMT"
+          "date": "Wed, 09 Dec 2026 17:11:36 GMT"
+        },
+        {
+          "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+          "link": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+          "date": "Wed, 09 Dec 2026 18:04:35 GMT"
+        },
+        {
+          "title": "Nicola Jennings on artificial intelligence \u2013 cartoon",
+          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
+          "date": "Wed, 09 Dec 2026 17:32:04 GMT"
         },
         {
           "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
@@ -477,16 +487,6 @@
           "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
           "link": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
           "date": "Wed, 09 Dec 2026 14:30:17 GMT"
-        },
-        {
-          "title": "One job for every \u00a313m: analysis raises questions over local benefits of datacentre investment",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-          "date": "Wed, 09 Dec 2026 06:00:05 GMT"
-        },
-        {
-          "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-          "link": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-          "date": "Wed, 09 Dec 2026 05:00:04 GMT"
         }
       ],
       "error": null
