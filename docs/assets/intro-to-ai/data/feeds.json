@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:15:50.913444+00:00",
+  "generatedAt": "2026-12-09T01:06:36.002916+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,11 @@
           "date": "Tue, 08 Dec 2026 17:50:08 GMT"
         },
         {
+          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+          "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+          "date": "Wed, 09 Dec 2026 00:37:21 GMT"
+        },
+        {
           "title": "Anthropic bans using Claude chatbot to crack encryption systems",
           "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
           "date": "Tue, 08 Dec 2026 22:37:46 GMT"
@@ -482,11 +487,6 @@
           "title": "The art of being wrong but not forgotten",
           "link": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
           "date": "Tue, 08 Dec 2026 18:04:31 GMT"
-        },
-        {
-          "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
-          "link": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
-          "date": "Tue, 08 Dec 2026 16:32:15 GMT"
         }
       ],
       "error": null
