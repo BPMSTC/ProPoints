@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T21:06:05.000122+00:00",
+  "generatedAt": "2026-12-09T22:05:57.931918+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
         {
-          "title": "Cloudflare Says Its \u2018Operating Normally\u2019, Despite What a Wave of Crypto Boosters Want You to Think",
+          "title": "Cloudflare Says It\u2019s \u2018Operating Normally\u2019, Despite What a Wave of Crypto Boosters Want You to Think",
           "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
           "date": "Wed, 09 Dec 2026 17:53:14 GMT"
         },
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+          "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "date": "Wed, 09 Dec 2026 21:48:56 +0000"
+        },
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "date": "Wed, 09 Dec 2026 21:17:22 +0000"
+        },
+        {
           "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
           "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
           "date": "Wed, 09 Dec 2026 20:53:13 +0000"
@@ -121,16 +131,6 @@
           "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
           "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
           "date": "Wed, 09 Dec 2026 19:00:00 +0000"
-        },
-        {
-          "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
-          "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "date": "Wed, 09 Dec 2026 17:50:19 +0000"
-        },
-        {
-          "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
-          "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-          "date": "Wed, 09 Dec 2026 17:47:47 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Exa raises $500M more to help AI applications search the web",
+          "link": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "date": "Wed, 09 Dec 2026 21:21:12 +0000"
+        },
+        {
           "title": "World Mechanics debuts with $30M to open the black box of physical AI",
           "link": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
           "date": "Wed, 09 Dec 2026 18:00:05 +0000"
@@ -272,11 +277,6 @@
           "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
           "link": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
           "date": "Wed, 09 Dec 2026 16:00:55 +0000"
-        },
-        {
-          "title": "AI sales agent startup Gojiberry raises $4M after hitting $5M in recurring revenue",
-          "link": "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
-          "date": "Wed, 09 Dec 2026 13:00:36 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,21 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+          "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+          "date": "Wed, 09 Dec 2026 21:49:28 +0000"
+        },
+        {
+          "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+          "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+          "date": "Wed, 09 Dec 2026 21:29:30 +0000"
+        },
+        {
+          "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
+          "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "date": "Wed, 09 Dec 2026 21:15:28 +0000"
+        },
+        {
           "title": "Google will spin up quantum computer at MIT in 2028",
           "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
           "date": "Wed, 09 Dec 2026 20:36:12 +0000"
@@ -402,21 +417,6 @@
           "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
           "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
           "date": "Wed, 09 Dec 2026 20:25:04 +0000"
-        },
-        {
-          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-          "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-          "date": "Wed, 09 Dec 2026 19:50:20 +0000"
-        },
-        {
-          "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-          "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-          "date": "Wed, 09 Dec 2026 19:24:38 +0000"
-        },
-        {
-          "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-          "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-          "date": "Wed, 09 Dec 2026 19:11:57 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 09 Dec 2026 17:11:36 GMT"
         },
         {
+          "title": "Elizabeth Warren suggests jail time for AI executives who \u2018put people at risk\u2019",
+          "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+          "date": "Wed, 09 Dec 2026 21:20:38 GMT"
+        },
+        {
           "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
           "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
           "date": "Wed, 09 Dec 2026 19:30:06 GMT"
@@ -482,11 +487,6 @@
           "title": "Nicola Jennings on artificial intelligence \u2013 cartoon",
           "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
           "date": "Wed, 09 Dec 2026 17:32:04 GMT"
-        },
-        {
-          "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-          "date": "Wed, 09 Dec 2026 14:32:40 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Polling Shows That Americans Despise AI More With Every Passing Year",
+          "link": "https://futurism.com/artificial-intelligence/polling-americans-ai-survey-despise",
+          "date": "Wed, 09 Dec 2026 17:04:16 -0500"
+        },
+        {
           "title": "MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible",
           "link": "https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring",
           "date": "Wed, 09 Dec 2026 14:18:57 -0500"
@@ -538,7 +543,7 @@
           "date": "Wed, 09 Dec 2026 11:54:11 -0500"
         },
         {
-          "title": "OpenAI Is Shopping Around a Replacement for Sam Altman",
+          "title": "OpenAI Is Reportedly Shopping Around a Replacement for Sam Altman",
           "link": "https://futurism.com/artificial-intelligence/openai-replacement-sam-altman",
           "date": "Wed, 09 Dec 2026 10:51:25 -0500"
         },
@@ -546,11 +551,6 @@
           "title": "Mass Murderer\u2019s Chilling ChatGPT Logs Revealed After OpenAI Fought to Keep Them Hidden",
           "link": "https://futurism.com/artificial-intelligence/mass-murderer-chatgpt-logs-revealed-openai",
           "date": "Wed, 09 Dec 2026 09:30:51 -0500"
-        },
-        {
-          "title": "Jim Cramer Just Had an Epic On-Air Meltdown",
-          "link": "https://futurism.com/artificial-intelligence/jim-cramer-nvidia-meltdown",
-          "date": "Wed, 09 Dec 2026 08:54:31 -0500"
         }
       ],
       "error": null
@@ -560,7 +560,7 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
-          "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+          "title": "OpenAI \u2018Power Users\u2019 Are Driving Up Water and Energy Use",
           "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
           "date": "Wed, 09 Dec 2026 21:00:00 +0000"
         },
