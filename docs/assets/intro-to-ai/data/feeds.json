@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:06:00.578024+00:00",
+  "generatedAt": "2026-12-10T22:06:10.570431+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "date": "Thu, 10 Dec 2026 21:20:03 +0000"
+        },
+        {
+          "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+          "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "date": "Thu, 10 Dec 2026 21:14:59 +0000"
+        },
+        {
           "title": "Gemini in Chrome can now automatically apply saved AI skills",
           "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
           "date": "Thu, 10 Dec 2026 18:49:39 +0000"
@@ -121,16 +131,6 @@
           "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
           "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
           "date": "Thu, 10 Dec 2026 16:00:00 +0000"
-        },
-        {
-          "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
-          "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-          "date": "Thu, 10 Dec 2026 15:20:13 +0000"
-        },
-        {
-          "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
-          "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "date": "Thu, 10 Dec 2026 14:58:02 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
+          "link": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+          "date": "Thu, 10 Dec 2026 21:27:17 +0000"
+        },
+        {
           "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
           "link": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
           "date": "Thu, 10 Dec 2026 16:20:16 +0000"
@@ -272,11 +277,6 @@
           "title": "AI startup HarmonEyes debuts new age verification tool that works by tracking eye movements",
           "link": "https://siliconangle.com/2026/12/10/ai-startup-harmoneyes-debuts-new-age-verification-tool-that-works-by-tracking-eye-movements/",
           "date": "Thu, 10 Dec 2026 13:30:53 +0000"
-        },
-        {
-          "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
-          "link": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
-          "date": "Thu, 10 Dec 2026 03:42:22 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "date": "Thu, 10 Dec 2026 21:02:53 +0000"
+        },
+        {
           "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
           "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
           "date": "Thu, 10 Dec 2026 19:48:22 +0000"
@@ -412,11 +417,6 @@
           "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
           "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
           "date": "Thu, 10 Dec 2026 17:25:57 +0000"
-        },
-        {
-          "title": "The 2027 Rivian R2 more than lives up to the hype",
-          "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
-          "date": "Thu, 10 Dec 2026 16:19:39 +0000"
         }
       ],
       "error": null
