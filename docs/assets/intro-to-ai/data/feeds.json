@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:12:44.374386+00:00",
+  "generatedAt": "2026-12-10T07:12:51.941999+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth",
+          "link": "https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth",
+          "date": "Thu, 10 Dec 2026 06:35:42 GMT"
+        },
+        {
+          "title": "Nscale Scales Back Work at $45 Billion Anthropic-Linked Data Centre Project",
+          "link": "https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project",
+          "date": "Thu, 10 Dec 2026 06:26:33 GMT"
+        },
+        {
           "title": "Google Brings OpenAI and Anthropic\u2019s Models to Gemini Agent",
           "link": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
           "date": "Thu, 10 Dec 2026 06:02:30 GMT"
@@ -343,16 +353,6 @@
           "title": "Google to Deploy its First Commercial Quantum Computer at MIT",
           "link": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
           "date": "Thu, 10 Dec 2026 04:10:21 GMT"
-        },
-        {
-          "title": "The Robot Race is No Longer About Who Builds the Best Demo",
-          "link": "https://analyticsindiamag.com/deep-tech/the-robot-race-is-no-longer-about-who-builds-the-best-demo",
-          "date": "Thu, 10 Dec 2026 03:30:00 GMT"
-        },
-        {
-          "title": "The GCCs That Closed or Were Sold in 2026",
-          "link": "https://analyticsindiamag.com/gcc/gccs-closed-or-sold-2026",
-          "date": "Thu, 10 Dec 2026 02:30:00 GMT"
         }
       ],
       "error": null
