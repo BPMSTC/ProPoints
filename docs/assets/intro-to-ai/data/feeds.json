@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-10T16:12:14.503377+00:00",
+  "generatedAt": "2026-12-10T17:06:31.650019+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
+          "link": "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
+          "date": "Thu, 10 Dec 2026 16:44:08 GMT"
+        },
         {
           "title": "Data Center Country",
           "link": "https://www.404media.co/data-center-country/",
@@ -24,11 +29,6 @@
           "title": "Cloudflare Says It\u2019s \u2018Operating Normally\u2019, Despite What a Wave of Crypto Boosters Want You to Think",
           "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
           "date": "Wed, 09 Dec 2026 17:53:14 GMT"
-        },
-        {
-          "title": "Is anyone ok this week?",
-          "link": "https://www.404media.co/air-force-ai-presentation/",
-          "date": "Wed, 09 Dec 2026 16:26:43 GMT"
         }
       ],
       "error": null
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "date": "Thu, 10 Dec 2026 16:39:55 +0000"
+        },
         {
           "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
           "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
@@ -126,11 +131,6 @@
           "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
           "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
           "date": "Thu, 10 Dec 2026 13:00:00 +0000"
-        },
-        {
-          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-          "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-          "date": "Thu, 10 Dec 2026 02:00:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -216,6 +216,21 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
+          "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
+          "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
+          "date": "Thu, 10 Dec 2026 16:53:55 +0000"
+        },
+        {
+          "title": "As scrutiny over Huang intensifies, Trump says lawmakers should keep investigating",
+          "link": "https://ainowinstitute.org/news/press/as-scrutiny-over-huang-intensifies-trump-says-lawmakers-should-keep-investigating",
+          "date": "Fri, 04 Dec 2026 16:40:45 +0000"
+        },
+        {
+          "title": "AI, Community Power, and Public Health",
+          "link": "https://ainowinstitute.org/news/press/ai-community-power-and-public-health",
+          "date": "Wed, 02 Dec 2026 15:48:07 +0000"
+        },
+        {
           "title": "AI Now Team Updates",
           "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
           "date": "Tue, 01 Dec 2026 20:27:25 +0000"
@@ -224,21 +239,6 @@
           "title": "Autonomous weapons are here. Can we control them?",
           "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
           "date": "Tue, 01 Dec 2026 19:49:52 +0000"
-        },
-        {
-          "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
-          "link": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations",
-          "date": "Tue, 24 Nov 2026 16:48:31 +0000"
-        },
-        {
-          "title": "6 Questions About Jensen Huang\u2019s Stunning Return as Nvidia CEO",
-          "link": "https://ainowinstitute.org/news/press/6-questions-about-jensen-huangs-stunning-return-as-nvidia-ceo",
-          "date": "Mon, 23 Nov 2026 21:39:29 +0000"
-        },
-        {
-          "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
-          "link": "https://ainowinstitute.org/news/press/schumer-puts-nvidia-trump-on-notice-after-huang-reinstatement",
-          "date": "Mon, 23 Nov 2026 21:35:16 +0000"
         }
       ],
       "error": null
@@ -253,6 +253,11 @@
       "name": "AI \u2013 SiliconANGLE",
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
+        {
+          "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+          "link": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+          "date": "Thu, 10 Dec 2026 16:20:16 +0000"
+        },
         {
           "title": "NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting",
           "link": "https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting/",
@@ -272,11 +277,6 @@
           "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
           "link": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
           "date": "Thu, 10 Dec 2026 03:42:22 +0000"
-        },
-        {
-          "title": "Vibe coding startup Hercules raises $41M in funding",
-          "link": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
-          "date": "Thu, 10 Dec 2026 01:29:24 +0000"
         }
       ],
       "error": null
@@ -377,14 +377,14 @@
           "date": "Thu, 10 Dec 2026 00:00:00 GMT"
         },
         {
-          "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
-          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "title": "Accelerating Color\u2019s beta development with open models",
+          "link": "https://huggingface.co/blog/color-speech",
           "date": "Thu, 10 Dec 2026 00:00:00 GMT"
         },
         {
-          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "date": "Wed, 09 Dec 2026 19:14:53 GMT"
+          "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
+          "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "date": "Thu, 10 Dec 2026 00:00:00 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,11 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "The 2027 Rivian R2 more than lives up to the hype",
+          "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+          "date": "Thu, 10 Dec 2026 16:19:39 +0000"
+        },
         {
           "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
           "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
@@ -412,11 +417,6 @@
           "title": "Microsoft finally addresses years of complaints about Windows Search",
           "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
           "date": "Wed, 09 Dec 2026 22:18:23 +0000"
-        },
-        {
-          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
-          "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-          "date": "Wed, 09 Dec 2026 21:49:28 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 09 Dec 2026 17:11:36 GMT"
         },
         {
+          "title": "Jimmy Kimmel on Trump\u2019s failure to curb interest rates: \u2018The art of the deal strikes again\u2019",
+          "link": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+          "date": "Thu, 10 Dec 2026 16:45:52 GMT"
+        },
+        {
           "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
           "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
           "date": "Thu, 10 Dec 2026 15:14:45 GMT"
@@ -482,11 +487,6 @@
           "title": "The hotel that wasn\u2019t there: how a terrifying travel nightmare could ruin your holiday",
           "link": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
           "date": "Thu, 10 Dec 2026 05:00:19 GMT"
-        },
-        {
-          "title": "AI attacks targeted at least 17 US states\u2019 unemployment systems",
-          "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-          "date": "Thu, 10 Dec 2026 02:11:31 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,16 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "A Staggering Number of AI Cyberattacks Are Hitting Right Now",
+          "link": "https://futurism.com/artificial-intelligence/vast-number-cyberattacks-hitting-right-now",
+          "date": "Thu, 10 Dec 2026 11:45:22 -0500"
+        },
+        {
+          "title": "Horrific New App Infuses Doomscrolling With AI-Generated Brainrot That\u2019s Made Just for You in Real-Time",
+          "link": "https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time",
+          "date": "Thu, 10 Dec 2026 11:41:18 -0500"
+        },
+        {
           "title": "Nvidia Forced to Disclose Its Horrifying Reality",
           "link": "https://futurism.com/artificial-intelligence/nvidia-forced-disclose-horrifying-reality",
           "date": "Thu, 10 Dec 2026 10:21:03 -0500"
@@ -541,16 +551,6 @@
           "title": "AI Startup Achieves $100 Million Valuation, Then Crumbles Into Dust, Going Out of Business Completely",
           "link": "https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding",
           "date": "Thu, 10 Dec 2026 08:45:32 -0500"
-        },
-        {
-          "title": "Polling Shows That Americans Despise AI More With Every Passing Year",
-          "link": "https://futurism.com/artificial-intelligence/polling-americans-ai-survey-despise",
-          "date": "Wed, 09 Dec 2026 17:04:16 -0500"
-        },
-        {
-          "title": "MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible",
-          "link": "https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring",
-          "date": "Wed, 09 Dec 2026 14:18:57 -0500"
         }
       ],
       "error": null
