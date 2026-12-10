@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-10T15:07:10.927377+00:00",
+  "generatedAt": "2026-12-10T16:12:14.503377+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Data Center Country",
+          "link": "https://www.404media.co/data-center-country/",
+          "date": "Thu, 10 Dec 2026 16:06:36 GMT"
+        },
+        {
+          "title": "Scientists Investigate Meaning of ;) and :3 In Study with Hundreds of People",
+          "link": "https://www.404media.co/emoticon-study-kaomojis/",
+          "date": "Thu, 10 Dec 2026 15:30:37 GMT"
+        },
         {
           "title": "West Virginia Is Building America's Data-Center Dystopia",
           "link": "https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/",
@@ -19,16 +29,6 @@
           "title": "Is anyone ok this week?",
           "link": "https://www.404media.co/air-force-ai-presentation/",
           "date": "Wed, 09 Dec 2026 16:26:43 GMT"
-        },
-        {
-          "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
-          "link": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
-          "date": "Wed, 09 Dec 2026 15:37:44 GMT"
-        },
-        {
-          "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
-          "link": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
-          "date": "Wed, 09 Dec 2026 12:00:00 GMT"
         }
       ],
       "error": null
@@ -101,12 +101,22 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+          "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "date": "Thu, 10 Dec 2026 16:00:00 +0000"
+        },
+        {
+          "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+          "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "date": "Thu, 10 Dec 2026 15:20:13 +0000"
+        },
         {
           "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
           "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
@@ -121,16 +131,6 @@
           "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
           "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
           "date": "Thu, 10 Dec 2026 02:00:00 +0000"
-        },
-        {
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "date": "Thu, 10 Dec 2026 00:38:14 +0000"
-        },
-        {
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-          "date": "Wed, 09 Dec 2026 22:26:39 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -372,6 +372,11 @@
           "date": "Thu, 10 Dec 2026 09:18:08 GMT"
         },
         {
+          "title": "Phonon TTS now speaks 15 languages",
+          "link": "https://huggingface.co/blog/phonon-15-languages",
+          "date": "Thu, 10 Dec 2026 00:00:00 GMT"
+        },
+        {
           "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
           "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
           "date": "Thu, 10 Dec 2026 00:00:00 GMT"
@@ -380,11 +385,6 @@
           "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
           "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
           "date": "Wed, 09 Dec 2026 19:14:53 GMT"
-        },
-        {
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "date": "Wed, 09 Dec 2026 17:04:49 GMT"
         }
       ],
       "error": null
@@ -394,7 +394,12 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
-          "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
+          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+          "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+          "date": "Thu, 10 Dec 2026 15:15:14 +0000"
+        },
+        {
+          "title": "Eric Schmidt bought a nearly bankrupt rocket company\u2014now it has a $7 billion backlog",
           "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
           "date": "Thu, 10 Dec 2026 15:00:00 +0000"
         },
@@ -412,11 +417,6 @@
           "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
           "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
           "date": "Wed, 09 Dec 2026 21:49:28 +0000"
-        },
-        {
-          "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-          "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-          "date": "Wed, 09 Dec 2026 21:29:30 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 09 Dec 2026 17:11:36 GMT"
         },
         {
+          "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+          "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+          "date": "Thu, 10 Dec 2026 15:14:45 GMT"
+        },
+        {
           "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
           "link": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
           "date": "Thu, 10 Dec 2026 13:00:28 GMT"
@@ -482,11 +487,6 @@
           "title": "AI attacks targeted at least 17 US states\u2019 unemployment systems",
           "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
           "date": "Thu, 10 Dec 2026 02:11:31 GMT"
-        },
-        {
-          "title": "Amazon trials step-climbing robot delivery dog in Texas",
-          "link": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
-          "date": "Wed, 09 Dec 2026 22:39:12 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Nvidia Forced to Disclose Its Horrifying Reality",
+          "link": "https://futurism.com/artificial-intelligence/nvidia-forced-disclose-horrifying-reality",
+          "date": "Thu, 10 Dec 2026 10:21:03 -0500"
+        },
+        {
           "title": "\u201cTHEY AI-GOTH-CHICK-IFIED ME\u201d: Scammers Are Stealing Women\u2019s Bodies and Turning Them Into AI Goth Girl Influencers",
           "link": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
           "date": "Thu, 10 Dec 2026 10:05:22 -0500"
@@ -546,11 +551,6 @@
           "title": "MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible",
           "link": "https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring",
           "date": "Wed, 09 Dec 2026 14:18:57 -0500"
-        },
-        {
-          "title": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don\u2019t Understand Called \u201cNeuralese\u201d",
-          "link": "https://futurism.com/artificial-intelligence/microsoft-president-ai-agents",
-          "date": "Wed, 09 Dec 2026 11:54:11 -0500"
         }
       ],
       "error": null
