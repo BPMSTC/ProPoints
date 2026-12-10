@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:12:51.941999+00:00",
+  "generatedAt": "2026-12-10T08:09:32.075301+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
-          "title": "Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth",
-          "link": "https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth",
-          "date": "Thu, 10 Dec 2026 06:35:42 GMT"
+          "title": "Spotify Cuts 400 Jobs as AI Fuels a New Wave of Music Piracy",
+          "link": "https://analyticsindiamag.com/ai-news/spotify-to-lay-off-400-employees-as-generative-ai-increases-piracy",
+          "date": "Thu, 10 Dec 2026 08:04:14 GMT"
         },
         {
-          "title": "Nscale Scales Back Work at $45 Billion Anthropic-Linked Data Centre Project",
-          "link": "https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project",
-          "date": "Thu, 10 Dec 2026 06:26:33 GMT"
+          "title": "Maharashtra to Clear Data Centre Projects Only After Expert Review, Local Consultations: Minister",
+          "link": "https://analyticsindiamag.com/ai-news/maharashtra-to-clear-data-centre-projects-only-after-expert-review-addressing-local-concerns-minister",
+          "date": "Thu, 10 Dec 2026 07:54:17 GMT"
         },
         {
-          "title": "Google Brings OpenAI and Anthropic\u2019s Models to Gemini Agent",
-          "link": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
-          "date": "Thu, 10 Dec 2026 06:02:30 GMT"
+          "title": "Chariot Open-Sources Indic Shift to Reduce Token Use Across 22 Indian Languages",
+          "link": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages",
+          "date": "Thu, 10 Dec 2026 07:45:51 GMT"
         },
         {
-          "title": "OpenAI Reveals How Much Electricity and Water ChatGPT Uses",
-          "link": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses",
-          "date": "Thu, 10 Dec 2026 05:54:44 GMT"
+          "title": "Coforge May See Headcount Decline in Q3 Despite Revenue Growth",
+          "link": "https://analyticsindiamag.com/ai-news/coforge-may-see-headcount-decline-in-q3-despite-revenue-growth",
+          "date": "Thu, 10 Dec 2026 07:37:02 GMT"
         },
         {
-          "title": "Google to Deploy its First Commercial Quantum Computer at MIT",
-          "link": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
-          "date": "Thu, 10 Dec 2026 04:10:21 GMT"
+          "title": "Tech Mahindra Partners With Robotics Startup CynLr for Manufacturing",
+          "link": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing",
+          "date": "Thu, 10 Dec 2026 07:30:35 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
+          "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "date": "Thu, 10 Dec 2026 08:00:00 +0000"
+        },
+        {
           "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
           "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
           "date": "Wed, 09 Dec 2026 22:45:59 +0000"
@@ -578,11 +583,6 @@
           "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
           "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
           "date": "Wed, 09 Dec 2026 13:00:00 +0000"
-        },
-        {
-          "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-          "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-          "date": "Wed, 09 Dec 2026 11:45:00 +0000"
         }
       ],
       "error": null
