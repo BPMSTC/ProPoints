@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-10T14:07:57.972340+00:00",
+  "generatedAt": "2026-12-10T15:07:10.927377+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "West Virginia Is Building America's Data-Center Dystopia",
+          "link": "https://www.404media.co/west-virginia-is-building-americas-data-center-dystopia/",
+          "date": "Thu, 10 Dec 2026 15:02:22 GMT"
+        },
         {
           "title": "Cloudflare Says It\u2019s \u2018Operating Normally\u2019, Despite What a Wave of Crypto Boosters Want You to Think",
           "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
@@ -24,11 +29,6 @@
           "title": "How Elon Musk and Starlink Hired Lobbyists to Pressure South Africa to Change Its Black Economic Empowerment Laws",
           "link": "https://www.404media.co/how-elon-musk-and-starlink-hired-lobbyists-to-pressure-south-africa-to-change-its-black-economic-empowerment-laws/",
           "date": "Wed, 09 Dec 2026 12:00:00 GMT"
-        },
-        {
-          "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
-          "link": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-          "date": "Tue, 08 Dec 2026 20:00:32 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+          "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "date": "Thu, 10 Dec 2026 14:58:02 +0000"
+        },
+        {
           "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
           "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
           "date": "Thu, 10 Dec 2026 13:00:00 +0000"
@@ -126,11 +131,6 @@
           "title": "Former product chief at X launches trust infrastructure startup called Foil",
           "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
           "date": "Wed, 09 Dec 2026 22:26:39 +0000"
-        },
-        {
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-          "date": "Wed, 09 Dec 2026 22:19:32 +0000"
         }
       ],
       "error": null
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "date": "Thu, 10 Dec 2026 15:05:52 GMT"
+        },
+        {
           "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
           "link": "https://huggingface.co/blog/qvac/transcribepsy2",
           "date": "Thu, 10 Dec 2026 09:18:08 GMT"
@@ -380,11 +385,6 @@
           "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
           "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
           "date": "Wed, 09 Dec 2026 17:04:49 GMT"
-        },
-        {
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "link": "https://huggingface.co/blog/recall-eval",
-          "date": "Wed, 09 Dec 2026 00:00:00 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,11 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "Two years after a near-death experience, Relativity Space is roaring back to life",
+          "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+          "date": "Thu, 10 Dec 2026 15:00:00 +0000"
+        },
         {
           "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
           "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
@@ -412,11 +417,6 @@
           "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
           "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
           "date": "Wed, 09 Dec 2026 21:29:30 +0000"
-        },
-        {
-          "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China",
-          "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-          "date": "Wed, 09 Dec 2026 21:15:28 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "\u201cTHEY AI-GOTH-CHICK-IFIED ME\u201d: Scammers Are Stealing Women\u2019s Bodies and Turning Them Into AI Goth Girl Influencers",
+          "link": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
+          "date": "Thu, 10 Dec 2026 10:05:22 -0500"
+        },
+        {
           "title": "AI Startup Achieves $100 Million Valuation, Then Crumbles Into Dust, Going Out of Business Completely",
           "link": "https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding",
           "date": "Thu, 10 Dec 2026 08:45:32 -0500"
@@ -546,11 +551,6 @@
           "title": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don\u2019t Understand Called \u201cNeuralese\u201d",
           "link": "https://futurism.com/artificial-intelligence/microsoft-president-ai-agents",
           "date": "Wed, 09 Dec 2026 11:54:11 -0500"
-        },
-        {
-          "title": "If OpenAI Ever Replaces Sam Altman, This Is the Guy They\u2019d Probably Pick",
-          "link": "https://futurism.com/artificial-intelligence/openai-replacement-sam-altman",
-          "date": "Wed, 09 Dec 2026 10:51:25 -0500"
         }
       ],
       "error": null
