@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:08:16.683021+00:00",
+  "generatedAt": "2026-12-10T06:12:44.374386+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Google Brings OpenAI and Anthropic\u2019s Models to Gemini Agent",
+          "link": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
+          "date": "Thu, 10 Dec 2026 06:02:30 GMT"
+        },
+        {
+          "title": "OpenAI Reveals How Much Electricity and Water ChatGPT Uses",
+          "link": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses",
+          "date": "Thu, 10 Dec 2026 05:54:44 GMT"
+        },
+        {
           "title": "Google to Deploy its First Commercial Quantum Computer at MIT",
           "link": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
           "date": "Thu, 10 Dec 2026 04:10:21 GMT"
@@ -343,16 +353,6 @@
           "title": "The GCCs That Closed or Were Sold in 2026",
           "link": "https://analyticsindiamag.com/gcc/gccs-closed-or-sold-2026",
           "date": "Thu, 10 Dec 2026 02:30:00 GMT"
-        },
-        {
-          "title": "What India\u2019s VCs Really Wanted From AI Startups in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/how-vc-funds-changed-their-investment-strategies-in-2026-1",
-          "date": "Wed, 09 Dec 2026 11:35:02 GMT"
-        },
-        {
-          "title": "Japan's Sumitomo Weighs India Chip Plant as Japanese Firms Line up Behind Dholera Fab",
-          "link": "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
-          "date": "Wed, 09 Dec 2026 11:17:33 GMT"
         }
       ],
       "error": null
