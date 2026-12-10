@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:08:14.441023+00:00",
+  "generatedAt": "2026-12-10T05:08:16.683021+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+          "link": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+          "date": "Thu, 10 Dec 2026 03:42:22 +0000"
+        },
+        {
           "title": "Vibe coding startup Hercules raises $41M in funding",
           "link": "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding/",
           "date": "Thu, 10 Dec 2026 01:29:24 +0000"
@@ -272,11 +277,6 @@
           "title": "World Mechanics debuts with $30M to open the black box of physical AI",
           "link": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
           "date": "Wed, 09 Dec 2026 18:00:05 +0000"
-        },
-        {
-          "title": "LiteLLM raises $24.7M to help companies control AI access and spending",
-          "link": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
-          "date": "Wed, 09 Dec 2026 17:55:01 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Google to Deploy its First Commercial Quantum Computer at MIT",
+          "link": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
+          "date": "Thu, 10 Dec 2026 04:10:21 GMT"
+        },
+        {
           "title": "The Robot Race is No Longer About Who Builds the Best Demo",
           "link": "https://analyticsindiamag.com/deep-tech/the-robot-race-is-no-longer-about-who-builds-the-best-demo",
           "date": "Thu, 10 Dec 2026 03:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Japan's Sumitomo Weighs India Chip Plant as Japanese Firms Line up Behind Dholera Fab",
           "link": "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
           "date": "Wed, 09 Dec 2026 11:17:33 GMT"
-        },
-        {
-          "title": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
-          "link": "https://analyticsindiamag.com/ai-news/rbi-proposes-setu-framework-to-prepare-financial-sector-for-quantum-era",
-          "date": "Wed, 09 Dec 2026 11:04:12 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 09 Dec 2026 17:11:36 GMT"
         },
         {
+          "title": "The hotel that wasn\u2019t there: how a terrifying travel nightmare could ruin your holiday",
+          "link": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+          "date": "Thu, 10 Dec 2026 05:00:19 GMT"
+        },
+        {
           "title": "AI attacks targeted at least 17 US states\u2019 unemployment systems",
           "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
           "date": "Thu, 10 Dec 2026 02:11:31 GMT"
@@ -482,11 +487,6 @@
           "title": "Elizabeth Warren suggests jail time for AI executives who \u2018put people at risk\u2019",
           "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
           "date": "Wed, 09 Dec 2026 21:20:38 GMT"
-        },
-        {
-          "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
-          "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
-          "date": "Wed, 09 Dec 2026 19:30:06 GMT"
         }
       ],
       "error": null
