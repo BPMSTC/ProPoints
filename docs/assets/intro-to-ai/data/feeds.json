@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:07:56.839795+00:00",
+  "generatedAt": "2026-12-11T17:06:05.290521+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -70,6 +70,11 @@
       "url": "https://aiacceleratorinstitute.com/rss/",
       "items": [
         {
+          "title": "Your guide to the Model Context Protocol:  How it works, and why it matters for AI agents",
+          "link": "https://www.aiacceleratorinstitute.com/your-guide-to-the-model-context-protocol-how-it-works-and-why-it-matters-for-ai-agents/",
+          "date": "Fri, 11 Dec 2026 16:46:13 GMT"
+        },
+        {
           "title": "The harness tax: your coding  agent could be paying 5x for the same answer",
           "link": "https://www.aiacceleratorinstitute.com/the-harness-tax-your-coding-agent-could-be-paying-5x-for-the-same-answer/",
           "date": "Fri, 11 Dec 2026 12:17:24 GMT"
@@ -88,11 +93,6 @@
           "title": "7 AI risks your governance  framework forgot to mention",
           "link": "https://www.aiacceleratorinstitute.com/7-ai-risks-your-governance-framework-forgot-to-mention/",
           "date": "Tue, 08 Dec 2026 10:18:03 GMT"
-        },
-        {
-          "title": "AIAI London, 2026",
-          "link": "https://www.aiacceleratorinstitute.com/aiai-london-2026/",
-          "date": "Mon, 07 Dec 2026 19:07:36 GMT"
         }
       ],
       "error": null
@@ -107,6 +107,11 @@
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "date": "Fri, 11 Dec 2026 16:10:27 +0000"
+        },
         {
           "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
           "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
@@ -126,11 +131,6 @@
           "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
           "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
           "date": "Fri, 11 Dec 2026 00:55:42 +0000"
-        },
-        {
-          "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
-          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-          "date": "Thu, 10 Dec 2026 21:20:03 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+          "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+          "date": "Fri, 11 Dec 2026 16:25:10 +0000"
+        },
+        {
+          "title": "We may have spotted the first exomoons",
+          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+          "date": "Fri, 11 Dec 2026 16:08:58 +0000"
+        },
+        {
           "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
           "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
           "date": "Fri, 11 Dec 2026 13:34:23 +0000"
@@ -407,16 +417,6 @@
           "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
           "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
           "date": "Thu, 10 Dec 2026 22:31:22 +0000"
-        },
-        {
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-          "date": "Thu, 10 Dec 2026 21:02:53 +0000"
-        },
-        {
-          "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
-          "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-          "date": "Thu, 10 Dec 2026 19:48:22 +0000"
         }
       ],
       "error": null
@@ -464,14 +464,19 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "We can\u2019t let billionaire tech CEOs set the rules",
-          "link": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-          "date": "Fri, 11 Dec 2026 12:00:06 GMT"
+          "title": "Elon Musk\u2019s Tennessee datacenter producing plume of air pollution detectable from space",
+          "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+          "date": "Fri, 11 Dec 2026 16:07:57 GMT"
         },
         {
           "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
           "link": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
           "date": "Fri, 11 Dec 2026 14:00:10 GMT"
+        },
+        {
+          "title": "We can\u2019t let billionaire tech CEOs set the rules",
+          "link": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
+          "date": "Fri, 11 Dec 2026 12:00:06 GMT"
         },
         {
           "title": "AI is about to bestow income inequality we\u2019ve never seen before",
@@ -482,11 +487,6 @@
           "title": "It\u2019s hackageddon! Have a merry hackmas everyone (unless the supermarkets run out of food) | First Dog on the Moon",
           "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/11/its-hackageddon-have-a-merry-hackmas-everyone-unless-the-supermarkets-run-out-of-food",
           "date": "Fri, 11 Dec 2026 05:50:33 GMT"
-        },
-        {
-          "title": "Time magazine names Anthropic CEO Dario Amodei \u2018Person of the Year\u2019",
-          "link": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-          "date": "Thu, 10 Dec 2026 17:32:13 GMT"
         }
       ],
       "error": null
