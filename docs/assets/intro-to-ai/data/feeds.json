@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:10:23.554174+00:00",
+  "generatedAt": "2026-12-11T20:07:15.811364+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -216,29 +216,29 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
+          "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
+          "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
+          "date": "Fri, 11 Dec 2026 18:45:49 +0000"
+        },
+        {
+          "title": "House Panel Warns US Not Ready for AI-Enabled Attack",
+          "link": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
+          "date": "Thu, 10 Dec 2026 19:52:21 +0000"
+        },
+        {
+          "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+          "link": "https://ainowinstitute.org/news/press/cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
+          "date": "Thu, 10 Dec 2026 19:38:21 +0000"
+        },
+        {
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
         },
         {
-          "title": "As scrutiny over Huang intensifies, Trump says lawmakers should keep investigating",
-          "link": "https://ainowinstitute.org/news/press/as-scrutiny-over-huang-intensifies-trump-says-lawmakers-should-keep-investigating",
-          "date": "Fri, 04 Dec 2026 16:40:45 +0000"
-        },
-        {
-          "title": "AI, Community Power, and Public Health",
-          "link": "https://ainowinstitute.org/news/press/ai-community-power-and-public-health",
-          "date": "Wed, 02 Dec 2026 15:48:07 +0000"
-        },
-        {
-          "title": "AI Now Team Updates",
-          "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
-          "date": "Tue, 01 Dec 2026 20:27:25 +0000"
-        },
-        {
-          "title": "Autonomous weapons are here. Can we control them?",
-          "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
-          "date": "Tue, 01 Dec 2026 19:49:52 +0000"
+          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
+          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
+          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+          "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+          "date": "Fri, 11 Dec 2026 19:49:32 +0000"
+        },
+        {
+          "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+          "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+          "date": "Fri, 11 Dec 2026 19:25:36 +0000"
+        },
+        {
           "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
           "date": "Fri, 11 Dec 2026 19:05:47 +0000"
@@ -407,16 +417,6 @@
           "title": "Why I didn\u2019t miss CarPlay while driving the Rivian R2",
           "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
           "date": "Fri, 11 Dec 2026 18:13:47 +0000"
-        },
-        {
-          "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
-          "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-          "date": "Fri, 11 Dec 2026 16:25:10 +0000"
-        },
-        {
-          "title": "We may have spotted the first exomoons",
-          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-          "date": "Fri, 11 Dec 2026 16:08:58 +0000"
         }
       ],
       "error": null
