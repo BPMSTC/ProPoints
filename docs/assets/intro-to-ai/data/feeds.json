@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:07:15.811364+00:00",
+  "generatedAt": "2026-12-11T21:05:55.725890+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "date": "Fri, 11 Dec 2026 20:57:05 +0000"
+        },
+        {
           "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
           "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
           "date": "Fri, 11 Dec 2026 16:10:27 +0000"
@@ -126,11 +131,6 @@
           "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
           "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
           "date": "Fri, 11 Dec 2026 07:41:20 +0000"
-        },
-        {
-          "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
-          "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-          "date": "Fri, 11 Dec 2026 00:55:42 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -216,29 +216,29 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
-          "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
-          "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
-          "date": "Fri, 11 Dec 2026 18:45:49 +0000"
-        },
-        {
-          "title": "House Panel Warns US Not Ready for AI-Enabled Attack",
-          "link": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
-          "date": "Thu, 10 Dec 2026 19:52:21 +0000"
-        },
-        {
-          "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-          "link": "https://ainowinstitute.org/news/press/cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
-          "date": "Thu, 10 Dec 2026 19:38:21 +0000"
-        },
-        {
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
         },
         {
-          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
-          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
-          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
+          "title": "As scrutiny over Huang intensifies, Trump says lawmakers should keep investigating",
+          "link": "https://ainowinstitute.org/news/press/as-scrutiny-over-huang-intensifies-trump-says-lawmakers-should-keep-investigating",
+          "date": "Fri, 04 Dec 2026 16:40:45 +0000"
+        },
+        {
+          "title": "AI, Community Power, and Public Health",
+          "link": "https://ainowinstitute.org/news/press/ai-community-power-and-public-health",
+          "date": "Wed, 02 Dec 2026 15:48:07 +0000"
+        },
+        {
+          "title": "AI Now Team Updates",
+          "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
+          "date": "Tue, 01 Dec 2026 20:27:25 +0000"
+        },
+        {
+          "title": "Autonomous weapons are here. Can we control them?",
+          "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
+          "date": "Tue, 01 Dec 2026 19:49:52 +0000"
         }
       ],
       "error": null
@@ -253,6 +253,11 @@
       "name": "AI \u2013 SiliconANGLE",
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
+        {
+          "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
+          "link": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
+          "date": "Fri, 11 Dec 2026 20:24:25 +0000"
+        },
         {
           "title": "Investors grow even warier of stocks exposed to AI while VCs keep investing in AI startups",
           "link": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
@@ -272,11 +277,6 @@
           "title": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades",
           "link": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
           "date": "Thu, 10 Dec 2026 21:27:17 +0000"
-        },
-        {
-          "title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
-          "link": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
-          "date": "Thu, 10 Dec 2026 16:20:16 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+          "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+          "date": "Fri, 11 Dec 2026 20:07:30 +0000"
+        },
+        {
           "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
           "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
           "date": "Fri, 11 Dec 2026 19:49:32 +0000"
@@ -412,11 +417,6 @@
           "title": "myQ revises terms of service after seeking \u201cirrevocable\u201d rights to users\u2019 footage",
           "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
           "date": "Fri, 11 Dec 2026 18:41:06 +0000"
-        },
-        {
-          "title": "Why I didn\u2019t miss CarPlay while driving the Rivian R2",
-          "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-          "date": "Fri, 11 Dec 2026 18:13:47 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Dario Amodei, Who Says Anthropic\u2019s Tech Threatens Human Existence, Says He Consults With His Horse to Make Important Decisions",
+          "link": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
+          "date": "Fri, 11 Dec 2026 15:57:00 -0500"
+        },
+        {
           "title": "A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines",
           "link": "https://futurism.com/artificial-intelligence/staggering-exploit-microsoft-windows",
           "date": "Fri, 11 Dec 2026 14:00:36 -0500"
@@ -546,11 +551,6 @@
           "title": "Nvidia Now Has ANOTHER Scandal in the Face of Its Ballooning Troubles",
           "link": "https://futurism.com/artificial-intelligence/nvidia-another-scandal-ballooning",
           "date": "Thu, 10 Dec 2026 14:41:05 -0500"
-        },
-        {
-          "title": "The CIA Is Reportedly Transferring Top Secret Intel to AI Companies",
-          "link": "https://futurism.com/future-society/cia-spy-intelligence-ai-companies-top-secret",
-          "date": "Thu, 10 Dec 2026 12:59:27 -0500"
         }
       ],
       "error": null
