@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:12:51.993384+00:00",
+  "generatedAt": "2026-12-11T05:08:05.945035+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -216,6 +216,21 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
+          "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
+          "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
+          "date": "Thu, 10 Dec 2026 16:53:55 +0000"
+        },
+        {
+          "title": "As scrutiny over Huang intensifies, Trump says lawmakers should keep investigating",
+          "link": "https://ainowinstitute.org/news/press/as-scrutiny-over-huang-intensifies-trump-says-lawmakers-should-keep-investigating",
+          "date": "Fri, 04 Dec 2026 16:40:45 +0000"
+        },
+        {
+          "title": "AI, Community Power, and Public Health",
+          "link": "https://ainowinstitute.org/news/press/ai-community-power-and-public-health",
+          "date": "Wed, 02 Dec 2026 15:48:07 +0000"
+        },
+        {
           "title": "AI Now Team Updates",
           "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
           "date": "Tue, 01 Dec 2026 20:27:25 +0000"
@@ -224,21 +239,6 @@
           "title": "Autonomous weapons are here. Can we control them?",
           "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
           "date": "Tue, 01 Dec 2026 19:49:52 +0000"
-        },
-        {
-          "title": "Too Big to Fire? Jensen Huang Is Back at Nvidia; Questions Loom Over AI Boom & U.S.-China Relations",
-          "link": "https://ainowinstitute.org/news/press/too-big-to-fire-jensen-huang-is-back-at-nvidia-questions-loom-over-ai-boom-u-s-china-relations",
-          "date": "Tue, 24 Nov 2026 16:48:31 +0000"
-        },
-        {
-          "title": "6 Questions About Jensen Huang\u2019s Stunning Return as Nvidia CEO",
-          "link": "https://ainowinstitute.org/news/press/6-questions-about-jensen-huangs-stunning-return-as-nvidia-ceo",
-          "date": "Mon, 23 Nov 2026 21:39:29 +0000"
-        },
-        {
-          "title": "Schumer puts Nvidia, Trump on notice after Huang reinstatement",
-          "link": "https://ainowinstitute.org/news/press/schumer-puts-nvidia-trump-on-notice-after-huang-reinstatement",
-          "date": "Mon, 23 Nov 2026 21:35:16 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Tier-2 Cities Got the GCC Policies in 2026. The Metros Got the GCCs",
+          "link": "https://analyticsindiamag.com/gcc/tier-2-cities-gccs-2026",
+          "date": "Fri, 11 Dec 2026 04:30:00 GMT"
+        },
+        {
+          "title": "Voice AI Started Speaking India's Language in 2026",
+          "link": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
+          "date": "Fri, 11 Dec 2026 04:21:10 GMT"
+        },
+        {
           "title": "Indian IT Wants GCC Talent\u2014Even If It Comes With a Mild Headache",
           "link": "https://analyticsindiamag.com/it-services/indian-it-wants-gcc-talenteven-if-it-comes-with-a-mild-headache",
           "date": "Thu, 10 Dec 2026 14:03:00 GMT"
@@ -343,16 +353,6 @@
           "title": "Godfather of Process Mining Tells India to Stop Chasing the LLM Race",
           "link": "https://analyticsindiamag.com/ai-features/godfather-of-process-mining-tells-india-to-stop-chasing-the-llm-race",
           "date": "Thu, 10 Dec 2026 10:41:13 GMT"
-        },
-        {
-          "title": "TCS Signs Multi-Year AI-Led IT Operations Deal With Belgium\u2019s Agfa",
-          "link": "https://analyticsindiamag.com/ai-news/tcs-signs-multi-year-ai-led-it-operations-deal-with-belgiums-agfa",
-          "date": "Thu, 10 Dec 2026 09:34:45 GMT"
-        },
-        {
-          "title": "GCCs Cut Entry-Level Job Ads by More Than a Third in 2026, Leaving Freshers Fewer Ways In",
-          "link": "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026",
-          "date": "Thu, 10 Dec 2026 09:30:00 GMT"
         }
       ],
       "error": null
