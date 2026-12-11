@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-11T17:06:05.290521+00:00",
+  "generatedAt": "2026-12-11T18:07:59.345937+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Arizona County Approved Elon Musk\u2019s $50 Billion Data Center After 9 Hour Meeting",
+          "link": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
+          "date": "Fri, 11 Dec 2026 17:58:09 GMT"
+        },
         {
           "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
           "link": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
@@ -24,11 +29,6 @@
           "title": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
           "link": "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
           "date": "Thu, 10 Dec 2026 16:44:08 GMT"
-        },
-        {
-          "title": "Data Center Country",
-          "link": "https://www.404media.co/data-center-country/",
-          "date": "Thu, 10 Dec 2026 16:06:36 GMT"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -464,17 +464,22 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "AI risks need checking before tech is deployed, not after | Letters",
+          "link": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
+          "date": "Fri, 11 Dec 2026 17:23:54 GMT"
+        },
+        {
           "title": "Elon Musk\u2019s Tennessee datacenter producing plume of air pollution detectable from space",
           "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
           "date": "Fri, 11 Dec 2026 16:07:57 GMT"
         },
         {
-          "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
+          "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
           "link": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
           "date": "Fri, 11 Dec 2026 14:00:10 GMT"
         },
         {
-          "title": "We can\u2019t let billionaire tech CEOs set the rules",
+          "title": "We can\u2019t let billionaire tech CEOs set the rules | Elizabeth Warren",
           "link": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
           "date": "Fri, 11 Dec 2026 12:00:06 GMT"
         },
@@ -482,11 +487,6 @@
           "title": "AI is about to bestow income inequality we\u2019ve never seen before",
           "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
           "date": "Fri, 11 Dec 2026 11:00:04 GMT"
-        },
-        {
-          "title": "It\u2019s hackageddon! Have a merry hackmas everyone (unless the supermarkets run out of food) | First Dog on the Moon",
-          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/11/its-hackageddon-have-a-merry-hackmas-everyone-unless-the-supermarkets-run-out-of-food",
-          "date": "Fri, 11 Dec 2026 05:50:33 GMT"
         }
       ],
       "error": null
