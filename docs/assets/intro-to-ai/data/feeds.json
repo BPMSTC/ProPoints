@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:08:41.450744+00:00",
+  "generatedAt": "2026-12-12T13:05:44.736154+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -38,6 +38,11 @@
       "url": "https://magazine.sebastianraschka.com/feed",
       "items": [
         {
+          "title": "How US and Chinese LLMs Build on Each Other",
+          "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+          "date": "Sat, 12 Dec 2026 12:21:28 GMT"
+        },
+        {
           "title": "Understanding Positional Embeddings in Modern LLMs",
           "link": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
           "date": "Sun, 15 Nov 2026 12:10:37 GMT"
@@ -56,11 +61,6 @@
           "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
           "link": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
           "date": "Wed, 09 Sep 2026 11:14:25 GMT"
-        },
-        {
-          "title": "How Claude Watermarks AI-Generated Text",
-          "link": "https://magazine.sebastianraschka.com/p/claude-watermarking",
-          "date": "Sat, 22 Aug 2026 11:11:39 GMT"
         }
       ],
       "error": null
@@ -216,29 +216,29 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
-          "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
-          "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
-          "date": "Fri, 11 Dec 2026 18:45:49 +0000"
-        },
-        {
-          "title": "House Panel Warns US Not Ready for AI-Enabled Attack",
-          "link": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
-          "date": "Thu, 10 Dec 2026 19:52:21 +0000"
-        },
-        {
-          "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-          "link": "https://ainowinstitute.org/news/press/cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
-          "date": "Thu, 10 Dec 2026 19:38:21 +0000"
-        },
-        {
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
         },
         {
-          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
-          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
-          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
+          "title": "As scrutiny over Huang intensifies, Trump says lawmakers should keep investigating",
+          "link": "https://ainowinstitute.org/news/press/as-scrutiny-over-huang-intensifies-trump-says-lawmakers-should-keep-investigating",
+          "date": "Fri, 04 Dec 2026 16:40:45 +0000"
+        },
+        {
+          "title": "AI, Community Power, and Public Health",
+          "link": "https://ainowinstitute.org/news/press/ai-community-power-and-public-health",
+          "date": "Wed, 02 Dec 2026 15:48:07 +0000"
+        },
+        {
+          "title": "AI Now Team Updates",
+          "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
+          "date": "Tue, 01 Dec 2026 20:27:25 +0000"
+        },
+        {
+          "title": "Autonomous weapons are here. Can we control them?",
+          "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
+          "date": "Tue, 01 Dec 2026 19:49:52 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "For sale: Custom space program, ready to launch",
+          "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+          "date": "Sat, 12 Dec 2026 12:11:14 +0000"
+        },
+        {
           "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
           "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
           "date": "Sat, 12 Dec 2026 11:00:57 +0000"
@@ -412,11 +417,6 @@
           "title": "Ars is looking to hire a senior AI reporter\u2014apply if that's you!",
           "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
           "date": "Fri, 11 Dec 2026 21:44:27 +0000"
-        },
-        {
-          "title": "VMware now requires \u201centitlement-verified logins\u201d to access support articles",
-          "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-          "date": "Fri, 11 Dec 2026 21:21:37 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Social Media Is Filling Up with Bizarre AI Content of Jacky Liang, the Man Who Was Murdered on the New York Subway",
+          "link": "https://futurism.com/artificial-intelligence/social-media-ai-content-jacky-liang-subway",
+          "date": "Sat, 12 Dec 2026 07:51:00 -0500"
+        },
+        {
           "title": "Signs Grow That the AI Industry Is Hurtling Toward Disaster",
           "link": "https://futurism.com/future-society/ai-industry-signs-grow-toward-disaster",
           "date": "Sat, 12 Dec 2026 06:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines",
           "link": "https://futurism.com/artificial-intelligence/staggering-exploit-microsoft-windows",
           "date": "Fri, 11 Dec 2026 14:00:36 -0500"
-        },
-        {
-          "title": "NASA Probe Detects Unknown Structures at Far Reaches of Solar System",
-          "link": "https://futurism.com/artificial-intelligence/nasa-probe-unknown-structure-reaches-solar-system",
-          "date": "Fri, 11 Dec 2026 09:44:21 -0500"
         }
       ],
       "error": null
@@ -559,6 +559,11 @@
       "name": "Artificial Intelligence Latest - Wired",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
+        {
+          "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+          "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+          "date": "Sat, 12 Dec 2026 13:00:00 +0000"
+        },
         {
           "title": "WhatsApp Is Launching a Scam Alert Tool. Here\u2019s How It Works",
           "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
@@ -578,11 +583,6 @@
           "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
           "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
           "date": "Thu, 10 Dec 2026 20:31:32 +0000"
-        },
-        {
-          "title": "Only AI Can Understand \u2018Neuralese.\u2019 That\u2019s a Problem for Humans",
-          "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-          "date": "Thu, 10 Dec 2026 18:38:50 +0000"
         }
       ],
       "error": null
