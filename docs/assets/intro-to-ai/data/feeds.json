@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:07:03.803876+00:00",
+  "generatedAt": "2026-12-12T06:15:10.523253+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -216,29 +216,29 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
+          "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
+          "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
+          "date": "Fri, 11 Dec 2026 18:45:49 +0000"
+        },
+        {
+          "title": "House Panel Warns US Not Ready for AI-Enabled Attack",
+          "link": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
+          "date": "Thu, 10 Dec 2026 19:52:21 +0000"
+        },
+        {
+          "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+          "link": "https://ainowinstitute.org/news/press/cyber-experts-democrats-accuse-feds-of-being-asleep-at-the-wheel-on-ai-hacks",
+          "date": "Thu, 10 Dec 2026 19:38:21 +0000"
+        },
+        {
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
         },
         {
-          "title": "As scrutiny over Huang intensifies, Trump says lawmakers should keep investigating",
-          "link": "https://ainowinstitute.org/news/press/as-scrutiny-over-huang-intensifies-trump-says-lawmakers-should-keep-investigating",
-          "date": "Fri, 04 Dec 2026 16:40:45 +0000"
-        },
-        {
-          "title": "AI, Community Power, and Public Health",
-          "link": "https://ainowinstitute.org/news/press/ai-community-power-and-public-health",
-          "date": "Wed, 02 Dec 2026 15:48:07 +0000"
-        },
-        {
-          "title": "AI Now Team Updates",
-          "link": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
-          "date": "Tue, 01 Dec 2026 20:27:25 +0000"
-        },
-        {
-          "title": "Autonomous weapons are here. Can we control them?",
-          "link": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
-          "date": "Tue, 01 Dec 2026 19:49:52 +0000"
+          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
+          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
+          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Pixxel Wants to Make 400 Satellites a Year. Bengaluru is Where It Starts",
+          "link": "https://analyticsindiamag.com/deep-tech/pixxel-wants-to-make-400-satellites-a-year-bengaluru-is-where-it-starts",
+          "date": "Sat, 12 Dec 2026 05:30:00 GMT"
+        },
+        {
           "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
           "link": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
           "date": "Sat, 12 Dec 2026 02:16:30 GMT"
@@ -348,11 +353,6 @@
           "title": "Sify Infinit in Talks with Advent for Investment Ahead of $400 Million IPO: Report",
           "link": "https://analyticsindiamag.com/ai-news/sify-infinit-in-talks-with-advent-for-investment-ahead-of-400-million-ipo-report",
           "date": "Fri, 11 Dec 2026 11:52:51 GMT"
-        },
-        {
-          "title": "Wipro Expands Designit Into AI-Powered Marketing Services",
-          "link": "https://analyticsindiamag.com/ai-news/wipro-expands-designit-into-ai-powered-marketing-services",
-          "date": "Fri, 11 Dec 2026 11:49:35 GMT"
         }
       ],
       "error": null
