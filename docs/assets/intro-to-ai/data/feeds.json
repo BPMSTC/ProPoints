@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:10:15.428123+00:00",
+  "generatedAt": "2026-12-13T12:09:42.734763+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Anthropic\u2019s Dario Amodei Rips Into His Peers, Saying They Lack a Real Understanding of the Tech They\u2019re Building",
+          "link": "https://futurism.com/artificial-intelligence/dario-amodei-anthropic-tech-ai-executives",
+          "date": "Sun, 13 Dec 2026 06:51:00 -0500"
+        },
+        {
           "title": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
           "link": "https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior",
           "date": "Sat, 12 Dec 2026 14:51:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Microsoft Warns That AI Is Poised to Cause a Horrendous Real-World Catastrophe",
           "link": "https://futurism.com/artificial-intelligence/microsoft-warns-ai-real-world-catastrophe",
           "date": "Sat, 12 Dec 2026 08:49:00 -0500"
-        },
-        {
-          "title": "Social Media Is Filling Up with Bizarre AI Content of Jacky Liang, the Man Who Was Murdered on the New York Subway",
-          "link": "https://futurism.com/artificial-intelligence/social-media-ai-content-jacky-liang-subway",
-          "date": "Sat, 12 Dec 2026 07:51:00 -0500"
         }
       ],
       "error": null
@@ -559,6 +559,11 @@
       "name": "Artificial Intelligence Latest - Wired",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
+        {
+          "title": "I Tried Google\u2019s Nano Banana 3\u2014and AI\u2019s Editing Era Is Officially Here",
+          "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+          "date": "Sun, 13 Dec 2026 11:30:00 +0000"
+        },
         {
           "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
           "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
@@ -578,11 +583,6 @@
           "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee",
           "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
           "date": "Thu, 10 Dec 2026 23:21:20 +0000"
-        },
-        {
-          "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
-          "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-          "date": "Thu, 10 Dec 2026 20:31:32 +0000"
         }
       ],
       "error": null
