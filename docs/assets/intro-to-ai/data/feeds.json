@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:05:17.212384+00:00",
+  "generatedAt": "2026-12-13T20:10:52.777619+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Claude users\u2019 biggest request is AI safety",
+          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "date": "Sun, 13 Dec 2026 19:33:17 +0000"
+        },
         {
           "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
           "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
@@ -126,11 +131,6 @@
           "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
           "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
           "date": "Sat, 12 Dec 2026 18:00:00 +0000"
-        },
-        {
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "date": "Sat, 12 Dec 2026 17:27:55 +0000"
         }
       ],
       "error": null
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+          "link": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720",
+          "date": "2026-12-13T18:43:05Z"
+        },
+        {
           "title": "Gen Z has its own age divide \u2013 here\u2019s why it matters for employers",
           "link": "https://theconversation.com/gen-z-has-its-own-age-divide-heres-why-it-matters-for-employers-296450",
           "date": "2026-12-11T13:16:21Z"
@@ -450,11 +455,6 @@
           "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
           "link": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
           "date": "2026-12-10T02:18:32Z"
-        },
-        {
-          "title": "AI helped find a weakness in internet security \u2013 what it means for your digital privacy",
-          "link": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
-          "date": "2026-12-09T23:16:13Z"
         }
       ],
       "error": null
