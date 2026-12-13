@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:10:13.784946+00:00",
+  "generatedAt": "2026-12-13T18:08:04.627486+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -469,6 +469,11 @@
           "date": "Sun, 13 Dec 2026 15:00:07 GMT"
         },
         {
+          "title": "How to mitigate the impact of datacentres | Letters",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+          "date": "Sun, 13 Dec 2026 17:56:30 GMT"
+        },
+        {
           "title": "\u2018It\u2019s jingoistic butt rock\u2019: why has this AI slop Viking video won over the internet?",
           "link": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
           "date": "Sun, 13 Dec 2026 13:00:06 GMT"
@@ -482,11 +487,6 @@
           "title": "The AI \u2018race\u2019 is pushing Australia into dangerous territory. We must slow down before it\u2019s too late | Peter Lewis",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
           "date": "Sat, 12 Dec 2026 19:00:44 GMT"
-        },
-        {
-          "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-          "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-          "date": "Sat, 12 Dec 2026 17:00:40 GMT"
         }
       ],
       "error": null
