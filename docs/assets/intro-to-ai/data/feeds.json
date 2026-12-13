@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:09:42.734763+00:00",
+  "generatedAt": "2026-12-13T13:05:51.516456+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "El Ni\u00f1os can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+          "date": "Sun, 13 Dec 2026 12:05:14 +0000"
+        },
+        {
           "title": "For sale: Custom space program, ready to launch",
           "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
           "date": "Sat, 12 Dec 2026 12:11:14 +0000"
@@ -412,11 +417,6 @@
           "title": "Discord is ditching Electron for a new Rust-based client",
           "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
           "date": "Fri, 11 Dec 2026 22:24:07 +0000"
-        },
-        {
-          "title": "Ars is looking to hire a senior AI reporter\u2014apply if that's you!",
-          "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-          "date": "Fri, 11 Dec 2026 21:44:27 +0000"
         }
       ],
       "error": null
@@ -464,6 +464,11 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "\u2018It\u2019s jingoistic butt rock\u2019: why has this AI slop Viking video won over the internet?",
+          "link": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+          "date": "Sun, 13 Dec 2026 13:00:06 GMT"
+        },
+        {
           "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, \u2018not an accelerant\u2019",
           "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
           "date": "Sun, 13 Dec 2026 03:46:04 GMT"
@@ -482,11 +487,6 @@
           "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
           "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
           "date": "Sat, 12 Dec 2026 12:00:35 GMT"
-        },
-        {
-          "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-          "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-          "date": "Sat, 12 Dec 2026 11:22:22 GMT"
         }
       ],
       "error": null
