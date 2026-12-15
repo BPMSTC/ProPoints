@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:11:17.108937+00:00",
+  "generatedAt": "2026-12-15T21:06:08.947534+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,22 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "date": "Tue, 15 Dec 2026 20:49:47 +0000"
+        },
+        {
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "date": "Tue, 15 Dec 2026 20:28:45 +0000"
+        },
         {
           "title": "AI agents are running into a busywork problem",
           "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
@@ -121,16 +131,6 @@
           "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
           "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
           "date": "Tue, 15 Dec 2026 14:00:00 +0000"
-        },
-        {
-          "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-          "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-          "date": "Tue, 15 Dec 2026 12:41:58 +0000"
-        },
-        {
-          "title": "Claude now lets you create widgets on iOS and Android",
-          "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-          "date": "Tue, 15 Dec 2026 12:24:20 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
