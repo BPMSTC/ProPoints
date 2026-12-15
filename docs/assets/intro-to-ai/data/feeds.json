@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:07:58.471189+00:00",
+  "generatedAt": "2026-12-15T17:05:21.896261+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+          "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+          "date": "Tue, 15 Dec 2026 17:03:32 +0000"
+        },
+        {
           "title": "Arctic saw record greening, worsening ocean acidification in 2026",
           "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
           "date": "Tue, 15 Dec 2026 15:33:28 +0000"
@@ -412,11 +417,6 @@
           "title": "Ars is looking to hire a senior AI reporter\u2014apply if that's you!",
           "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
           "date": "Tue, 15 Dec 2026 13:30:27 +0000"
-        },
-        {
-          "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-          "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-          "date": "Mon, 14 Dec 2026 21:38:06 +0000"
         }
       ],
       "error": null
@@ -471,12 +471,12 @@
         {
           "title": "Trump insists both Zelenskyy and Putin must \u2018work out\u2019 end to Ukraine war after fellow G20 leaders rebuke Russian president \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 16:07:24 GMT"
+          "date": "Tue, 15 Dec 2026 17:04:17 GMT"
         },
         {
           "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 politics live",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 16:06:34 GMT"
+          "date": "Tue, 15 Dec 2026 16:56:12 GMT"
         },
         {
           "title": "Worried about AI? Don\u2019t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Man Graduates With College Degree After Letting an AI Agent Handle Literally All the Work, Puppet Himself During Video Calls With Professors",
+          "link": "https://futurism.com/future-society/man-graduates-degrees-ai-agent",
+          "date": "Tue, 15 Dec 2026 12:01:05 -0500"
+        },
+        {
           "title": "Sam Altman Says OpenAI Just Released the Equivalent of Apple\u2019s iPhone",
           "link": "https://futurism.com/artificial-intelligence/sam-altman-openai-released-equivalent-iphone",
           "date": "Tue, 15 Dec 2026 10:57:23 -0500"
@@ -546,11 +551,6 @@
           "title": "Longtime Google Insider Quits in Disgust, Posts Blunt Letter Explaining Exactly Why",
           "link": "https://futurism.com/artificial-intelligence/google-insiders-quits-ai-development",
           "date": "Mon, 14 Dec 2026 17:31:18 -0500"
-        },
-        {
-          "title": "Get Ready for Banks to Collapse, Says Godfather of AI",
-          "link": "https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather",
-          "date": "Mon, 14 Dec 2026 15:38:21 -0500"
         }
       ],
       "error": null
@@ -559,6 +559,11 @@
       "name": "Artificial Intelligence Latest - Wired",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
+        {
+          "title": "\u2018Good for Her\u2019: Ro\u2019s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+          "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+          "date": "Tue, 15 Dec 2026 16:42:22 +0000"
+        },
         {
           "title": "Google\u2019s Latest AI Model Let Me Strip My Selfie\u2014and Yank the Briefs Down",
           "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
@@ -578,11 +583,6 @@
           "title": "Is Your AI Employee Struggling? Try Saying \u2018I Love You\u2019",
           "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
           "date": "Mon, 14 Dec 2026 11:30:00 +0000"
-        },
-        {
-          "title": "The Jensen Huang Scandal Was Years in the Making\u2014and Couldn\u2019t Have Happened Without Trump",
-          "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-          "date": "Mon, 14 Dec 2026 11:00:00 +0000"
         }
       ],
       "error": null
