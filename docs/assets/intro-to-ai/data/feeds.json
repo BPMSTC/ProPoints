@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:11:53.298854+00:00",
+  "generatedAt": "2026-12-15T14:07:30.993944+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -70,6 +70,11 @@
       "url": "https://aiacceleratorinstitute.com/rss/",
       "items": [
         {
+          "title": "AI agents tried to run a frontier lab.  They scored 3.4%",
+          "link": "https://www.aiacceleratorinstitute.com/ai-agents-tried-to-run-a-frontier-lab-they-scored-3-4/",
+          "date": "Tue, 15 Dec 2026 12:04:51 GMT"
+        },
+        {
           "title": "AI inference costs could be 5x by 2028.  Here are 6 fixes",
           "link": "https://www.aiacceleratorinstitute.com/ai-inference-costs-could-be-5x-by-2028-here-are-6-fixes/",
           "date": "Tue, 15 Dec 2026 11:58:07 GMT"
@@ -88,11 +93,6 @@
           "title": "The AI Anxiety Report: What 3,000 enterprise leaders say about AI when they're being honest",
           "link": "https://www.aiacceleratorinstitute.com/the-ai-anxiety-report/",
           "date": "Thu, 10 Dec 2026 13:54:08 GMT"
-        },
-        {
-          "title": "7 eval fixes for agents that ace   tests and flop in production",
-          "link": "https://www.aiacceleratorinstitute.com/7-eval-fixes-for-agents-that-ace-tests-and-flop-in-production-2/",
-          "date": "Thu, 10 Dec 2026 12:18:35 GMT"
         }
       ],
       "error": null
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,16 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "AI startup Kaldune launches Laura to deliver finished professional services work",
+          "link": "https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/",
+          "date": "Tue, 15 Dec 2026 14:04:33 +0000"
+        },
+        {
+          "title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "link": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "date": "Tue, 15 Dec 2026 14:00:39 +0000"
+        },
+        {
           "title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations",
           "link": "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/",
           "date": "Tue, 15 Dec 2026 13:00:01 +0000"
@@ -267,16 +277,6 @@
           "title": "Google releases new Gemini agent, major Gemini Live upgrade",
           "link": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
           "date": "Mon, 14 Dec 2026 23:43:02 +0000"
-        },
-        {
-          "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
-          "link": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
-          "date": "Mon, 14 Dec 2026 22:27:53 +0000"
-        },
-        {
-          "title": "Elastic\u2019s SPARK program bets AI will push security partners up the value chain",
-          "link": "https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/",
-          "date": "Mon, 14 Dec 2026 19:39:29 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Oracle\u2019s $300 Bn AI Infra Buildout Has a Single Point of Failure",
+          "link": "https://analyticsindiamag.com/ai-features/oracles-300-bn-buildout-has-a-single-point-of-failure",
+          "date": "Tue, 15 Dec 2026 14:02:18 GMT"
+        },
+        {
+          "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
+          "link": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
+          "date": "Tue, 15 Dec 2026 14:00:00 GMT"
+        },
+        {
           "title": "India\u2019s Biggest Deep Tech Bets That Hit Roadblocks in 2026",
           "link": "https://analyticsindiamag.com/deep-tech/indias-biggest-deep-tech-bets-that-hit-roadblocks-in-2026",
           "date": "Tue, 15 Dec 2026 12:52:02 GMT"
@@ -343,16 +353,6 @@
           "title": "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance",
           "link": "https://analyticsindiamag.com/ai-features/ai-layoffs-and-reskilling-in-2026-what-tech-workers-faced",
           "date": "Tue, 15 Dec 2026 09:30:00 GMT"
-        },
-        {
-          "title": "India\u2019s GCCs Will Pay a Premium for AI Talent. Just Not Their Own",
-          "link": "https://analyticsindiamag.com/ai-features/indias-gccs-will-pay-a-premium-for-ai-talent-just-not-their-own",
-          "date": "Tue, 15 Dec 2026 07:56:48 GMT"
-        },
-        {
-          "title": "Perplexity AI Hits $35 Bn Valuation With NVIDIA\u2019s Backing",
-          "link": "https://analyticsindiamag.com/ai-news/perplexity-ai-hits-35-bn-valuation-with-nvidias-backing",
-          "date": "Tue, 15 Dec 2026 05:52:19 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Ars is looking to hire a senior AI reporter\u2014apply if that's you!",
+          "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+          "date": "Tue, 15 Dec 2026 13:30:27 +0000"
+        },
+        {
           "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
           "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
           "date": "Mon, 14 Dec 2026 21:38:06 +0000"
@@ -412,11 +417,6 @@
           "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
           "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
           "date": "Mon, 14 Dec 2026 21:00:25 +0000"
-        },
-        {
-          "title": "The looming shortage of astronaut transportation is no longer theoretical",
-          "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-          "date": "Mon, 14 Dec 2026 20:12:41 +0000"
         }
       ],
       "error": null
@@ -469,24 +469,24 @@
           "date": "Tue, 15 Dec 2026 13:00:09 GMT"
         },
         {
-          "title": "No 10 insists UK remains in favour of Ukraine joining Nato after Badenoch jibe \u2013 UK politics live",
+          "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine \u2013 UK politics live",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 13:01:36 GMT"
+          "date": "Tue, 15 Dec 2026 14:01:00 GMT"
         },
         {
-          "title": "Cyber-attacks are on the rise: how are you adapting?",
-          "link": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
-          "date": "Tue, 15 Dec 2026 12:55:37 GMT"
+          "title": "Australians are crying out for someone to make sense of this chaotic year. It\u2019s not too late for Albanese to reset | Peter Lewis",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
+          "date": "Tue, 15 Dec 2026 14:00:03 GMT"
+        },
+        {
+          "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+          "date": "Tue, 15 Dec 2026 14:00:03 GMT"
         },
         {
           "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 12:50:07 GMT"
-        },
-        {
-          "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-          "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-          "date": "Tue, 15 Dec 2026 11:11:55 GMT"
+          "date": "Tue, 15 Dec 2026 13:49:02 GMT"
         }
       ],
       "error": null
@@ -597,6 +597,16 @@
           "date": "Mon, 14 Dec 2026 06:31:17 EST"
         },
         {
+          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+          "date": "Tue, 15 Dec 2026 08:24:02 EST"
+        },
+        {
+          "title": "Scientists give robots glowing skin that lights up with every move",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+          "date": "Tue, 15 Dec 2026 07:17:26 EST"
+        },
+        {
           "title": "AI beats humans at creative writing but has one surprising weakness",
           "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
           "date": "Fri, 11 Dec 2026 07:54:29 EST"
@@ -605,16 +615,6 @@
           "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
           "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
           "date": "Tue, 08 Dec 2026 07:30:59 EST"
-        },
-        {
-          "title": "A tiny electronic device that learns like the brain could transform AI",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-          "date": "Tue, 01 Dec 2026 07:25:47 EST"
-        },
-        {
-          "title": "AI reveals why deadly brain cancer may be so difficult to stop",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-          "date": "Wed, 02 Dec 2026 07:25:20 EST"
         }
       ],
       "error": null
