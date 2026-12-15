@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-15T14:07:30.993944+00:00",
+  "generatedAt": "2026-12-15T15:07:14.978857+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Impact: Apple Delays AI Always Listening Features",
+          "link": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
+          "date": "Tue, 15 Dec 2026 14:47:00 GMT"
+        },
         {
           "title": "\u2018JUST BECAUSE:\u2019 Cops Explain Why They Searched Thousands of Flock Cameras",
           "link": "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
@@ -24,11 +29,6 @@
           "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
           "link": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
           "date": "Mon, 14 Dec 2026 15:51:10 GMT"
-        },
-        {
-          "title": "Goodbye Marathon, the Most Beautiful and Tragic Game I Ever Played",
-          "link": "https://www.404media.co/goodbye-marathon-the-most-beautiful-and-tragic-game-i-ever-played-symbiosis-update/",
-          "date": "Mon, 14 Dec 2026 14:35:55 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "date": "Tue, 15 Dec 2026 14:00:00 +0000"
+        },
+        {
           "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
           "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
           "date": "Tue, 15 Dec 2026 12:41:58 +0000"
@@ -126,11 +131,6 @@
           "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
           "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
           "date": "Tue, 15 Dec 2026 00:46:47 +0000"
-        },
-        {
-          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-          "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "date": "Mon, 14 Dec 2026 20:41:52 +0000"
         }
       ],
       "error": null
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn\u2019t exist",
+          "link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
+          "date": "Tue, 15 Dec 2026 15:00:01 +0000"
+        },
+        {
           "title": "AI startup Kaldune launches Laura to deliver finished professional services work",
           "link": "https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/",
           "date": "Tue, 15 Dec 2026 14:04:33 +0000"
@@ -272,11 +277,6 @@
           "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
           "link": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
           "date": "Tue, 15 Dec 2026 01:34:27 +0000"
-        },
-        {
-          "title": "Google releases new Gemini agent, major Gemini Live upgrade",
-          "link": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
-          "date": "Mon, 14 Dec 2026 23:43:02 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+          "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+          "date": "Tue, 15 Dec 2026 14:55:42 +0000"
+        },
+        {
+          "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+          "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+          "date": "Tue, 15 Dec 2026 14:32:10 +0000"
+        },
+        {
           "title": "Ars is looking to hire a senior AI reporter\u2014apply if that's you!",
           "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
           "date": "Tue, 15 Dec 2026 13:30:27 +0000"
@@ -407,16 +417,6 @@
           "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
           "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
           "date": "Mon, 14 Dec 2026 21:28:02 +0000"
-        },
-        {
-          "title": "Apple\u2019s messy compliance with Russia sanctions hits developers who left country",
-          "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-          "date": "Mon, 14 Dec 2026 21:18:21 +0000"
-        },
-        {
-          "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-          "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-          "date": "Mon, 14 Dec 2026 21:00:25 +0000"
         }
       ],
       "error": null
@@ -469,9 +469,14 @@
           "date": "Tue, 15 Dec 2026 13:00:09 GMT"
         },
         {
-          "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine \u2013 UK politics live",
+          "title": "Donald Trump speaks at G20 signing ceremony after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
+          "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "date": "Tue, 15 Dec 2026 15:00:58 GMT"
+        },
+        {
+          "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 politics live",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 14:01:00 GMT"
+          "date": "Tue, 15 Dec 2026 15:00:22 GMT"
         },
         {
           "title": "Australians are crying out for someone to make sense of this chaotic year. It\u2019s not too late for Albanese to reset | Peter Lewis",
@@ -482,11 +487,6 @@
           "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
           "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
           "date": "Tue, 15 Dec 2026 14:00:03 GMT"
-        },
-        {
-          "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
-          "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 13:49:02 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,16 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \u201cGrabbed\u201d the Tech and Warped It to Their Own Purposes",
+          "link": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
+          "date": "Tue, 15 Dec 2026 09:54:58 -0500"
+        },
+        {
+          "title": "CNBC Cites Completely Autonomous Newsroom With a Single AI-Powered \u201cStaff\u201d Member",
+          "link": "https://futurism.com/artificial-intelligence/cnbc-cites-autonomous-newsroom",
+          "date": "Tue, 15 Dec 2026 09:17:07 -0500"
+        },
+        {
           "title": "Longtime Google Insider Quits in Disgust, Posts Blunt Letter Explaining Exactly Why",
           "link": "https://futurism.com/artificial-intelligence/google-insiders-quits-ai-development",
           "date": "Mon, 14 Dec 2026 17:31:18 -0500"
@@ -541,16 +551,6 @@
           "title": "China Is Suddenly Getting Very Nervous About AI",
           "link": "https://futurism.com/artificial-intelligence/china-very-nervous-about-ai",
           "date": "Mon, 14 Dec 2026 14:43:32 -0500"
-        },
-        {
-          "title": "Dario Amodei Admits Top AI Labs Have No Idea How Frontier Models Actually Work",
-          "link": "https://futurism.com/artificial-intelligence/dario-amodei-admits-dont-understand-ai",
-          "date": "Mon, 14 Dec 2026 13:33:04 -0500"
-        },
-        {
-          "title": "You Can Derail AI-Powered Hackers by Leaving an Unbeatable Video Game Lying Around, Because They Start Playing It and Get Obsessed",
-          "link": "https://futurism.com/artificial-intelligence/researchers-trap-ai-hacking-agents-game",
-          "date": "Mon, 14 Dec 2026 11:17:32 -0500"
         }
       ],
       "error": null
