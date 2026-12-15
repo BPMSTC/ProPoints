@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:09:59.020228+00:00",
+  "generatedAt": "2026-12-15T13:11:53.298854+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,27 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "date": "Tue, 15 Dec 2026 12:41:58 +0000"
+        },
+        {
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "date": "Tue, 15 Dec 2026 12:24:20 +0000"
+        },
+        {
+          "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
+          "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "date": "Tue, 15 Dec 2026 12:00:00 +0000"
+        },
         {
           "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
           "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
@@ -116,21 +131,6 @@
           "title": "Perplexity raises at $35B valuation with participation from Nvidia",
           "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
           "date": "Mon, 14 Dec 2026 20:41:52 +0000"
-        },
-        {
-          "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
-          "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-          "date": "Mon, 14 Dec 2026 19:38:11 +0000"
-        },
-        {
-          "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
-          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-          "date": "Mon, 14 Dec 2026 19:32:28 +0000"
-        },
-        {
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-          "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-          "date": "Mon, 14 Dec 2026 17:00:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations",
+          "link": "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/",
+          "date": "Tue, 15 Dec 2026 13:00:01 +0000"
+        },
+        {
           "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
           "link": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
           "date": "Tue, 15 Dec 2026 01:34:27 +0000"
@@ -272,11 +277,6 @@
           "title": "Elastic\u2019s SPARK program bets AI will push security partners up the value chain",
           "link": "https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/",
           "date": "Mon, 14 Dec 2026 19:39:29 +0000"
-        },
-        {
-          "title": "From unsung engineers to AI powerhouses: GSA\u2019s Jodi Shelton tells the stories behind the chips",
-          "link": "https://siliconangle.com/2026/12/14/gsa-semiconductor-aifactoriesdatacenters/",
-          "date": "Mon, 14 Dec 2026 19:27:36 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "India\u2019s Biggest Deep Tech Bets That Hit Roadblocks in 2026",
+          "link": "https://analyticsindiamag.com/deep-tech/indias-biggest-deep-tech-bets-that-hit-roadblocks-in-2026",
+          "date": "Tue, 15 Dec 2026 12:52:02 GMT"
+        },
+        {
           "title": "Sarvam Has Startup Founders\u2019 Attention. Keeping Them is the Real Test",
           "link": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
           "date": "Tue, 15 Dec 2026 10:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Perplexity AI Hits $35 Bn Valuation With NVIDIA\u2019s Backing",
           "link": "https://analyticsindiamag.com/ai-news/perplexity-ai-hits-35-bn-valuation-with-nvidias-backing",
           "date": "Tue, 15 Dec 2026 05:52:19 GMT"
-        },
-        {
-          "title": "Cloudflare Signs AI Deal Worth $8.6 Billion to Supply Dedicated CPU Infrastructure",
-          "link": "https://analyticsindiamag.com/ai-news/cloudflare-signs-ai-deal-worth-86-billion-to-supply-dedicated-cpu-infrastructure",
-          "date": "Tue, 15 Dec 2026 05:49:36 GMT"
         }
       ],
       "error": null
@@ -464,29 +464,29 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Even AI agents get distracted by video games, study finds",
-          "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-          "date": "Tue, 15 Dec 2026 09:00:16 GMT"
+          "title": "Is probability ruining my life? Chance would be a fine thing | Julia Carrie Wong",
+          "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
+          "date": "Tue, 15 Dec 2026 13:00:09 GMT"
         },
         {
-          "title": "Burnham\u2019s Russia comment sounded like \u2018walking back of strategy\u2019, claims Badenoch \u2013 UK politics live",
+          "title": "No 10 insists UK remains in favour of Ukraine joining Nato after Badenoch jibe \u2013 UK politics live",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 12:05:44 GMT"
+          "date": "Tue, 15 Dec 2026 13:01:36 GMT"
+        },
+        {
+          "title": "Cyber-attacks are on the rise: how are you adapting?",
+          "link": "https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting",
+          "date": "Tue, 15 Dec 2026 12:55:37 GMT"
         },
         {
           "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 12:04:27 GMT"
+          "date": "Tue, 15 Dec 2026 12:50:07 GMT"
         },
         {
           "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
           "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
           "date": "Tue, 15 Dec 2026 11:11:55 GMT"
-        },
-        {
-          "title": "Burnham plans to embed AI across UK public services and economy",
-          "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-          "date": "Tue, 15 Dec 2026 07:33:37 GMT"
         }
       ],
       "error": null
