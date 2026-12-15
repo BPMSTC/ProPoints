@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:05:41.642402+00:00",
+  "generatedAt": "2026-12-15T20:11:17.108937+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "AI agents are running into a busywork problem",
+          "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "date": "Tue, 15 Dec 2026 19:48:51 +0000"
+        },
         {
           "title": "Nvidia reportedly pauses AI chip shipments to China",
           "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
@@ -126,11 +131,6 @@
           "title": "Claude now lets you create widgets on iOS and Android",
           "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
           "date": "Tue, 15 Dec 2026 12:24:20 +0000"
-        },
-        {
-          "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
-          "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-          "date": "Tue, 15 Dec 2026 12:00:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+          "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+          "date": "Tue, 15 Dec 2026 19:44:38 +0000"
+        },
+        {
           "title": "Wikipedia\u2019s AI woes: Hardware demand triples costs, while scraping strains servers",
           "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
           "date": "Tue, 15 Dec 2026 18:49:20 +0000"
@@ -412,11 +417,6 @@
           "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
           "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
           "date": "Tue, 15 Dec 2026 17:03:32 +0000"
-        },
-        {
-          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-          "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-          "date": "Tue, 15 Dec 2026 15:33:28 +0000"
         }
       ],
       "error": null
@@ -474,7 +474,7 @@
           "date": "Tue, 15 Dec 2026 18:17:10 GMT"
         },
         {
-          "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 politics live",
+          "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 as it happened",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
           "date": "Tue, 15 Dec 2026 18:10:40 GMT"
         },
