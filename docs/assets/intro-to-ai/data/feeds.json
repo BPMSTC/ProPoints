@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:05:21.896261+00:00",
+  "generatedAt": "2026-12-15T18:08:22.206433+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "date": "Tue, 15 Dec 2026 18:00:53 GMT"
+        },
+        {
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "date": "Tue, 15 Dec 2026 15:47:52 GMT"
@@ -372,19 +377,14 @@
           "date": "Tue, 15 Dec 2026 15:13:08 GMT"
         },
         {
-          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "link": "https://huggingface.co/blog/phonon-small",
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "link": "https://huggingface.co/blog/diffusersjs",
           "date": "Tue, 15 Dec 2026 00:00:00 GMT"
         },
         {
-          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "link": "https://huggingface.co/blog/training-swarms-part-2",
-          "date": "Fri, 11 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "link": "https://huggingface.co/blog/hf-s3ream",
-          "date": "Fri, 11 Dec 2026 00:00:00 GMT"
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "link": "https://huggingface.co/blog/phonon-small",
+          "date": "Tue, 15 Dec 2026 00:00:00 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,16 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "date": "Tue, 15 Dec 2026 18:00:31 +0000"
+        },
+        {
+          "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+          "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+          "date": "Tue, 15 Dec 2026 17:39:31 +0000"
+        },
         {
           "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
           "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
@@ -407,16 +417,6 @@
           "title": "The satellite launch market is broken\u2014how might we fix it?",
           "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
           "date": "Tue, 15 Dec 2026 14:55:42 +0000"
-        },
-        {
-          "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-          "link": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-          "date": "Tue, 15 Dec 2026 14:32:10 +0000"
-        },
-        {
-          "title": "Ars is looking to hire a senior AI reporter\u2014apply if that's you!",
-          "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-          "date": "Tue, 15 Dec 2026 13:30:27 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+          "link": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+          "date": "2026-12-15T17:11:44Z"
+        },
         {
           "title": "Cyber attacks are rising. Is it time to keep some cash at home?",
           "link": "https://theconversation.com/cyber-attacks-are-rising-is-it-time-to-keep-some-cash-at-home-299085",
@@ -450,11 +455,6 @@
           "title": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
           "link": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720",
           "date": "2026-12-13T18:43:05Z"
-        },
-        {
-          "title": "Gen Z has its own age divide \u2013 here\u2019s why it matters for employers",
-          "link": "https://theconversation.com/gen-z-has-its-own-age-divide-heres-why-it-matters-for-employers-296450",
-          "date": "2026-12-11T13:16:21Z"
         }
       ],
       "error": null
@@ -469,14 +469,9 @@
           "date": "Tue, 15 Dec 2026 13:00:09 GMT"
         },
         {
-          "title": "Trump insists both Zelenskyy and Putin must \u2018work out\u2019 end to Ukraine war after fellow G20 leaders rebuke Russian president \u2013 live",
-          "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 17:04:17 GMT"
-        },
-        {
           "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 politics live",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 16:56:12 GMT"
+          "date": "Tue, 15 Dec 2026 18:03:22 GMT"
         },
         {
           "title": "Worried about AI? Don\u2019t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
@@ -487,6 +482,11 @@
           "title": "Five tech predictions for 2026: which came true and which fell short?",
           "link": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
           "date": "Tue, 15 Dec 2026 15:47:23 GMT"
+        },
+        {
+          "title": "Australians are crying out for someone to make sense of this chaotic year. It\u2019s not too late for Albanese to reset | Peter Lewis",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
+          "date": "Tue, 15 Dec 2026 14:00:03 GMT"
         }
       ],
       "error": null
