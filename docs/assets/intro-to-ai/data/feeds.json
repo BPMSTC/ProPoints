@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:07:14.978857+00:00",
+  "generatedAt": "2026-12-15T16:07:58.471189+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "date": "Tue, 15 Dec 2026 15:11:14 +0000"
+        },
+        {
           "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
           "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
           "date": "Tue, 15 Dec 2026 14:00:00 +0000"
@@ -126,11 +131,6 @@
           "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
           "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
           "date": "Tue, 15 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
-          "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-          "date": "Tue, 15 Dec 2026 00:46:47 +0000"
         }
       ],
       "error": null
@@ -264,8 +264,8 @@
           "date": "Tue, 15 Dec 2026 14:04:33 +0000"
         },
         {
-          "title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
-          "link": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "title": "After almost folding, Freebuff gets a second lease on life with $13.3M in funding",
+          "link": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/",
           "date": "Tue, 15 Dec 2026 14:00:39 +0000"
         },
         {
@@ -362,9 +362,19 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
-          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-          "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-          "date": "Mon, 14 Dec 2026 21:49:44 GMT"
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "date": "Tue, 15 Dec 2026 15:47:52 GMT"
+        },
+        {
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "date": "Tue, 15 Dec 2026 15:13:08 GMT"
+        },
+        {
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "link": "https://huggingface.co/blog/phonon-small",
+          "date": "Tue, 15 Dec 2026 00:00:00 GMT"
         },
         {
           "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -375,16 +385,6 @@
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "link": "https://huggingface.co/blog/hf-s3ream",
           "date": "Fri, 11 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "The Open Data Behind Nemotron Models",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "date": "Thu, 10 Dec 2026 19:15:09 GMT"
-        },
-        {
-          "title": "Training the next Olmo with Google Cloud TPUs",
-          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "date": "Thu, 10 Dec 2026 15:05:52 GMT"
         }
       ],
       "error": null
@@ -394,7 +394,12 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
-          "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+          "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+          "date": "Tue, 15 Dec 2026 15:33:28 +0000"
+        },
+        {
+          "title": "The satellite launch market is broken\u2014how might we fix it?",
           "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
           "date": "Tue, 15 Dec 2026 14:55:42 +0000"
         },
@@ -412,11 +417,6 @@
           "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
           "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
           "date": "Mon, 14 Dec 2026 21:38:06 +0000"
-        },
-        {
-          "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-          "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-          "date": "Mon, 14 Dec 2026 21:28:02 +0000"
         }
       ],
       "error": null
@@ -464,29 +464,29 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Is probability ruining my life? Chance would be a fine thing | Julia Carrie Wong",
+          "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
           "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
           "date": "Tue, 15 Dec 2026 13:00:09 GMT"
         },
         {
-          "title": "Donald Trump speaks at G20 signing ceremony after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
+          "title": "Trump insists both Zelenskyy and Putin must \u2018work out\u2019 end to Ukraine war after fellow G20 leaders rebuke Russian president \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 15:00:58 GMT"
+          "date": "Tue, 15 Dec 2026 16:07:24 GMT"
         },
         {
           "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 politics live",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 15:00:22 GMT"
+          "date": "Tue, 15 Dec 2026 16:06:34 GMT"
         },
         {
-          "title": "Australians are crying out for someone to make sense of this chaotic year. It\u2019s not too late for Albanese to reset | Peter Lewis",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/16/australians-are-crying-out-for-someone-to-make-sense-of-this-chaotic-year-albanese-g20-summit2026",
-          "date": "Tue, 15 Dec 2026 14:00:03 GMT"
+          "title": "Worried about AI? Don\u2019t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+          "date": "Tue, 15 Dec 2026 16:00:52 GMT"
         },
         {
-          "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-          "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-          "date": "Tue, 15 Dec 2026 14:00:03 GMT"
+          "title": "Five tech predictions for 2026: which came true and which fell short?",
+          "link": "https://www.theguardian.com/global/2026/dec/14/2026-tech-predictions-right-wrong",
+          "date": "Tue, 15 Dec 2026 15:47:23 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Sam Altman Says OpenAI Just Released the Equivalent of Apple\u2019s iPhone",
+          "link": "https://futurism.com/artificial-intelligence/sam-altman-openai-released-equivalent-iphone",
+          "date": "Tue, 15 Dec 2026 10:57:23 -0500"
+        },
+        {
           "title": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \u201cGrabbed\u201d the Tech and Warped It to Their Own Purposes",
           "link": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
           "date": "Tue, 15 Dec 2026 09:54:58 -0500"
@@ -546,11 +551,6 @@
           "title": "Get Ready for Banks to Collapse, Says Godfather of AI",
           "link": "https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather",
           "date": "Mon, 14 Dec 2026 15:38:21 -0500"
-        },
-        {
-          "title": "China Is Suddenly Getting Very Nervous About AI",
-          "link": "https://futurism.com/artificial-intelligence/china-very-nervous-about-ai",
-          "date": "Mon, 14 Dec 2026 14:43:32 -0500"
         }
       ],
       "error": null
