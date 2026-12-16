@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:05:46.874990+00:00",
+  "generatedAt": "2026-12-16T12:12:23.157463+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
+          "link": "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
+          "date": "Wed, 16 Dec 2026 12:00:52 GMT"
+        },
+        {
+          "title": "Indian IT Wants to Turn AI\u2019s Cybersecurity Problem Into a Business",
+          "link": "https://analyticsindiamag.com/ai-features/indian-it-wants-to-turn-ais-cybersecurity-problem-into-a-business",
+          "date": "Wed, 16 Dec 2026 11:57:17 GMT"
+        },
+        {
+          "title": "VyomIC Raises $11.5 Mn to Build India's Own Satellite Navigation Network",
+          "link": "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network",
+          "date": "Wed, 16 Dec 2026 11:19:44 GMT"
+        },
+        {
           "title": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
           "link": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
           "date": "Wed, 16 Dec 2026 09:53:40 GMT"
@@ -338,21 +353,6 @@
           "title": "Mettle Capital Launches $335 Million Fund to Back Indian Startups",
           "link": "https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups",
           "date": "Wed, 16 Dec 2026 09:45:35 GMT"
-        },
-        {
-          "title": "The $200 Bn Data Centre Opportunity Behind the India-US Trade Deal",
-          "link": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment",
-          "date": "Wed, 16 Dec 2026 09:16:23 GMT"
-        },
-        {
-          "title": "Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI",
-          "link": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai",
-          "date": "Wed, 16 Dec 2026 09:15:36 GMT"
-        },
-        {
-          "title": "86% of Manufacturers Using AI Report Margin Gains: TCS Study",
-          "link": "https://analyticsindiamag.com/ai-news/86-of-manufacturers-using-ai-report-margin-gains-tcs-study",
-          "date": "Wed, 16 Dec 2026 07:15:15 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Tue, 15 Dec 2026 21:42:25 GMT"
         },
         {
+          "title": "\u2018Deepfake\u2019 and \u2018AI slop\u2019 among new terms added to British Sign Language",
+          "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+          "date": "Wed, 16 Dec 2026 11:08:31 GMT"
+        },
+        {
           "title": "New-gas powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
           "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
           "date": "Wed, 16 Dec 2026 11:01:36 GMT"
@@ -482,11 +487,6 @@
           "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
           "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
           "date": "Wed, 16 Dec 2026 06:02:47 GMT"
-        },
-        {
-          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-          "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-          "date": "Wed, 16 Dec 2026 05:06:20 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "Meta\u2019s Big Data Center Push Is Off to a Rocky Start",
+          "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+          "date": "Wed, 16 Dec 2026 11:45:00 +0000"
+        },
+        {
           "title": "\u2018I Didn\u2019t Betray Anyone\u2019: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
           "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
           "date": "Wed, 16 Dec 2026 11:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
           "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
           "date": "Mon, 14 Dec 2026 12:00:00 +0000"
-        },
-        {
-          "title": "Is Your AI Employee Struggling? Try Saying \u2018I Love You\u2019",
-          "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-          "date": "Mon, 14 Dec 2026 11:30:00 +0000"
         }
       ],
       "error": null
