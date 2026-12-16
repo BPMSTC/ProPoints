@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:12:23.157463+00:00",
+  "generatedAt": "2026-12-16T13:05:42.312497+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers",
+          "link": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+          "date": "Wed, 16 Dec 2026 13:00:51 +0000"
+        },
+        {
           "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model\u2019s behavior",
           "link": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
           "date": "Wed, 16 Dec 2026 00:43:26 +0000"
@@ -272,11 +277,6 @@
           "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn\u2019t exist",
           "link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
           "date": "Tue, 15 Dec 2026 15:00:01 +0000"
-        },
-        {
-          "title": "AI startup Kaldune launches Laura to deliver finished professional services work",
-          "link": "https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/",
-          "date": "Tue, 15 Dec 2026 14:04:33 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV",
+          "link": "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
+          "date": "Wed, 16 Dec 2026 12:40:43 GMT"
+        },
+        {
+          "title": "OpenAI\u2019s First Custom Chip Just Beat NVIDIA\u2019s Vera Rubin by 17x Per Watt",
+          "link": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
+          "date": "Wed, 16 Dec 2026 12:33:14 GMT"
+        },
+        {
+          "title": "Anthropic Has 8 AI Agents for Every Employee",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
+          "date": "Wed, 16 Dec 2026 12:28:10 GMT"
+        },
+        {
           "title": "Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army",
           "link": "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
           "date": "Wed, 16 Dec 2026 12:00:52 GMT"
@@ -338,21 +353,6 @@
           "title": "Indian IT Wants to Turn AI\u2019s Cybersecurity Problem Into a Business",
           "link": "https://analyticsindiamag.com/ai-features/indian-it-wants-to-turn-ais-cybersecurity-problem-into-a-business",
           "date": "Wed, 16 Dec 2026 11:57:17 GMT"
-        },
-        {
-          "title": "VyomIC Raises $11.5 Mn to Build India's Own Satellite Navigation Network",
-          "link": "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network",
-          "date": "Wed, 16 Dec 2026 11:19:44 GMT"
-        },
-        {
-          "title": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
-          "link": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
-          "date": "Wed, 16 Dec 2026 09:53:40 GMT"
-        },
-        {
-          "title": "Mettle Capital Launches $335 Million Fund to Back Indian Startups",
-          "link": "https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups",
-          "date": "Wed, 16 Dec 2026 09:45:35 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "date": "Wed, 16 Dec 2026 12:15:53 +0000"
+        },
+        {
           "title": "FDA approves unproven blood test for multiple cancers; experts wary",
           "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
           "date": "Tue, 15 Dec 2026 23:33:33 +0000"
@@ -412,11 +417,6 @@
           "title": "Google announces Lyria 4 music AI with more \"creative control\"",
           "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
           "date": "Tue, 15 Dec 2026 18:00:31 +0000"
-        },
-        {
-          "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-          "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-          "date": "Tue, 15 Dec 2026 17:39:31 +0000"
         }
       ],
       "error": null
@@ -474,7 +474,7 @@
           "date": "Wed, 16 Dec 2026 11:08:31 GMT"
         },
         {
-          "title": "New-gas powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
+          "title": "New gas-powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
           "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
           "date": "Wed, 16 Dec 2026 11:01:36 GMT"
         },
