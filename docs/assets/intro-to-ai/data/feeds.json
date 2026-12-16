@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:05:22.200731+00:00",
+  "generatedAt": "2026-12-16T06:08:59.070089+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
-          "title": "The Year the Forward Deployed Engineer Went Mainstream",
-          "link": "https://analyticsindiamag.com/ai-features/2026-the-year-the-forward-deployed-engineer-went-mainstream",
-          "date": "Wed, 16 Dec 2026 04:30:00 GMT"
+          "title": "LTM Expands Raymond James Ties to Bring AI to Wealth Management",
+          "link": "https://analyticsindiamag.com/ai-news/ltm-adds-ai-services-to-existing-raymond-james-partnership",
+          "date": "Wed, 16 Dec 2026 06:00:31 GMT"
         },
         {
-          "title": "Oracle\u2019s $300 Bn AI Infra Buildout Has a Single Point of Failure",
-          "link": "https://analyticsindiamag.com/ai-features/oracles-300-bn-buildout-has-a-single-point-of-failure",
-          "date": "Tue, 15 Dec 2026 14:02:18 GMT"
+          "title": "Meta\u2019s Muse Arrives in India After WhatsApp Restricts Rival AI Agents",
+          "link": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents",
+          "date": "Wed, 16 Dec 2026 06:00:00 GMT"
         },
         {
-          "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
-          "link": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
-          "date": "Tue, 15 Dec 2026 14:00:00 GMT"
+          "title": "Almost Every Enterprise Plans to Hike AI Budgets in 2027: Wipro Survey",
+          "link": "https://analyticsindiamag.com/ai-news/96-of-enterprises-plan-to-increase-ai-spending-in-2027-wipro-survey",
+          "date": "Wed, 16 Dec 2026 05:49:12 GMT"
         },
         {
-          "title": "India\u2019s Biggest Deep Tech Bets That Hit Roadblocks in 2026",
-          "link": "https://analyticsindiamag.com/deep-tech/indias-biggest-deep-tech-bets-that-hit-roadblocks-in-2026",
-          "date": "Tue, 15 Dec 2026 12:52:02 GMT"
+          "title": "GrowthCap Launches New \u20b91,000 Crore Fund II to Back Deeptech, AI Startups",
+          "link": "https://analyticsindiamag.com/ai-news/growthcap-launches-new-1000-crore-fund-ii-to-back-deeptech-ai-startups",
+          "date": "Wed, 16 Dec 2026 05:45:28 GMT"
         },
         {
-          "title": "Sarvam Has Startup Founders\u2019 Attention. Keeping Them is the Real Test",
-          "link": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
-          "date": "Tue, 15 Dec 2026 10:30:00 GMT"
+          "title": "LTTS Lands $50 Mn Deal to Protect Critical Industrial Assets From Cyberattacks",
+          "link": "https://analyticsindiamag.com/ai-news/lt-technology-services-wins-50-million-cybersecurity-deal",
+          "date": "Wed, 16 Dec 2026 05:43:15 GMT"
         }
       ],
       "error": null
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "Trump and Xi\u2019s G20 dinner signals calm, but US-China tensions aren\u2019t going away",
+          "link": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
+          "date": "2026-12-16T05:36:28Z"
+        },
+        {
           "title": "AI agents can now do our Christmas shopping. But can we trust them?",
           "link": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
           "date": "2026-12-15T17:11:44Z"
@@ -450,11 +455,6 @@
           "title": "What is ARTEX? A cybersecurity expert explains hackers\u2019 new AI-powered tool",
           "link": "https://theconversation.com/what-is-artex-a-cybersecurity-expert-explains-hackers-new-ai-powered-tool-299078",
           "date": "2026-12-14T02:27:59Z"
-        },
-        {
-          "title": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
-          "link": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720",
-          "date": "2026-12-13T18:43:05Z"
         }
       ],
       "error": null
@@ -469,6 +469,16 @@
           "date": "Tue, 15 Dec 2026 21:42:25 GMT"
         },
         {
+          "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+          "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+          "date": "Wed, 16 Dec 2026 06:02:47 GMT"
+        },
+        {
+          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+          "date": "Wed, 16 Dec 2026 05:06:20 GMT"
+        },
+        {
           "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
           "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
           "date": "Wed, 16 Dec 2026 03:54:28 GMT"
@@ -477,16 +487,6 @@
           "title": "Did ChatGPT help plan a school shooting? \u2013 podcast",
           "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
           "date": "Wed, 16 Dec 2026 03:00:26 GMT"
-        },
-        {
-          "title": "Ella Baron on Trump and Xi\u2019s meeting at the G20 summit \u2013 cartoon",
-          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
-          "date": "Tue, 15 Dec 2026 18:17:10 GMT"
-        },
-        {
-          "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 as it happened",
-          "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-          "date": "Tue, 15 Dec 2026 18:10:40 GMT"
         }
       ],
       "error": null
