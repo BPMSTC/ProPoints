@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:06:08.159221+00:00",
+  "generatedAt": "2026-12-16T10:10:39.896111+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
+          "link": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
+          "date": "Wed, 16 Dec 2026 09:53:40 GMT"
+        },
+        {
+          "title": "Mettle Capital Launches $335 Million Fund to Back Indian Startups",
+          "link": "https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups",
+          "date": "Wed, 16 Dec 2026 09:45:35 GMT"
+        },
+        {
+          "title": "The $200 Bn Data Centre Opportunity Behind the India-US Trade Deal",
+          "link": "https://analyticsindiamag.com/ai-features/india-wants-ai-sovereignty-first-it-needs-200-billion-worth-of-data-centre-equipment",
+          "date": "Wed, 16 Dec 2026 09:16:23 GMT"
+        },
+        {
+          "title": "Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI",
+          "link": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai",
+          "date": "Wed, 16 Dec 2026 09:15:36 GMT"
+        },
+        {
           "title": "86% of Manufacturers Using AI Report Margin Gains: TCS Study",
           "link": "https://analyticsindiamag.com/ai-news/86-of-manufacturers-using-ai-report-margin-gains-tcs-study",
           "date": "Wed, 16 Dec 2026 07:15:15 GMT"
-        },
-        {
-          "title": "AI Can Handle 44% of Work Tasks, But Hasn\u2019t Cut Jobs Yet, Says Anthropic",
-          "link": "https://analyticsindiamag.com/ai-news/ai-can-handle-44-of-work-tasks-but-hasnt-cut-jobs-yet-says-anthropic",
-          "date": "Wed, 16 Dec 2026 07:12:39 GMT"
-        },
-        {
-          "title": "Hexaware Expands Gulf Footprint With du Tech Sovereign Cloud Deal",
-          "link": "https://analyticsindiamag.com/ai-news/hexaware-partners-with-uaes-du-tech-on-sovereign-cloud-operations",
-          "date": "Wed, 16 Dec 2026 06:47:44 GMT"
-        },
-        {
-          "title": "Cognizant Launches Mortgage Servicing Business With Acquired Ohpen Platform",
-          "link": "https://analyticsindiamag.com/ai-news/cognizant-launches-mortgage-servicing-business-with-acquired-ohpen-platform",
-          "date": "Wed, 16 Dec 2026 06:37:42 GMT"
-        },
-        {
-          "title": "Anthropic's AI is Dangerous: Hugging Face CEO Takes a Dig at Dario Amodei",
-          "link": "https://analyticsindiamag.com/ai-news/anthropics-ai-is-dangerous-hugging-face-ceo-takes-a-dig-at-dario-amodei",
-          "date": "Wed, 16 Dec 2026 06:34:06 GMT"
         }
       ],
       "error": null
