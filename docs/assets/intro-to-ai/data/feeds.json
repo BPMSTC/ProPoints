@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:06:16.473965+00:00",
+  "generatedAt": "2026-12-16T04:06:04.540744+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,11 @@
           "date": "Tue, 15 Dec 2026 21:42:25 GMT"
         },
         {
+          "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+          "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+          "date": "Wed, 16 Dec 2026 03:54:28 GMT"
+        },
+        {
           "title": "Did ChatGPT help plan a school shooting? \u2013 podcast",
           "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
           "date": "Wed, 16 Dec 2026 03:00:26 GMT"
@@ -482,11 +487,6 @@
           "title": "No 10 rejects Trump\u2019s \u2018two to tango\u2019 comments on Ukraine as UK\u2019s military chief says Russia policy is unchanged \u2013 as it happened",
           "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
           "date": "Tue, 15 Dec 2026 18:10:40 GMT"
-        },
-        {
-          "title": "Worried about AI? Don\u2019t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
-          "date": "Tue, 15 Dec 2026 16:00:52 GMT"
         }
       ],
       "error": null
