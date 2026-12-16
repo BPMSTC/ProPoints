@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:10:39.896111+00:00",
+  "generatedAt": "2026-12-16T11:05:46.874990+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,16 @@
           "date": "Tue, 15 Dec 2026 21:42:25 GMT"
         },
         {
+          "title": "New-gas powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
+          "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "date": "Wed, 16 Dec 2026 11:01:36 GMT"
+        },
+        {
+          "title": "What can slime mould teach us about intelligence? - video",
+          "link": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+          "date": "Wed, 16 Dec 2026 10:55:46 GMT"
+        },
+        {
           "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
           "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
           "date": "Wed, 16 Dec 2026 06:02:47 GMT"
@@ -477,16 +487,6 @@
           "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
           "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
           "date": "Wed, 16 Dec 2026 05:06:20 GMT"
-        },
-        {
-          "title": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-          "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-          "date": "Wed, 16 Dec 2026 03:54:28 GMT"
-        },
-        {
-          "title": "Did ChatGPT help plan a school shooting? \u2013 podcast",
-          "link": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
-          "date": "Wed, 16 Dec 2026 03:00:26 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "\u2018I Didn\u2019t Betray Anyone\u2019: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+          "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+          "date": "Wed, 16 Dec 2026 11:00:00 +0000"
+        },
+        {
           "title": "Google\u2019s Latest AI Model Let Me Strip My Selfie\u2014and Yank the Briefs Down",
           "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
           "date": "Tue, 15 Dec 2026 10:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "Is Your AI Employee Struggling? Try Saying \u2018I Love You\u2019",
           "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
           "date": "Mon, 14 Dec 2026 11:30:00 +0000"
-        },
-        {
-          "title": "The Jensen Huang Scandal Was Years in the Making\u2014and Couldn\u2019t Have Happened Without Trump",
-          "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-          "date": "Mon, 14 Dec 2026 11:00:00 +0000"
         }
       ],
       "error": null
