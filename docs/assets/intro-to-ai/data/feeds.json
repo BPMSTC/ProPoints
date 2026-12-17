@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:09:32.242202+00:00",
+  "generatedAt": "2026-12-17T07:10:15.473443+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -259,7 +259,7 @@
           "date": "Thu, 17 Dec 2026 01:11:30 +0000"
         },
         {
-          "title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
+          "title": "AI filmmaking startup Koyal to turn scripts into feature-length films",
           "link": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
           "date": "Thu, 17 Dec 2026 00:00:54 +0000"
         },
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "From Meta\u2019s Manus Unwind to Tesla\u2013SpaceX Deadlock: 9 AI Deals That Fell Apart in 2026",
+          "link": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
+          "date": "Thu, 17 Dec 2026 06:48:00 GMT"
+        },
+        {
+          "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
+          "link": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+          "date": "Thu, 17 Dec 2026 06:22:52 GMT"
+        },
+        {
+          "title": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation",
+          "link": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
+          "date": "Thu, 17 Dec 2026 06:09:55 GMT"
+        },
+        {
           "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
           "link": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
           "date": "Thu, 17 Dec 2026 05:58:32 GMT"
@@ -338,21 +353,6 @@
           "title": "Character.AI's $25 Million Bankruptcy Sale Gets Court Nod Despite Data Concerns",
           "link": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns",
           "date": "Thu, 17 Dec 2026 05:24:46 GMT"
-        },
-        {
-          "title": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips",
-          "link": "https://analyticsindiamag.com/ai-news/tsmc-plans-226-bn-texas-fab-to-manufacture-2nm-chips",
-          "date": "Thu, 17 Dec 2026 04:51:58 GMT"
-        },
-        {
-          "title": "Pharma, Logistics and Banks Led GCC Hiring Momentum in 2026",
-          "link": "https://analyticsindiamag.com/gcc/gcc-hiring-by-sector-2026",
-          "date": "Thu, 17 Dec 2026 04:30:00 GMT"
-        },
-        {
-          "title": "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation",
-          "link": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
-          "date": "Thu, 17 Dec 2026 04:10:28 GMT"
         }
       ],
       "error": null
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+          "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501",
+          "date": "2026-12-17T06:36:50Z"
+        },
+        {
           "title": "\u2018Strict liability\u2019: The legal standard several states are using to try to rein in AI",
           "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
           "date": "2026-12-17T01:56:11Z"
@@ -450,11 +455,6 @@
           "title": "AI is helping solve famous \u2018Millennium\u2019 math problems \u2013 but what are these problems and why do they matter?",
           "link": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
           "date": "2026-12-16T13:42:01Z"
-        },
-        {
-          "title": "Merriam-Webster\u2019s word of the year gets at a strange human habit \u2013 seeing agency where it doesn\u2019t exist",
-          "link": "https://theconversation.com/merriam-websters-word-of-the-year-gets-at-a-strange-human-habit-seeing-agency-where-it-doesnt-exist-299162",
-          "date": "2026-12-16T13:41:39Z"
         }
       ],
       "error": null
