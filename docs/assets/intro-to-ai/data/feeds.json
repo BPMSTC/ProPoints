@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:06:19.559320+00:00",
+  "generatedAt": "2026-12-17T04:11:09.294718+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -215,6 +215,11 @@
       "name": "AI Now Institute",
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
+        {
+          "title": "AI Now\u2019s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
+          "link": "https://ainowinstitute.org/news/announcement/ai-nows-chief-ai-scientist-heidy-khlaaf-delivers-keynote-at-black-hat-europe-2026",
+          "date": "Wed, 16 Dec 2026 18:53:40 +0000"
+        },
         {
           "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
@@ -234,11 +239,6 @@
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
-        },
-        {
-          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
-          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
-          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation",
+          "link": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+          "date": "Thu, 17 Dec 2026 04:10:28 GMT"
+        },
+        {
           "title": "AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres",
           "link": "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
           "date": "Wed, 16 Dec 2026 14:12:07 GMT"
@@ -340,7 +345,7 @@
           "date": "Wed, 16 Dec 2026 14:00:00 GMT"
         },
         {
-          "title": "AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV",
+          "title": "AI Recruiting Startup Kello Bags $3.71 Mn Seed Funding Led by Peak XV",
           "link": "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
           "date": "Wed, 16 Dec 2026 12:40:43 GMT"
         },
@@ -348,11 +353,6 @@
           "title": "OpenAI\u2019s First Custom Chip Just Beat NVIDIA\u2019s Vera Rubin by 17x Per Watt",
           "link": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
           "date": "Wed, 16 Dec 2026 12:33:14 GMT"
-        },
-        {
-          "title": "Anthropic Has 8 AI Agents for Every Employee",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
-          "date": "Wed, 16 Dec 2026 12:28:10 GMT"
         }
       ],
       "error": null
