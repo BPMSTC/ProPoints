@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-17T14:09:46.990526+00:00",
+  "generatedAt": "2026-12-17T15:05:08.086239+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "\u2018Avengers Doomsday\u2019 Aesthetic Feels like AI Slop",
+          "link": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
+          "date": "Thu, 17 Dec 2026 14:52:44 GMT"
+        },
+        {
+          "title": "Give the Gift of Independent Tech Journalism",
+          "link": "https://www.404media.co/give-the-gift-of-independent-tech-journalism/",
+          "date": "Thu, 17 Dec 2026 14:34:54 GMT"
+        },
         {
           "title": "Take a picture, it lasts longer",
           "link": "https://www.404media.co/take-a-picture-it-lasts-longer/",
@@ -19,16 +29,6 @@
           "title": "Impact: Apple Delays AI Always Listening Features",
           "link": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
           "date": "Tue, 15 Dec 2026 14:47:00 GMT"
-        },
-        {
-          "title": "\u2018JUST BECAUSE:\u2019 Cops Explain Why They Searched Thousands of Flock Cameras",
-          "link": "https://www.404media.co/just-because-cops-explain-why-they-searched-thousands-of-flock-cameras/",
-          "date": "Mon, 14 Dec 2026 22:06:31 GMT"
-        },
-        {
-          "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
-          "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
-          "date": "Mon, 14 Dec 2026 21:28:01 GMT"
         }
       ],
       "error": null
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+          "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "date": "Thu, 17 Dec 2026 14:30:22 +0000"
+        },
         {
           "title": "How Higgsfield built a fast-growing business around AI video",
           "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -126,11 +131,6 @@
           "title": "Google launches Titanium, its first dedicated frontier cyber model",
           "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
           "date": "Wed, 16 Dec 2026 22:01:11 +0000"
-        },
-        {
-          "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
-          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "date": "Wed, 16 Dec 2026 20:48:54 +0000"
         }
       ],
       "error": null
@@ -216,11 +216,6 @@
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
         {
-          "title": "AI Now\u2019s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
-          "link": "https://ainowinstitute.org/news/announcement/ai-nows-chief-ai-scientist-heidy-khlaaf-delivers-keynote-at-black-hat-europe-2026",
-          "date": "Wed, 16 Dec 2026 18:53:40 +0000"
-        },
-        {
           "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
           "date": "Fri, 11 Dec 2026 18:45:49 +0000"
@@ -239,6 +234,11 @@
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
+        },
+        {
+          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
+          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
+          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals",
+          "link": "https://analyticsindiamag.com/ai-news/accenture-revenue-rises-4-sees-momentum-in-50-million-ai-and-data-deals",
+          "date": "Thu, 17 Dec 2026 14:29:13 GMT"
+        },
+        {
+          "title": "Anthropic\u2019s India Lab is Coming\u2014And AI Startups Should Be Very Nervous",
+          "link": "https://analyticsindiamag.com/ai-features/anthropics-india-lab-is-comingand-indian-ai-startups-should-be-nervous",
+          "date": "Thu, 17 Dec 2026 14:13:56 GMT"
+        },
+        {
           "title": "Cognizant Teams Up With Vodafone Business to Deliver AI Services in UK",
           "link": "https://analyticsindiamag.com/ai-news/cognizant-teams-up-with-vodafone-business-to-deliver-ai-services-in-uk",
           "date": "Thu, 17 Dec 2026 10:43:08 GMT"
@@ -343,16 +353,6 @@
           "title": "After AI Agent Warnings, CERT-In Tests Cyber Readiness With 400+ BFSI Firms",
           "link": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
           "date": "Thu, 17 Dec 2026 08:41:52 GMT"
-        },
-        {
-          "title": "OpenAI\u2019s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
-          "link": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
-          "date": "Thu, 17 Dec 2026 08:33:02 GMT"
-        },
-        {
-          "title": "From Meta\u2019s Manus Unwind to Tesla\u2013SpaceX Deadlock: 9 AI Deals That Fell Apart in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
-          "date": "Thu, 17 Dec 2026 06:48:00 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app",
+          "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+          "date": "Thu, 17 Dec 2026 14:10:45 +0000"
+        },
+        {
           "title": "Science Corp. is making a \"living\" brain implant",
           "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
           "date": "Thu, 17 Dec 2026 13:00:01 +0000"
@@ -412,11 +417,6 @@
           "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
           "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
           "date": "Wed, 16 Dec 2026 19:46:55 +0000"
-        },
-        {
-          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-          "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-          "date": "Wed, 16 Dec 2026 18:47:34 +0000"
         }
       ],
       "error": null
@@ -471,7 +471,7 @@
         {
           "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Thu, 17 Dec 2026 14:04:13 GMT"
+          "date": "Thu, 17 Dec 2026 15:04:45 GMT"
         },
         {
           "title": "\u2018It\u2019s a little bit scary\u2019: AI clones are flooding the gaming market \u2013 and developers can\u2019t keep up",
