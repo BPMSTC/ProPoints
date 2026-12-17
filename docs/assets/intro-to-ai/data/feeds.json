@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:04:15.139505+00:00",
+  "generatedAt": "2026-12-17T20:05:27.367580+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+          "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "date": "Thu, 17 Dec 2026 19:55:41 +0000"
+        },
+        {
+          "title": "Small pipes could be a big business\u2014if Autofac can automate it",
+          "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "date": "Thu, 17 Dec 2026 19:30:32 +0000"
+        },
+        {
           "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
           "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
           "date": "Thu, 17 Dec 2026 18:29:37 +0000"
@@ -121,16 +131,6 @@
           "title": "Meta\u2019s Muse wants to be the voice of your app",
           "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
           "date": "Thu, 17 Dec 2026 18:00:31 +0000"
-        },
-        {
-          "title": "Claude will now let you trigger tasks and write emails by voice",
-          "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-          "date": "Thu, 17 Dec 2026 18:00:08 +0000"
-        },
-        {
-          "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
-          "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-          "date": "Thu, 17 Dec 2026 17:42:57 +0000"
         }
       ],
       "error": null
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "date": "Thu, 17 Dec 2026 19:24:18 GMT"
+        },
+        {
           "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "date": "Thu, 17 Dec 2026 17:52:43 GMT"
@@ -380,11 +385,6 @@
           "title": "Hugging Face Memo Series",
           "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
           "date": "Wed, 16 Dec 2026 12:20:44 GMT"
-        },
-        {
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "link": "https://huggingface.co/blog/tokenizers-v1-release",
-          "date": "Wed, 16 Dec 2026 00:00:00 GMT"
         }
       ],
       "error": null
@@ -393,6 +393,16 @@
       "name": "Ars Technica - All content",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
+        {
+          "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "date": "Thu, 17 Dec 2026 19:51:27 +0000"
+        },
+        {
+          "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "date": "Thu, 17 Dec 2026 19:18:22 +0000"
+        },
         {
           "title": "TikTok fined $2 billion\u2014largest yet under strict EU tech law",
           "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
@@ -407,16 +417,6 @@
           "title": "Caution: That typeface could be hazardous to your driving",
           "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
           "date": "Thu, 17 Dec 2026 17:03:13 +0000"
-        },
-        {
-          "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-          "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-          "date": "Thu, 17 Dec 2026 16:51:38 +0000"
-        },
-        {
-          "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app",
-          "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-          "date": "Thu, 17 Dec 2026 14:10:45 +0000"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Epstein bill becomes US law after both chambers of Congress override Trump\u2019s veto in back-to-back votes \u2013 live",
+          "title": "Epstein files bill becomes US law after both chambers of Congress override Trump\u2019s veto in back-to-back votes \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Thu, 17 Dec 2026 19:03:37 GMT"
+          "date": "Thu, 17 Dec 2026 19:59:34 GMT"
         },
         {
           "title": "The Guardian view on Andy Burnham\u2019s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
@@ -494,13 +494,44 @@
     {
       "name": "artificial intelligence Archives - SpaceNews",
       "url": "https://spacenews.com/tag/artificial-intelligence/feed/",
-      "items": [],
-      "error": "<unknown>:47:3: mismatched tag"
+      "items": [
+        {
+          "title": "Replay: Applying AI/SI to the GEOINT Mission",
+          "link": "https://spacenews.com/applying-ai-si-to-the-geoint-mission-event/",
+          "date": "Thu, 15 Oct 2026 20:41:50 +0000"
+        },
+        {
+          "title": "Tomorrow.io unveils DeepSky: constellation of large satellites and instruments",
+          "link": "https://spacenews.com/tomorrow-io-unveils-deepsky-constellation-of-large-satellites-and-instruments/",
+          "date": "Thu, 22 Jan 2026 13:00:00 +0000"
+        },
+        {
+          "title": "How physics AI is transforming the future of space engineering",
+          "link": "https://spacenews.com/how-physics-ai-is-transforming-the-future-of-space-engineering/",
+          "date": "Tue, 23 Dec 2025 14:41:46 +0000"
+        },
+        {
+          "title": "Space Force unveils strategic plan for AI integration",
+          "link": "https://spacenews.com/space-force-unveils-strategic-plan-for-ai-integration/",
+          "date": "Wed, 19 Mar 2025 16:55:24 +0000"
+        },
+        {
+          "title": "Constellr releases  first-light imagery of Tokyo",
+          "link": "https://spacenews.com/constellr-releases-first-light-imagery-of-tokyo/",
+          "date": "Mon, 17 Mar 2025 07:02:00 +0000"
+        }
+      ],
+      "error": null
     },
     {
       "name": "Artificial Intelligence \u2013 Futurism",
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
+        {
+          "title": "Microsoft AI Head Says Humans Are Frogs Boiling in Water",
+          "link": "https://futurism.com/artificial-intelligence/microsoft-ai-head-says-humans-are-frogs-boiling-in-water",
+          "date": "Thu, 17 Dec 2026 14:14:04 -0500"
+        },
         {
           "title": "Hundreds of Shredded Epstein Documents Reassembled Using AI",
           "link": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
@@ -520,11 +551,6 @@
           "title": "Lawsuit: Google\u2019s AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home",
           "link": "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away",
           "date": "Wed, 16 Dec 2026 15:28:55 -0500"
-        },
-        {
-          "title": "Google Said It Was Impossible to Take AI Out of Search for Students. Now It\u2019s Abruptly Reversed That Decision",
-          "link": "https://futurism.com/artificial-intelligence/google-impossible-ai-search-students-reversed",
-          "date": "Wed, 16 Dec 2026 14:26:09 -0500"
         }
       ],
       "error": null
@@ -549,7 +575,7 @@
           "date": "Thu, 17 Dec 2026 17:00:00 +0000"
         },
         {
-          "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+          "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip\u2014and People Are Falling for It",
           "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
           "date": "Thu, 17 Dec 2026 11:45:00 +0000"
         },
