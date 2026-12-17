@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:05:30.238567+00:00",
+  "generatedAt": "2026-12-17T00:13:02.914635+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -215,11 +215,6 @@
       "name": "AI Now Institute",
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
-        {
-          "title": "AI Now\u2019s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
-          "link": "https://ainowinstitute.org/news/announcement/ai-nows-chief-ai-scientist-heidy-khlaaf-delivers-keynote-at-black-hat-europe-2026",
-          "date": "Wed, 16 Dec 2026 18:53:40 +0000"
-        },
         {
           "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
@@ -239,6 +234,11 @@
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
+        },
+        {
+          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
+          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
+          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
         }
       ],
       "error": null
