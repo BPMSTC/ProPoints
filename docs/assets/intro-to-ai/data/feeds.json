@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:11:09.294718+00:00",
+  "generatedAt": "2026-12-17T05:05:42.379131+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "date": "Thu, 17 Dec 2026 04:53:24 +0000"
+        },
         {
           "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
           "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -126,11 +131,6 @@
           "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
           "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
           "date": "Wed, 16 Dec 2026 20:48:54 +0000"
-        },
-        {
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-          "date": "Wed, 16 Dec 2026 20:40:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips",
+          "link": "https://analyticsindiamag.com/ai-news/tsmc-plans-226-bn-texas-fab-to-manufacture-2nm-chips",
+          "date": "Thu, 17 Dec 2026 04:51:58 GMT"
+        },
+        {
+          "title": "Pharma, Logistics and Banks Led GCC Hiring Momentum in 2026",
+          "link": "https://analyticsindiamag.com/gcc/gcc-hiring-by-sector-2026",
+          "date": "Thu, 17 Dec 2026 04:30:00 GMT"
+        },
+        {
           "title": "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation",
           "link": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
           "date": "Thu, 17 Dec 2026 04:10:28 GMT"
@@ -343,16 +353,6 @@
           "title": "After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It",
           "link": "https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it",
           "date": "Wed, 16 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "AI Recruiting Startup Kello Bags $3.71 Mn Seed Funding Led by Peak XV",
-          "link": "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
-          "date": "Wed, 16 Dec 2026 12:40:43 GMT"
-        },
-        {
-          "title": "OpenAI\u2019s First Custom Chip Just Beat NVIDIA\u2019s Vera Rubin by 17x Per Watt",
-          "link": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
-          "date": "Wed, 16 Dec 2026 12:33:14 GMT"
         }
       ],
       "error": null
