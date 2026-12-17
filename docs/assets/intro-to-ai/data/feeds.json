@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:05:30.549023+00:00",
+  "generatedAt": "2026-12-17T14:09:46.990526+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -254,6 +254,16 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Workstream AI wants hourly workers to show robots how the job is done",
+          "link": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+          "date": "Thu, 17 Dec 2026 14:00:34 +0000"
+        },
+        {
+          "title": "Minoic Intelligence launches with $5.9M to bring autonomous operations to industrial plants",
+          "link": "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/",
+          "date": "Thu, 17 Dec 2026 14:00:28 +0000"
+        },
+        {
           "title": "Business automation startup Solid raises $6M for autonomous AI agents",
           "link": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
           "date": "Thu, 17 Dec 2026 12:00:09 +0000"
@@ -267,16 +277,6 @@
           "title": "AI filmmaking startup Koyal to turn scripts into feature-length films",
           "link": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
           "date": "Thu, 17 Dec 2026 00:00:54 +0000"
-        },
-        {
-          "title": "vFunction\u2019s Amir Rapson on why AI can\u2019t modernize what it can\u2019t see",
-          "link": "https://siliconangle.com/2026/12/16/vfunctions-amir-rapson-on-why-ai-cant-modernize-what-it-cant-see/",
-          "date": "Wed, 16 Dec 2026 20:57:22 +0000"
-        },
-        {
-          "title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
-          "link": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
-          "date": "Wed, 16 Dec 2026 15:00:25 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Science Corp. is making a \"living\" brain implant",
+          "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+          "date": "Thu, 17 Dec 2026 13:00:01 +0000"
+        },
+        {
           "title": "ESA member states approve 1% of funding required for human spaceflight program",
           "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
           "date": "Thu, 17 Dec 2026 12:15:24 +0000"
@@ -412,11 +417,6 @@
           "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
           "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
           "date": "Wed, 16 Dec 2026 18:47:34 +0000"
-        },
-        {
-          "title": "Google\u2019s hard stance on AI search in schools just cost it $1 billion",
-          "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-          "date": "Wed, 16 Dec 2026 17:49:10 +0000"
         }
       ],
       "error": null
@@ -469,24 +469,24 @@
           "date": "Wed, 16 Dec 2026 18:39:55 GMT"
         },
         {
-          "title": "House moves to override Trump\u2019s last-minute veto of Epstein bill \u2013 live",
+          "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Thu, 17 Dec 2026 12:29:28 GMT"
+          "date": "Thu, 17 Dec 2026 14:04:13 GMT"
+        },
+        {
+          "title": "\u2018It\u2019s a little bit scary\u2019: AI clones are flooding the gaming market \u2013 and developers can\u2019t keep up",
+          "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+          "date": "Thu, 17 Dec 2026 14:00:42 GMT"
+        },
+        {
+          "title": "HSBC prevents AI agents from accessing customer accounts",
+          "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+          "date": "Thu, 17 Dec 2026 13:33:05 GMT"
         },
         {
           "title": "\u2018I think my dad would be honoured\u2019: Clark Gable\u2019s son defends licensing his father\u2019s likeness for an AI-generated \u2018microdrama\u2019",
           "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
           "date": "Thu, 17 Dec 2026 12:02:40 GMT"
-        },
-        {
-          "title": "The law needs to protect both AI innovation and human knowledge | Steohen LaPorte",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-          "date": "Thu, 17 Dec 2026 12:00:39 GMT"
-        },
-        {
-          "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-          "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-          "date": "Thu, 17 Dec 2026 08:36:01 GMT"
         }
       ],
       "error": null
