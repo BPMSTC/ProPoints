@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-17T15:05:08.086239+00:00",
+  "generatedAt": "2026-12-17T16:10:14.269999+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
+          "link": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
+          "date": "Thu, 17 Dec 2026 15:12:49 GMT"
+        },
         {
           "title": "\u2018Avengers Doomsday\u2019 Aesthetic Feels like AI Slop",
           "link": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
@@ -24,11 +29,6 @@
           "title": "\u2018No One Can Hack Microfilm:\u2019 Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat",
           "link": "https://www.404media.co/no-one-can-hack-microfilm-kodak-resurrects-500-year-analog-archival-format-amid-ai-threat/",
           "date": "Wed, 16 Dec 2026 14:45:02 GMT"
-        },
-        {
-          "title": "Impact: Apple Delays AI Always Listening Features",
-          "link": "https://www.404media.co/impact-apple-delays-ai-always-listening-features/",
-          "date": "Tue, 15 Dec 2026 14:47:00 GMT"
         }
       ],
       "error": null
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+          "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "date": "Thu, 17 Dec 2026 15:21:16 +0000"
+        },
         {
           "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
           "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
@@ -126,11 +131,6 @@
           "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
           "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
           "date": "Thu, 17 Dec 2026 00:21:58 +0000"
-        },
-        {
-          "title": "Google launches Titanium, its first dedicated frontier cyber model",
-          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-          "date": "Wed, 16 Dec 2026 22:01:11 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -215,6 +215,11 @@
       "name": "AI Now Institute",
       "url": "https://ainowinstitute.org/category/news/feed",
       "items": [
+        {
+          "title": "AI Now\u2019s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
+          "link": "https://ainowinstitute.org/news/announcement/ai-nows-chief-ai-scientist-heidy-khlaaf-delivers-keynote-at-black-hat-europe-2026",
+          "date": "Wed, 16 Dec 2026 18:53:40 +0000"
+        },
         {
           "title": "AI Now\u2019s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City\u2019s Committee on Health",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
@@ -234,11 +239,6 @@
           "title": "AI Now\u2019s Senior Fellow Aya Ibrahim Testifies Before House Committee on Homeland Security",
           "link": "https://ainowinstitute.org/news/announcement/ai-nows-senior-fellow-aya-ibrahim-testifies-before-house-committee-on-homeland-security",
           "date": "Thu, 10 Dec 2026 16:53:55 +0000"
-        },
-        {
-          "title": "Black Hat Europe: Alignment Is No Substitute for Security",
-          "link": "https://ainowinstitute.org/news/press/black-hat-europe-alignment-is-no-substitute-for-security",
-          "date": "Wed, 09 Dec 2026 19:58:25 +0000"
         }
       ],
       "error": null
@@ -253,6 +253,11 @@
       "name": "AI \u2013 SiliconANGLE",
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
+        {
+          "title": "Panzura opens enterprise file systems to AI agents with real-time security",
+          "link": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+          "date": "Thu, 17 Dec 2026 16:05:28 +0000"
+        },
         {
           "title": "Workstream AI wants hourly workers to show robots how the job is done",
           "link": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
@@ -272,11 +277,6 @@
           "title": "Google settles with FTC for $1B, allowing students to turn off AI mode in schools",
           "link": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
           "date": "Thu, 17 Dec 2026 01:11:30 +0000"
-        },
-        {
-          "title": "AI filmmaking startup Koyal to turn scripts into feature-length films",
-          "link": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
-          "date": "Thu, 17 Dec 2026 00:00:54 +0000"
         }
       ],
       "error": null
@@ -362,6 +362,11 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "link": "https://huggingface.co/blog/smolswarm",
+          "date": "Thu, 17 Dec 2026 00:00:00 GMT"
+        },
+        {
           "title": "Hugging Face Memo Series",
           "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
           "date": "Wed, 16 Dec 2026 12:20:44 GMT"
@@ -380,11 +385,6 @@
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "date": "Tue, 15 Dec 2026 15:47:52 GMT"
-        },
-        {
-          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "date": "Tue, 15 Dec 2026 15:13:08 GMT"
         }
       ],
       "error": null
@@ -469,9 +469,9 @@
           "date": "Wed, 16 Dec 2026 18:39:55 GMT"
         },
         {
-          "title": "Trump doubles down on his last-minute veto of Epstein bill as House moves toward override vote \u2013 live",
+          "title": "House overrides Trump\u2019s veto of Epstein bill \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Thu, 17 Dec 2026 15:04:45 GMT"
+          "date": "Thu, 17 Dec 2026 16:07:28 GMT"
         },
         {
           "title": "\u2018It\u2019s a little bit scary\u2019: AI clones are flooding the gaming market \u2013 and developers can\u2019t keep up",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters",
+          "link": "https://futurism.com/artificial-intelligence/openai-delays-reveal-ai-device-interest-ipo",
+          "date": "Thu, 17 Dec 2026 10:41:21 -0500"
+        },
+        {
           "title": "Lawsuit: Google\u2019s AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home",
           "link": "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away",
           "date": "Wed, 16 Dec 2026 15:28:55 -0500"
@@ -546,11 +551,6 @@
           "title": "Nvidia Stock Has Now Fallen Lower Than Its Lowest Point When Jensen Huang Was Ousted",
           "link": "https://futurism.com/artificial-intelligence/nvidia-stock-lower-jensen-huang-out",
           "date": "Wed, 16 Dec 2026 12:48:01 -0500"
-        },
-        {
-          "title": "World Leaders Say AI Catastrophe Is Coming Within Months If Not Weeks",
-          "link": "https://futurism.com/artificial-intelligence/world-leaders-catastrophe-months-weeks",
-          "date": "Wed, 16 Dec 2026 11:40:32 -0500"
         }
       ],
       "error": null
@@ -565,7 +565,7 @@
           "date": "Thu, 17 Dec 2026 11:45:00 +0000"
         },
         {
-          "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+          "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
           "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
           "date": "Thu, 17 Dec 2026 10:00:00 +0000"
         },
