@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:12:18.222202+00:00",
+  "generatedAt": "2026-12-18T13:05:11.455252+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -70,6 +70,11 @@
       "url": "https://aiacceleratorinstitute.com/rss/",
       "items": [
         {
+          "title": "AI  Powerhour",
+          "link": "https://www.aiacceleratorinstitute.com/ai-powerhour/",
+          "date": "Fri, 18 Dec 2026 12:14:13 GMT"
+        },
+        {
           "title": "AI beat quantum computers to  the internet's locks. Here's my take:",
           "link": "https://www.aiacceleratorinstitute.com/ai-beat-quantum-computers-to-the-internets-locks-heres-my-take/",
           "date": "Thu, 17 Dec 2026 17:11:35 GMT"
@@ -88,11 +93,6 @@
           "title": "AI inference costs could be 5x by 2028.  Here are 6 fixes",
           "link": "https://www.aiacceleratorinstitute.com/ai-inference-costs-could-be-5x-by-2028-here-are-6-fixes/",
           "date": "Tue, 15 Dec 2026 11:58:07 GMT"
-        },
-        {
-          "title": "Your guide to the Model Context Protocol:  How it works, and why it matters for AI agents",
-          "link": "https://www.aiacceleratorinstitute.com/your-guide-to-the-model-context-protocol-how-it-works-and-why-it-matters-for-ai-agents/",
-          "date": "Fri, 11 Dec 2026 16:46:13 GMT"
         }
       ],
       "error": null
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
+          "link": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+          "date": "Fri, 18 Dec 2026 12:45:06 GMT"
+        },
+        {
+          "title": "Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows",
+          "link": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
+          "date": "Fri, 18 Dec 2026 12:42:43 GMT"
+        },
+        {
+          "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+          "link": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+          "date": "Fri, 18 Dec 2026 12:37:35 GMT"
+        },
+        {
+          "title": "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages",
+          "link": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+          "date": "Fri, 18 Dec 2026 12:33:39 GMT"
+        },
+        {
           "title": "E2E Networks Adds Over 1,000 NVIDIA Blackwell GPUs",
           "link": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
           "date": "Fri, 18 Dec 2026 11:59:14 GMT"
-        },
-        {
-          "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
-          "link": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
-          "date": "Fri, 18 Dec 2026 10:15:50 GMT"
-        },
-        {
-          "title": "Gujarat Launches New GCC Policy With Higher Incentives, Investment Target",
-          "link": "https://analyticsindiamag.com/ai-news/gujarats-gcc-policy-20-comes-with-higher-incentives-and-double-the-investment-target",
-          "date": "Fri, 18 Dec 2026 10:06:19 GMT"
-        },
-        {
-          "title": "Abyro Capital Picks 4 Space Startups, Earmarks $2.5 Mn Fund",
-          "link": "https://analyticsindiamag.com/ai-news/abyro-capital-picks-4-space-startups-earmarks-25-mn-fund",
-          "date": "Fri, 18 Dec 2026 09:25:22 GMT"
-        },
-        {
-          "title": "Unimech Breaks Ground on \u20b9320 Cr Semiconductor Facility in Bengaluru",
-          "link": "https://analyticsindiamag.com/ai-news/unimech-breaks-ground-on-320-cr-semiconductor-facility-in-bengaluru",
-          "date": "Fri, 18 Dec 2026 08:40:47 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+          "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+          "date": "Fri, 18 Dec 2026 12:00:01 +0000"
+        },
+        {
           "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
           "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
           "date": "Thu, 17 Dec 2026 21:45:45 +0000"
@@ -412,11 +417,6 @@
           "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
           "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
           "date": "Thu, 17 Dec 2026 19:18:22 +0000"
-        },
-        {
-          "title": "TikTok fined $2 billion\u2014largest yet under strict EU tech law",
-          "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-          "date": "Thu, 17 Dec 2026 18:46:25 +0000"
         }
       ],
       "error": null
@@ -464,6 +464,11 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "Doctors fear AI could hurt patients, but they\u2019re still training it",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+          "date": "Fri, 18 Dec 2026 12:51:48 GMT"
+        },
+        {
           "title": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
           "link": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
           "date": "Fri, 18 Dec 2026 09:00:02 GMT"
@@ -482,11 +487,6 @@
           "title": "The Guardian view on Andy Burnham\u2019s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
           "date": "Thu, 17 Dec 2026 18:44:54 GMT"
-        },
-        {
-          "title": "Cadaver fat, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
-          "link": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
-          "date": "Thu, 17 Dec 2026 16:59:15 GMT"
         }
       ],
       "error": null
