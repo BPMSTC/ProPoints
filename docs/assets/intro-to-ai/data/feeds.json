@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:05:34.515302+00:00",
+  "generatedAt": "2026-12-18T21:09:05.539559+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "date": "Fri, 18 Dec 2026 20:48:26 +0000"
+        },
         {
           "title": "OpenAI adds live video chat to ChatGPT",
           "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -126,11 +131,6 @@
           "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
           "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
           "date": "Thu, 17 Dec 2026 22:16:36 +0000"
-        },
-        {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-          "date": "Thu, 17 Dec 2026 20:58:38 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Thinking Machines debuts multimodal Inkling Interaction model",
+          "link": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/",
+          "date": "Fri, 18 Dec 2026 21:07:35 +0000"
+        },
+        {
           "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
           "link": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical/",
           "date": "Fri, 18 Dec 2026 15:00:03 +0000"
@@ -272,11 +277,6 @@
           "title": "Anthropic\u2019s Claude gets dictation support with Quick Write",
           "link": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
           "date": "Fri, 18 Dec 2026 02:18:16 +0000"
-        },
-        {
-          "title": "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation",
-          "link": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
-          "date": "Fri, 18 Dec 2026 02:12:56 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "date": "Fri, 18 Dec 2026 21:06:44 +0000"
+        },
+        {
+          "title": "State Department takes systems offline amid cybersecurity investigation",
+          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+          "date": "Fri, 18 Dec 2026 20:48:59 +0000"
+        },
+        {
           "title": "Foxfire is the key to this wooden necklace's green glow",
           "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
           "date": "Fri, 18 Dec 2026 19:40:03 +0000"
@@ -407,16 +417,6 @@
           "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
           "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
           "date": "Fri, 18 Dec 2026 17:59:32 +0000"
-        },
-        {
-          "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-          "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-          "date": "Fri, 18 Dec 2026 17:45:32 +0000"
-        },
-        {
-          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-          "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-          "date": "Fri, 18 Dec 2026 17:23:52 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit",
+          "link": "https://futurism.com/artificial-intelligence/grok-gambling-addiction-suicide-lawsuit",
+          "date": "Fri, 18 Dec 2026 16:02:40 -0500"
+        },
+        {
           "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensify",
           "link": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
           "date": "Fri, 18 Dec 2026 13:48:30 -0500"
@@ -546,11 +551,6 @@
           "title": "Teens Who Use \u201cEducational Chatbots\u201d Are Performing Far Worse Than Their Peers, Paper Finds",
           "link": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
           "date": "Fri, 18 Dec 2026 09:49:43 -0500"
-        },
-        {
-          "title": "The Knives Are Out for Dario Amodei",
-          "link": "https://futurism.com/artificial-intelligence/knives-out-dario-amodei",
-          "date": "Fri, 18 Dec 2026 08:34:24 -0500"
         }
       ],
       "error": null
