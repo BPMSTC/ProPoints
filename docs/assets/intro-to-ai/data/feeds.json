@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:04:50.236064+00:00",
+  "generatedAt": "2026-12-18T02:12:13.294050+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "date": "Fri, 18 Dec 2026 01:32:25 +0000"
+        },
         {
           "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
           "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -126,11 +131,6 @@
           "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
           "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
           "date": "Thu, 17 Dec 2026 20:52:29 +0000"
-        },
-        {
-          "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
-          "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-          "date": "Thu, 17 Dec 2026 19:55:41 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -466,7 +466,7 @@
         {
           "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Fri, 18 Dec 2026 00:37:46 GMT"
+          "date": "Fri, 18 Dec 2026 02:00:03 GMT"
         },
         {
           "title": "The Guardian view on Andy Burnham\u2019s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
