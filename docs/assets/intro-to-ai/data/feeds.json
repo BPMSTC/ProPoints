@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:05:28.705340+00:00",
+  "generatedAt": "2026-12-18T06:13:42.555929+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
+          "link": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+          "date": "Fri, 18 Dec 2026 05:51:05 GMT"
+        },
+        {
+          "title": "Mistral 5 is Europe\u2019s Answer to DeepSeek, Qwen, and Kimi",
+          "link": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi",
+          "date": "Fri, 18 Dec 2026 05:30:11 GMT"
+        },
+        {
+          "title": "Fake Job Interview Leads to 1Password's Customer Data Breach",
+          "link": "https://analyticsindiamag.com/ai-news/a-fake-job-interview-led-to-1passwords-customer-data-breach",
+          "date": "Fri, 18 Dec 2026 05:29:02 GMT"
+        },
+        {
+          "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
+          "date": "Fri, 18 Dec 2026 05:12:54 GMT"
+        },
+        {
           "title": "Agentic AI Got Its Own Exams in 2026. Here's What is Tested",
           "link": "https://analyticsindiamag.com/ai-trends/agentic-ai-got-its-own-exams-in-2026",
           "date": "Fri, 18 Dec 2026 04:30:00 GMT"
-        },
-        {
-          "title": "Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals",
-          "link": "https://analyticsindiamag.com/ai-news/accenture-revenue-rises-4-sees-momentum-in-50-million-ai-and-data-deals",
-          "date": "Thu, 17 Dec 2026 14:29:13 GMT"
-        },
-        {
-          "title": "Anthropic\u2019s India Lab is Coming\u2014And AI Startups Should Be Very Nervous",
-          "link": "https://analyticsindiamag.com/ai-features/anthropics-india-lab-is-comingand-indian-ai-startups-should-be-nervous",
-          "date": "Thu, 17 Dec 2026 14:13:56 GMT"
-        },
-        {
-          "title": "Cognizant Teams Up With Vodafone Business to Deliver AI Services in UK",
-          "link": "https://analyticsindiamag.com/ai-news/cognizant-teams-up-with-vodafone-business-to-deliver-ai-services-in-uk",
-          "date": "Thu, 17 Dec 2026 10:43:08 GMT"
-        },
-        {
-          "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
-          "link": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
-          "date": "Thu, 17 Dec 2026 08:49:39 GMT"
         }
       ],
       "error": null
