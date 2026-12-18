@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:10:59.175785+00:00",
+  "generatedAt": "2026-12-18T05:05:28.705340+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Agentic AI Got Its Own Exams in 2026. Here's What is Tested",
+          "link": "https://analyticsindiamag.com/ai-trends/agentic-ai-got-its-own-exams-in-2026",
+          "date": "Fri, 18 Dec 2026 04:30:00 GMT"
+        },
+        {
           "title": "Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals",
           "link": "https://analyticsindiamag.com/ai-news/accenture-revenue-rises-4-sees-momentum-in-50-million-ai-and-data-deals",
           "date": "Thu, 17 Dec 2026 14:29:13 GMT"
@@ -348,11 +353,6 @@
           "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
           "link": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
           "date": "Thu, 17 Dec 2026 08:49:39 GMT"
-        },
-        {
-          "title": "After AI Agent Warnings, CERT-In Tests Cyber Readiness With 400+ BFSI Firms",
-          "link": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
-          "date": "Thu, 17 Dec 2026 08:41:52 GMT"
         }
       ],
       "error": null
@@ -362,9 +362,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "date": "Thu, 17 Dec 2026 22:51:03 GMT"
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "date": "Fri, 18 Dec 2026 05:00:13 GMT"
         },
         {
           "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
