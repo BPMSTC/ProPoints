@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:12:13.294050+00:00",
+  "generatedAt": "2026-12-18T03:06:17.902690+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,21 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "link": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "date": "Fri, 18 Dec 2026 02:54:27 +0000"
+        },
+        {
+          "title": "Anthropic\u2019s Claude gets dictation support with Quick Write",
+          "link": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
+          "date": "Fri, 18 Dec 2026 02:18:16 +0000"
+        },
+        {
+          "title": "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation",
+          "link": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
+          "date": "Fri, 18 Dec 2026 02:12:56 +0000"
+        },
+        {
           "title": "Three insights you might have missed from theCUBE\u2019s coverage of the \u2018Dell AI Data Platform Event\u2019",
           "link": "https://siliconangle.com/2026/12/17/data-path-thecube-insights-dell-ai-dellaidataplatform/",
           "date": "Fri, 18 Dec 2026 01:00:35 +0000"
@@ -262,21 +277,6 @@
           "title": "Release of OpenAI\u2019s upcoming AI smart speaker reportedly pushed back",
           "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
           "date": "Fri, 18 Dec 2026 00:09:00 +0000"
-        },
-        {
-          "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-          "link": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
-          "date": "Thu, 17 Dec 2026 23:25:02 +0000"
-        },
-        {
-          "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-          "link": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
-          "date": "Thu, 17 Dec 2026 22:29:39 +0000"
-        },
-        {
-          "title": "Meta launches Muse Realtime Voice speech model",
-          "link": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
-          "date": "Thu, 17 Dec 2026 21:23:50 +0000"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto \u2013 live",
+          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto \u2013 as it happened",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Fri, 18 Dec 2026 02:00:03 GMT"
+          "date": "Fri, 18 Dec 2026 02:51:37 GMT"
         },
         {
           "title": "The Guardian view on Andy Burnham\u2019s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
