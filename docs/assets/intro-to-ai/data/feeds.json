@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:05:27.345937+00:00",
+  "generatedAt": "2026-12-18T11:09:32.378191+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
+          "link": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
+          "date": "Fri, 18 Dec 2026 10:15:50 GMT"
+        },
+        {
+          "title": "Gujarat Launches New GCC Policy With Higher Incentives, Investment Target",
+          "link": "https://analyticsindiamag.com/ai-news/gujarats-gcc-policy-20-comes-with-higher-incentives-and-double-the-investment-target",
+          "date": "Fri, 18 Dec 2026 10:06:19 GMT"
+        },
+        {
           "title": "Abyro Capital Picks 4 Space Startups, Earmarks $2.5 Mn Fund",
           "link": "https://analyticsindiamag.com/ai-news/abyro-capital-picks-4-space-startups-earmarks-25-mn-fund",
           "date": "Fri, 18 Dec 2026 09:25:22 GMT"
@@ -343,16 +353,6 @@
           "title": "Where India's Deep Tech Money Went in 2026",
           "link": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
           "date": "Fri, 18 Dec 2026 07:14:30 GMT"
-        },
-        {
-          "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
-          "link": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
-          "date": "Fri, 18 Dec 2026 05:51:05 GMT"
-        },
-        {
-          "title": "Mistral 5 is Europe\u2019s Answer to DeepSeek, Qwen, and Kimi",
-          "link": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi",
-          "date": "Fri, 18 Dec 2026 05:30:11 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,16 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+          "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+          "date": "Fri, 18 Dec 2026 11:00:00 +0000"
+        },
+        {
+          "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+          "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+          "date": "Fri, 18 Dec 2026 10:30:00 +0000"
+        },
+        {
           "title": "Why Do Feds Care About AI Researchers\u2019 Sex Lives?",
           "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
           "date": "Thu, 17 Dec 2026 21:19:42 +0000"
@@ -573,16 +583,6 @@
           "title": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
           "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
           "date": "Thu, 17 Dec 2026 18:16:09 +0000"
-        },
-        {
-          "title": "Anthropic Wants to Solve Biology. It Needs Scientists\u2019 Help",
-          "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "date": "Thu, 17 Dec 2026 17:00:00 +0000"
-        },
-        {
-          "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip\u2014and People Are Falling for It",
-          "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-          "date": "Thu, 17 Dec 2026 11:45:00 +0000"
         }
       ],
       "error": null
