@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:05:11.455252+00:00",
+  "generatedAt": "2026-12-18T14:10:13.648967+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+          "link": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+          "date": "Fri, 18 Dec 2026 14:00:26 +0000"
+        },
+        {
           "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
           "link": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
           "date": "Fri, 18 Dec 2026 02:54:27 +0000"
@@ -272,11 +277,6 @@
           "title": "Three insights you might have missed from theCUBE\u2019s coverage of the \u2018Dell AI Data Platform Event\u2019",
           "link": "https://siliconangle.com/2026/12/17/data-path-thecube-insights-dell-ai-dellaidataplatform/",
           "date": "Fri, 18 Dec 2026 01:00:35 +0000"
-        },
-        {
-          "title": "Release of OpenAI\u2019s upcoming AI smart speaker reportedly pushed back",
-          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
-          "date": "Fri, 18 Dec 2026 00:09:00 +0000"
         }
       ],
       "error": null
@@ -367,6 +367,11 @@
           "date": "Fri, 18 Dec 2026 05:00:13 GMT"
         },
         {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "date": "Fri, 18 Dec 2026 00:00:00 GMT"
+        },
+        {
           "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "date": "Thu, 17 Dec 2026 19:24:18 GMT"
@@ -379,11 +384,6 @@
         {
           "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
           "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "date": "Thu, 17 Dec 2026 00:00:00 GMT"
-        },
-        {
-          "title": "SmolSwarm: learning to collaborate through self-distillation",
-          "link": "https://huggingface.co/blog/smolswarm",
           "date": "Thu, 17 Dec 2026 00:00:00 GMT"
         }
       ],
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "AI can help humanity \u2013 but not without the humanities",
+          "link": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
+          "date": "2026-12-18T13:31:36Z"
+        },
+        {
           "title": "Labelling AI-generated content is our best defence against disinformation. Here\u2019s why",
           "link": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725",
           "date": "2026-12-17T09:50:21Z"
@@ -450,11 +455,6 @@
           "title": "In an experiment, an AI model produced 52 citations. Only two were real",
           "link": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
           "date": "2026-12-17T00:44:16Z"
-        },
-        {
-          "title": "\u2018The tone of a robot\u2019: what early childhood educators think about using AI",
-          "link": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861",
-          "date": "2026-12-16T19:10:53Z"
         }
       ],
       "error": null
@@ -463,6 +463,16 @@
       "name": "Artificial intelligence (AI) | The Guardian",
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
+        {
+          "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+          "date": "Fri, 18 Dec 2026 14:00:11 GMT"
+        },
+        {
+          "title": "Anthropic paid UK staff \u00a31.2m on average last year",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+          "date": "Fri, 18 Dec 2026 13:45:00 GMT"
+        },
         {
           "title": "Doctors fear AI could hurt patients, but they\u2019re still training it",
           "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
@@ -477,16 +487,6 @@
           "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
           "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
           "date": "Fri, 18 Dec 2026 08:22:11 GMT"
-        },
-        {
-          "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto \u2013 as it happened",
-          "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-          "date": "Fri, 18 Dec 2026 02:51:37 GMT"
-        },
-        {
-          "title": "The Guardian view on Andy Burnham\u2019s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
-          "date": "Thu, 17 Dec 2026 18:44:54 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "The Knives Are Out for Dario Amodei",
+          "link": "https://futurism.com/artificial-intelligence/knives-out-dario-amodei",
+          "date": "Fri, 18 Dec 2026 08:34:24 -0500"
+        },
+        {
           "title": "Court Decrees That Bankrupt Character.AI Cannot Sell Users\u2019 Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
           "link": "https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american",
           "date": "Thu, 17 Dec 2026 16:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Rutgers University Refuses to Guarantee That Every Class Will Be Taught By a Human",
           "link": "https://futurism.com/future-society/university-refuse-guarantee-human-teach-class",
           "date": "Thu, 17 Dec 2026 11:49:43 -0500"
-        },
-        {
-          "title": "OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters",
-          "link": "https://futurism.com/artificial-intelligence/openai-delays-reveal-ai-device-interest-ipo",
-          "date": "Thu, 17 Dec 2026 10:41:21 -0500"
         }
       ],
       "error": null
@@ -592,6 +592,16 @@
       "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml",
       "items": [
         {
+          "title": "AI could spot early signs of Alzheimer\u2019s in under a minute",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "date": "Fri, 18 Dec 2026 07:53:19 EST"
+        },
+        {
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "date": "Fri, 18 Dec 2026 05:47:39 EST"
+        },
+        {
           "title": "Tiny wires that outperform copper could revolutionize computer chips",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
           "date": "Mon, 14 Dec 2026 06:31:17 EST"
@@ -605,16 +615,6 @@
           "title": "Scientists give robots glowing skin that lights up with every move",
           "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
           "date": "Tue, 15 Dec 2026 07:17:26 EST"
-        },
-        {
-          "title": "AI beats humans at creative writing but has one surprising weakness",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-          "date": "Fri, 11 Dec 2026 07:54:29 EST"
-        },
-        {
-          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-          "date": "Tue, 08 Dec 2026 07:30:59 EST"
         }
       ],
       "error": null
