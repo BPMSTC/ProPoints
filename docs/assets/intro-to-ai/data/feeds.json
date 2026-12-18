@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:09:05.539559+00:00",
+  "generatedAt": "2026-12-18T22:04:57.810106+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "date": "Fri, 18 Dec 2026 21:59:31 +0000"
+        },
+        {
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
           "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
           "date": "Fri, 18 Dec 2026 21:06:44 +0000"
@@ -412,11 +417,6 @@
           "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
           "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
           "date": "Fri, 18 Dec 2026 18:41:54 +0000"
-        },
-        {
-          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-          "date": "Fri, 18 Dec 2026 17:59:32 +0000"
         }
       ],
       "error": null
@@ -533,7 +533,7 @@
           "date": "Fri, 18 Dec 2026 16:02:40 -0500"
         },
         {
-          "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensify",
+          "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies",
           "link": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
           "date": "Fri, 18 Dec 2026 13:48:30 -0500"
         },
