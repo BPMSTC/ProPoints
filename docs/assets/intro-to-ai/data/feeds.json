@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-18T14:10:13.648967+00:00",
+  "generatedAt": "2026-12-18T15:05:21.423332+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "South Carolina County Bypasses Moratorium, Approves 3 New Data Centers",
+          "link": "https://www.404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers/",
+          "date": "Fri, 18 Dec 2026 14:41:11 GMT"
+        },
         {
           "title": "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found.",
           "link": "https://www.404media.co/christmas-story-astronomical-objects-study/",
@@ -24,11 +29,6 @@
           "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
           "link": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
           "date": "Thu, 17 Dec 2026 15:12:49 GMT"
-        },
-        {
-          "title": "\u2018Avengers Doomsday\u2019 Aesthetic Feels like AI Slop",
-          "link": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
-          "date": "Thu, 17 Dec 2026 14:52:44 GMT"
         }
       ],
       "error": null
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -464,14 +464,14 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "Anthropic paid UK staff \u00a31.2m on average last year",
+          "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+          "date": "Fri, 18 Dec 2026 14:57:29 GMT"
+        },
+        {
           "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
           "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
           "date": "Fri, 18 Dec 2026 14:00:11 GMT"
-        },
-        {
-          "title": "Anthropic paid UK staff \u00a31.2m on average last year",
-          "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-          "date": "Fri, 18 Dec 2026 13:45:00 GMT"
         },
         {
           "title": "Doctors fear AI could hurt patients, but they\u2019re still training it",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Teens Who Use \u201cEducational Chatbots\u201d Are Performing Far Worse Than Their Peers, Paper Finds",
+          "link": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
+          "date": "Fri, 18 Dec 2026 09:49:43 -0500"
+        },
+        {
           "title": "The Knives Are Out for Dario Amodei",
           "link": "https://futurism.com/artificial-intelligence/knives-out-dario-amodei",
           "date": "Fri, 18 Dec 2026 08:34:24 -0500"
@@ -546,11 +551,6 @@
           "title": "Hundreds of Shredded Epstein Documents Reassembled Using AI",
           "link": "https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai",
           "date": "Thu, 17 Dec 2026 13:07:37 -0500"
-        },
-        {
-          "title": "Rutgers University Refuses to Guarantee That Every Class Will Be Taught By a Human",
-          "link": "https://futurism.com/future-society/university-refuse-guarantee-human-teach-class",
-          "date": "Thu, 17 Dec 2026 11:49:43 -0500"
         }
       ],
       "error": null
