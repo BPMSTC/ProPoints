@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:04:35.299201+00:00",
+  "generatedAt": "2026-12-19T14:04:33.898412+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "OpenAI\u2019s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time",
+          "link": "https://analyticsindiamag.com/ai-news/openai-launches-gpt-live-12-a-model-that-can-see-listen-and-respond-simultaneously",
+          "date": "Sat, 19 Dec 2026 13:38:06 GMT"
+        },
+        {
           "title": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
           "link": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
           "date": "Sat, 19 Dec 2026 05:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Accenture\u2019s $12 Bn Cybersecurity Biz is Outgrowing Rest of the Company",
           "link": "https://analyticsindiamag.com/it-services/accentures-12-bn-cybersecurity-biz-is-outgrowing-rest-of-the-company",
           "date": "Fri, 18 Dec 2026 17:06:35 GMT"
-        },
-        {
-          "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
-          "link": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
-          "date": "Fri, 18 Dec 2026 12:45:06 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,14 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
-          "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-          "date": "Fri, 18 Dec 2026 19:37:05 GMT"
+          "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+          "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+          "date": "Sat, 19 Dec 2026 14:00:38 GMT"
+        },
+        {
+          "title": "San Francisco hunger striker nears fourth week outside Anthropic: \u2018It\u2019s empowering\u2019",
+          "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+          "date": "Sat, 19 Dec 2026 14:00:39 GMT"
         },
         {
           "title": "\u2018It\u2019s me but not me\u2019: can AI give good beauty advice?",
@@ -482,11 +487,6 @@
           "title": "Becky Barnicoat on AI\u2019s Twelve Days of Christmas \u2013 cartoon",
           "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
           "date": "Sat, 19 Dec 2026 11:00:34 GMT"
-        },
-        {
-          "title": "I\u2019m resigning from Google DeepMind. We must slow AI development \u2013 now | Neel Nanda",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-          "date": "Fri, 18 Dec 2026 19:38:03 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "A Man Has Been Starving Himself Outside Anthropic\u2019s Headquarters for Almost a Month",
+          "link": "https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest",
+          "date": "Sat, 19 Dec 2026 08:49:00 -0500"
+        },
+        {
           "title": "Completely Innocent Man Afraid He\u2019ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition",
           "link": "https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition",
           "date": "Sat, 19 Dec 2026 07:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies",
           "link": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
           "date": "Fri, 18 Dec 2026 13:48:30 -0500"
-        },
-        {
-          "title": "It Turns Google\u2019s Attempt to Force AI on Children Was Even Worse Than It Sounded",
-          "link": "https://futurism.com/artificial-intelligence/google-attempt-force-ai-children",
-          "date": "Fri, 18 Dec 2026 11:59:22 -0500"
         }
       ],
       "error": null
@@ -559,6 +559,11 @@
       "name": "Artificial Intelligence Latest - Wired",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
+        {
+          "title": "Celebrities Aren\u2019t the Worst Part of the Border Control Data Exposures",
+          "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+          "date": "Sat, 19 Dec 2026 13:00:00 +0000"
+        },
         {
           "title": "The \u2018Dune\u2019 Universe Hates AI Weapons. We All Should",
           "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
@@ -578,11 +583,6 @@
           "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
           "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
           "date": "Fri, 18 Dec 2026 11:00:00 +0000"
-        },
-        {
-          "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-          "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-          "date": "Fri, 18 Dec 2026 10:30:00 +0000"
         }
       ],
       "error": null
