@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:05:00.976304+00:00",
+  "generatedAt": "2026-12-19T06:12:57.497468+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
+          "link": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
+          "date": "Sat, 19 Dec 2026 05:30:00 GMT"
+        },
+        {
+          "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+          "date": "Sat, 19 Dec 2026 05:26:48 GMT"
+        },
+        {
           "title": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
           "link": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
           "date": "Sat, 19 Dec 2026 04:30:00 GMT"
@@ -343,16 +353,6 @@
           "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
           "link": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
           "date": "Fri, 18 Dec 2026 12:45:06 GMT"
-        },
-        {
-          "title": "Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows",
-          "link": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
-          "date": "Fri, 18 Dec 2026 12:42:43 GMT"
-        },
-        {
-          "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
-          "date": "Fri, 18 Dec 2026 12:37:35 GMT"
         }
       ],
       "error": null
