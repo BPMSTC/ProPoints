@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:05:14.723462+00:00",
+  "generatedAt": "2026-12-19T17:03:53.392283+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,7 +469,12 @@
           "date": "Sat, 19 Dec 2026 14:00:38 GMT"
         },
         {
-          "title": "San Francisco hunger striker nears fourth week outside Anthropic: \u2018It\u2019s empowering\u2019",
+          "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+          "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+          "date": "Sat, 19 Dec 2026 17:00:41 GMT"
+        },
+        {
+          "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
           "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
           "date": "Sat, 19 Dec 2026 14:00:39 GMT"
         },
@@ -482,11 +487,6 @@
           "title": "AI is supposed to replace millions of workers. I still can\u2019t get my printer to work | Gene Marks",
           "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
           "date": "Sat, 19 Dec 2026 12:00:38 GMT"
-        },
-        {
-          "title": "Becky Barnicoat on AI\u2019s Twelve Days of Christmas \u2013 cartoon",
-          "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
-          "date": "Sat, 19 Dec 2026 11:00:34 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles",
+          "link": "https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning",
+          "date": "Sat, 19 Dec 2026 11:49:00 -0500"
+        },
+        {
           "title": "Amazon\u2019s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users\u2019 Salaries, Sex Lives, and More",
           "link": "https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles",
           "date": "Sat, 19 Dec 2026 10:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Completely Innocent Man Afraid He\u2019ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition",
           "link": "https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition",
           "date": "Sat, 19 Dec 2026 07:50:00 -0500"
-        },
-        {
-          "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
-          "link": "https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen",
-          "date": "Sat, 19 Dec 2026 06:51:00 -0500"
         }
       ],
       "error": null
