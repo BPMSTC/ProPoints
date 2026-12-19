@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:04:14.690833+00:00",
+  "generatedAt": "2026-12-19T22:04:44.040170+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "date": "Sat, 19 Dec 2026 21:46:30 +0000"
+        },
+        {
           "title": "Trump aims to cement lax methane rules for oil and gas",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
           "date": "Sat, 19 Dec 2026 12:15:32 +0000"
@@ -412,11 +417,6 @@
           "title": "Mom sues Google, says Gemini urged teen daughter to run away",
           "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "date": "Fri, 18 Dec 2026 21:59:31 +0000"
-        },
-        {
-          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "date": "Fri, 18 Dec 2026 21:06:44 +0000"
         }
       ],
       "error": null
