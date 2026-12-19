@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:11:40.850974+00:00",
+  "generatedAt": "2026-12-19T13:04:35.299201+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -38,6 +38,11 @@
       "url": "https://magazine.sebastianraschka.com/feed",
       "items": [
         {
+          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+          "date": "Sat, 19 Dec 2026 12:51:30 GMT"
+        },
+        {
           "title": "How US and Chinese LLMs Build on Each Other",
           "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
           "date": "Sat, 12 Dec 2026 12:21:28 GMT"
@@ -56,11 +61,6 @@
           "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
           "link": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
           "date": "Tue, 29 Sep 2026 10:50:25 GMT"
-        },
-        {
-          "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
-          "link": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
-          "date": "Wed, 09 Sep 2026 11:14:25 GMT"
         }
       ],
       "error": null
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "date": "Sat, 19 Dec 2026 12:15:32 +0000"
+        },
+        {
           "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
           "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
           "date": "Fri, 18 Dec 2026 23:23:02 +0000"
@@ -412,11 +417,6 @@
           "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
           "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
           "date": "Fri, 18 Dec 2026 21:06:44 +0000"
-        },
-        {
-          "title": "State Department takes systems offline amid cybersecurity investigation",
-          "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-          "date": "Fri, 18 Dec 2026 20:48:59 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Completely Innocent Man Afraid He\u2019ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition",
+          "link": "https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition",
+          "date": "Sat, 19 Dec 2026 07:50:00 -0500"
+        },
+        {
           "title": "Here Are the Ways the Much-Feared AI Crisis Could Actually Happen",
           "link": "https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen",
           "date": "Sat, 19 Dec 2026 06:51:00 -0500"
@@ -546,11 +551,6 @@
           "title": "It Turns Google\u2019s Attempt to Force AI on Children Was Even Worse Than It Sounded",
           "link": "https://futurism.com/artificial-intelligence/google-attempt-force-ai-children",
           "date": "Fri, 18 Dec 2026 11:59:22 -0500"
-        },
-        {
-          "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They\u2019re Creating Hopeless Corporate Gridlock",
-          "link": "https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop",
-          "date": "Fri, 18 Dec 2026 10:46:34 -0500"
         }
       ],
       "error": null
