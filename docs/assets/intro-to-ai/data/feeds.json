@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:08:50.011316+00:00",
+  "generatedAt": "2026-12-20T12:07:05.675041+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers",
+          "link": "https://futurism.com/science-energy/utility-giant-rolling-blackouts-2027-data-center",
+          "date": "Sun, 20 Dec 2026 06:51:00 -0500"
+        },
+        {
           "title": "As OpenAI\u2019s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter",
           "link": "https://futurism.com/artificial-intelligence/sam-altman-attacking-random-person-twitter",
           "date": "Sat, 19 Dec 2026 14:50:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Ubiquitous Surveillance Plus Powerful AI Is Rapidly Creating a Total Surveillance Panopticon",
           "link": "https://futurism.com/future-society/surveillance-powerful-ai-panopticon-ice-chatgpt",
           "date": "Sat, 19 Dec 2026 09:50:00 -0500"
-        },
-        {
-          "title": "A Man Has Been Starving Himself Outside Anthropic\u2019s Headquarters for Almost a Month",
-          "link": "https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest",
-          "date": "Sat, 19 Dec 2026 08:49:00 -0500"
         }
       ],
       "error": null
