@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:11:04.441707+00:00",
+  "generatedAt": "2026-12-20T08:06:30.714453+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -252,8 +252,34 @@
     {
       "name": "AI \u2013 SiliconANGLE",
       "url": "https://siliconangle.com/category/ai/feed",
-      "items": [],
-      "error": "<unknown>:14:4: mismatched tag"
+      "items": [
+        {
+          "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "link": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "date": "Sat, 19 Dec 2026 00:17:40 +0000"
+        },
+        {
+          "title": "Thinking Machines debuts multimodal Inkling Interaction model",
+          "link": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/",
+          "date": "Fri, 18 Dec 2026 21:07:35 +0000"
+        },
+        {
+          "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
+          "link": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical/",
+          "date": "Fri, 18 Dec 2026 15:00:03 +0000"
+        },
+        {
+          "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+          "link": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+          "date": "Fri, 18 Dec 2026 14:00:26 +0000"
+        },
+        {
+          "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "link": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "date": "Fri, 18 Dec 2026 02:54:27 +0000"
+        }
+      ],
+      "error": null
     },
     {
       "name": "AI Snake Oil",
@@ -443,6 +469,11 @@
           "date": "Sat, 19 Dec 2026 14:00:38 GMT"
         },
         {
+          "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+          "link": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+          "date": "Sun, 20 Dec 2026 08:00:03 GMT"
+        },
+        {
           "title": "\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams",
           "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
           "date": "Sun, 20 Dec 2026 07:00:03 GMT"
@@ -456,11 +487,6 @@
           "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
           "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
           "date": "Sat, 19 Dec 2026 17:00:41 GMT"
-        },
-        {
-          "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-          "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-          "date": "Sat, 19 Dec 2026 14:00:39 GMT"
         }
       ],
       "error": null
