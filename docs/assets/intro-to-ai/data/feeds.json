@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:05:42.482578+00:00",
+  "generatedAt": "2026-12-21T14:10:17.906977+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Vurvey Labs taps YouGov\u2019s vast market research data to build simulated audiences that think more like real people do",
+          "link": "https://siliconangle.com/2026/12/21/vurvey-labs-taps-yougovs-vast-market-research-data-to-build-simulated-audiences-that-think-more-like-real-people-do/",
+          "date": "Mon, 21 Dec 2026 14:00:32 +0000"
+        },
+        {
           "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
           "link": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
           "date": "Sat, 19 Dec 2026 00:17:40 +0000"
@@ -272,11 +277,6 @@
           "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
           "link": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
           "date": "Fri, 18 Dec 2026 14:00:26 +0000"
-        },
-        {
-          "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
-          "link": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
-          "date": "Fri, 18 Dec 2026 02:54:27 +0000"
         }
       ],
       "error": null
@@ -464,6 +464,11 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
+          "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+          "date": "Mon, 21 Dec 2026 14:00:38 GMT"
+        },
+        {
           "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry",
           "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
           "date": "Mon, 21 Dec 2026 12:35:50 GMT"
@@ -482,11 +487,6 @@
           "title": "Welcome to the \u2018Vulnpocalypse\u2019, where everything online \u2013 which is everything \u2013 can be maliciously remote-controlled | Anna Spargo-Ryan",
           "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
           "date": "Sun, 20 Dec 2026 22:03:31 GMT"
-        },
-        {
-          "title": "As AI upends cybersecurity, \u2018bug bounty\u2019 hunters navigate a rapidly changing industry",
-          "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-          "date": "Sun, 20 Dec 2026 14:00:07 GMT"
         }
       ],
       "error": null
@@ -597,6 +597,11 @@
           "date": "Fri, 18 Dec 2026 07:53:19 EST"
         },
         {
+          "title": "A 72-year-old invention could unlock more powerful quantum computers",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+          "date": "Sat, 19 Dec 2026 09:11:11 EST"
+        },
+        {
           "title": "Your voice may reveal how fast your brain and body are aging",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
           "date": "Fri, 18 Dec 2026 05:47:39 EST"
@@ -610,11 +615,6 @@
           "title": "AI could help prevent rheumatoid arthritis before the pain begins",
           "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
           "date": "Tue, 15 Dec 2026 08:24:02 EST"
-        },
-        {
-          "title": "Scientists give robots glowing skin that lights up with every move",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-          "date": "Tue, 15 Dec 2026 07:17:26 EST"
         }
       ],
       "error": null
