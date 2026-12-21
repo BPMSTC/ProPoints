@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:19:12.636129+00:00",
+  "generatedAt": "2026-12-21T01:10:00.290136+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -464,6 +464,11 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "date": "Mon, 21 Dec 2026 00:19:42 GMT"
+        },
+        {
           "title": "Welcome to the \u2018Vulnpocalypse\u2019, where everything online \u2013 which is everything \u2013 can be maliciously remote-controlled | Anna Spargo-Ryan",
           "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
           "date": "Sun, 20 Dec 2026 22:03:31 GMT"
@@ -482,11 +487,6 @@
           "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
           "link": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
           "date": "Sun, 20 Dec 2026 08:00:03 GMT"
-        },
-        {
-          "title": "\u2018Bazooka\u2019? \u2018melon\u2019? It doesn\u2019t matter what it is, a family safe word could protect you from AI scams",
-          "link": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-          "date": "Sun, 20 Dec 2026 07:00:03 GMT"
         }
       ],
       "error": null
