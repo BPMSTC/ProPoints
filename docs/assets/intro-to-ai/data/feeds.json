@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:13:03.243333+00:00",
+  "generatedAt": "2026-12-21T09:07:43.927563+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot",
+          "link": "https://analyticsindiamag.com/ai-news/coforge-adds-azure-based-ai-agents-to-its-it-operations-platform",
+          "date": "Mon, 21 Dec 2026 08:47:15 GMT"
+        },
+        {
+          "title": "DIB Taps Microsoft and HCLTech for Agentic AI Push",
+          "link": "https://analyticsindiamag.com/ai-news/dib-taps-microsoft-and-hcltech-for-agentic-ai-push",
+          "date": "Mon, 21 Dec 2026 08:16:32 GMT"
+        },
+        {
           "title": "Deloitte India Launches AI Data Centre Digital Twin, Plans \u20b9100 Cr Investment",
           "link": "https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment",
           "date": "Mon, 21 Dec 2026 05:55:12 GMT"
@@ -343,16 +353,6 @@
           "title": "India Never Passed an AI Law in 2026 but Still Rewrote the Rules for Anyone Building AI",
           "link": "https://analyticsindiamag.com/ai-features/india-ai-policy-2026-what-changed-for-builders",
           "date": "Mon, 21 Dec 2026 04:30:00 GMT"
-        },
-        {
-          "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained",
-          "link": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
-          "date": "Sun, 20 Dec 2026 04:50:32 GMT"
-        },
-        {
-          "title": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale",
-          "link": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
-          "date": "Sun, 20 Dec 2026 04:30:00 GMT"
         }
       ],
       "error": null
