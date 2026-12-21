@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:05:45.129183+00:00",
+  "generatedAt": "2026-12-21T17:09:05.085158+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "OpenAI\u2019s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "date": "Mon, 21 Dec 2026 16:42:11 +0000"
+        },
         {
           "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
           "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
@@ -126,11 +131,6 @@
           "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
           "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
           "date": "Sun, 20 Dec 2026 21:48:42 +0000"
-        },
-        {
-          "title": "US Senate passes new chip export controls",
-          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-          "date": "Sun, 20 Dec 2026 21:05:06 +0000"
         }
       ],
       "error": null
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Dalpha raises $35M to build AI that can predict human behavior",
+          "link": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+          "date": "Mon, 21 Dec 2026 17:00:00 +0000"
+        },
+        {
           "title": "Vurvey Labs taps YouGov\u2019s vast market research data to build simulated audiences that think more like real people do",
           "link": "https://siliconangle.com/2026/12/21/vurvey-labs-taps-yougovs-vast-market-research-data-to-build-simulated-audiences-that-think-more-like-real-people-do/",
           "date": "Mon, 21 Dec 2026 14:00:32 +0000"
@@ -272,11 +277,6 @@
           "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
           "link": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical/",
           "date": "Fri, 18 Dec 2026 15:00:03 +0000"
-        },
-        {
-          "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-          "link": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
-          "date": "Fri, 18 Dec 2026 14:00:26 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
+          "link": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
+          "date": "Mon, 21 Dec 2026 17:00:26 GMT"
+        },
+        {
+          "title": "Precision Cooling Systems: Infrastructure Foundation for Enterprise AI Deployments",
+          "link": "https://analyticsindiamag.com/enterprise-ai/precision-cooling-systems-for-enterprise-ai-deployments",
+          "date": "Mon, 21 Dec 2026 16:37:10 GMT"
+        },
+        {
           "title": "Move Over, Foxconn: 8 Deals That Powered India\u2019s Chip Push in 2026",
           "link": "https://analyticsindiamag.com/deep-tech/move-over-foxconn-8-deals-that-powered-indias-chip-push-in-2026",
           "date": "Mon, 21 Dec 2026 14:34:35 GMT"
@@ -343,16 +353,6 @@
           "title": "Are Chipmakers Building for a Boom That May Not Last?",
           "link": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
           "date": "Mon, 21 Dec 2026 11:30:00 GMT"
-        },
-        {
-          "title": "upGrad Backs Lymph Labs with \u20b938 Cr to Build AI for Indian Doctors",
-          "link": "https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors",
-          "date": "Mon, 21 Dec 2026 10:35:58 GMT"
-        },
-        {
-          "title": "ChatGPT Advertisers Grow 300x in 8 Months, India Becomes Second-Largest Ad Market",
-          "link": "https://analyticsindiamag.com/ai-news/chatgpt-advertisers-grow-300x-in-eight-months-india-becomes-second-largest-ad-market",
-          "date": "Mon, 21 Dec 2026 10:31:09 GMT"
         }
       ],
       "error": null
@@ -362,9 +362,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "items": [
         {
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "date": "Fri, 18 Dec 2026 05:00:13 GMT"
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "date": "Mon, 21 Dec 2026 17:08:49 GMT"
         },
         {
           "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "We may have spotted a cluster of the Universe's first stars",
+          "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "date": "Mon, 21 Dec 2026 16:54:31 +0000"
+        },
+        {
+          "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+          "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+          "date": "Mon, 21 Dec 2026 16:00:33 +0000"
+        },
+        {
           "title": "This off-road Aston Martin is Fernando Alonso\u2019s new race car",
           "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
           "date": "Mon, 21 Dec 2026 15:19:10 +0000"
@@ -407,16 +417,6 @@
           "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
           "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
           "date": "Mon, 21 Dec 2026 12:00:51 +0000"
-        },
-        {
-          "title": "What drove 2026\u2019s extraordinary heat and storms? El Ni\u00f1o is only part of the\u00a0answer.",
-          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-          "date": "Sun, 20 Dec 2026 12:05:36 +0000"
-        },
-        {
-          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-          "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-          "date": "Sat, 19 Dec 2026 21:46:30 +0000"
         }
       ],
       "error": null
