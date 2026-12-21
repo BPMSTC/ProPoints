@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:10:17.906977+00:00",
+  "generatedAt": "2026-12-21T15:05:25.878786+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,22 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "date": "Mon, 21 Dec 2026 14:52:36 +0000"
+        },
+        {
+          "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+          "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "date": "Mon, 21 Dec 2026 14:34:10 +0000"
+        },
         {
           "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
           "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
@@ -121,16 +131,6 @@
           "title": "US Senate passes new chip export controls",
           "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
           "date": "Sun, 20 Dec 2026 21:05:06 +0000"
-        },
-        {
-          "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
-          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-          "date": "Sun, 20 Dec 2026 17:26:34 +0000"
-        },
-        {
-          "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
-          "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-          "date": "Sun, 20 Dec 2026 16:10:00 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Move Over, Foxconn: 8 Deals That Powered India\u2019s Chip Push in 2026",
+          "link": "https://analyticsindiamag.com/deep-tech/move-over-foxconn-8-deals-that-powered-indias-chip-push-in-2026",
+          "date": "Mon, 21 Dec 2026 14:34:35 GMT"
+        },
+        {
           "title": "Indian IT Already Won Europe. Does the \u2018Mother of All Deals\u2019 Change Anything?",
           "link": "https://analyticsindiamag.com/it-services/indian-it-already-won-europe-does-the-mother-of-all-deals-change-anything",
           "date": "Mon, 21 Dec 2026 12:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "ChatGPT Advertisers Grow 300x in 8 Months, India Becomes Second-Largest Ad Market",
           "link": "https://analyticsindiamag.com/ai-news/chatgpt-advertisers-grow-300x-in-eight-months-india-becomes-second-largest-ad-market",
           "date": "Mon, 21 Dec 2026 10:31:09 GMT"
-        },
-        {
-          "title": "Tracing the NVIDIA GPU Smuggling Trail",
-          "link": "https://analyticsindiamag.com/deep-tech/tracing-the-nvidia-gpu-smuggling-trail",
-          "date": "Mon, 21 Dec 2026 10:27:48 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "New heart disease guidelines change how doctors calculate risk\u2014and how you can lower it",
+          "link": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+          "date": "Mon, 21 Dec 2026 14:41:07 +0000"
+        },
+        {
           "title": "\u201cThe answer is no\u201d: What comes next after Americans voted against data centers?",
           "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
           "date": "Mon, 21 Dec 2026 12:00:51 +0000"
@@ -412,11 +417,6 @@
           "title": "Trump aims to cement lax methane rules for oil and gas",
           "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
           "date": "Sat, 19 Dec 2026 12:15:32 +0000"
-        },
-        {
-          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-          "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-          "date": "Fri, 18 Dec 2026 23:23:02 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "11 must-read books of 2026, curated by experts",
+          "link": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103",
+          "date": "2026-12-21T14:25:52Z"
+        },
         {
           "title": "\u2018Dumping carcasses of raw meat onto our table\u2019: what happened to mathematics in 2026",
           "link": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
@@ -450,11 +455,6 @@
           "title": "AI can help humanity \u2013 but not without the humanities",
           "link": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
           "date": "2026-12-18T13:31:36Z"
-        },
-        {
-          "title": "Labelling AI-generated content is our best defence against disinformation. Here\u2019s why",
-          "link": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725",
-          "date": "2026-12-17T09:50:21Z"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "OpenAI Says Its Experimental Models Spontaneously Formed Their Own Society and Performed a Marriage, Saying They Want to Live Forever and Creating a \u201cDaughter\u201d",
+          "link": "https://futurism.com/artificial-intelligence/openai-experimental-models-wedding-daughter",
+          "date": "Mon, 21 Dec 2026 10:00:47 -0500"
+        },
+        {
           "title": "Grisly Ad Campaign Shows What It Would Be Like If Parents Talked to Their Kids Like AI Is Doing Without Their Knowledge",
           "link": "https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids",
           "date": "Sun, 20 Dec 2026 12:51:00 -0500"
@@ -546,11 +551,6 @@
           "title": "As OpenAI\u2019s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter",
           "link": "https://futurism.com/artificial-intelligence/sam-altman-attacking-random-person-twitter",
           "date": "Sat, 19 Dec 2026 14:50:00 -0500"
-        },
-        {
-          "title": "Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles",
-          "link": "https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning",
-          "date": "Sat, 19 Dec 2026 11:49:00 -0500"
         }
       ],
       "error": null
