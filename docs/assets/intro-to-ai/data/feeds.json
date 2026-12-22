@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:14:08.798189+00:00",
+  "generatedAt": "2026-12-22T07:05:43.862745+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Triton Investment Advisors Closes Second VC Fund at \u20b9275 Crore, Exceeds Target",
+          "link": "https://analyticsindiamag.com/ai-news/triton-investment-advisors-closes-second-vc-fund-at-275-crore-exceeds-target-1",
+          "date": "Tue, 22 Dec 2026 06:45:13 GMT"
+        },
+        {
+          "title": "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions",
+          "link": "https://analyticsindiamag.com/ai-news/anthropic-releases-opus-56-and-sonnet-56-tightens-ai-research-restrictions",
+          "date": "Tue, 22 Dec 2026 06:20:44 GMT"
+        },
+        {
           "title": "Tamil Nadu Sanctions \u20b95.34 Cr for First Space Tech Startup Cohort",
           "link": "https://analyticsindiamag.com/ai-news/tamil-nadu-sanctions-534-cr-for-first-space-tech-startup-cohort",
           "date": "Tue, 22 Dec 2026 05:08:23 GMT"
@@ -343,16 +353,6 @@
           "title": "The GCCs That Hired the Most in 2026",
           "link": "https://analyticsindiamag.com/gcc/fastest-hiring-gccs-2026",
           "date": "Tue, 22 Dec 2026 04:30:00 GMT"
-        },
-        {
-          "title": "Meet PRATHAM, the Indian Army\u2019s Homegrown 10-Billion-Parameter LLM",
-          "link": "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm",
-          "date": "Tue, 22 Dec 2026 03:43:31 GMT"
-        },
-        {
-          "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
-          "link": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
-          "date": "Mon, 21 Dec 2026 17:00:26 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,16 @@
           "date": "Tue, 22 Dec 2026 00:01:48 GMT"
         },
         {
+          "title": "\u2018Your data has been leaked.\u2019 Has it really? Just another day in our new tech hellscape, then | Imogen West-Knights",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+          "date": "Tue, 22 Dec 2026 07:00:59 GMT"
+        },
+        {
+          "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+          "link": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+          "date": "Tue, 22 Dec 2026 07:00:57 GMT"
+        },
+        {
           "title": "Why are China and the EU unhappy about a US law to restrict chip exports \u2013 and will Trump veto it?",
           "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
           "date": "Tue, 22 Dec 2026 03:55:45 GMT"
@@ -477,16 +487,6 @@
           "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
           "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
           "date": "Tue, 22 Dec 2026 03:39:08 GMT"
-        },
-        {
-          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-          "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-          "date": "Mon, 21 Dec 2026 21:56:24 GMT"
-        },
-        {
-          "title": "The Guardian view on AI\u2019s hidden thoughts: machines know more about us than we know about them | Editorial",
-          "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
-          "date": "Mon, 21 Dec 2026 18:25:41 GMT"
         }
       ],
       "error": null
@@ -570,13 +570,13 @@
           "date": "Mon, 21 Dec 2026 12:00:00 +0000"
         },
         {
-          "title": "Why People Hate Data Centers This Time Around",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+          "title": "2026 Was the Year of \u2018Too Big to Fire\u2019",
+          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
           "date": "Mon, 21 Dec 2026 11:00:00 +0000"
         },
         {
-          "title": "2026 Was the Year of \u2018Too Big to Fire\u2019",
-          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+          "title": "Why People Hate Data Centers This Time Around",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
           "date": "Mon, 21 Dec 2026 11:00:00 +0000"
         },
         {
