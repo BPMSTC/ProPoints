@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:06:24.029543+00:00",
+  "generatedAt": "2026-12-22T04:10:55.360007+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Meet PRATHAM, the Indian Army\u2019s Homegrown 10-Billion-Parameter LLM",
+          "link": "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm",
+          "date": "Tue, 22 Dec 2026 03:43:31 GMT"
+        },
+        {
           "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
           "link": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
           "date": "Mon, 21 Dec 2026 17:00:26 GMT"
@@ -348,11 +353,6 @@
           "title": "Indian IT Already Won Europe. Does the \u2018Mother of All Deals\u2019 Change Anything?",
           "link": "https://analyticsindiamag.com/it-services/indian-it-already-won-europe-does-the-mother-of-all-deals-change-anything",
           "date": "Mon, 21 Dec 2026 12:30:00 GMT"
-        },
-        {
-          "title": "Are Chipmakers Building for a Boom That May Not Last?",
-          "link": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
-          "date": "Mon, 21 Dec 2026 11:30:00 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,16 @@
           "date": "Tue, 22 Dec 2026 00:01:48 GMT"
         },
         {
+          "title": "Why are China and the EU unhappy about a US law to restrict chip exports \u2013 and will Trump veto it?",
+          "link": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+          "date": "Tue, 22 Dec 2026 03:55:45 GMT"
+        },
+        {
+          "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
+          "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+          "date": "Tue, 22 Dec 2026 03:39:08 GMT"
+        },
+        {
           "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
           "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
           "date": "Mon, 21 Dec 2026 21:56:24 GMT"
@@ -477,16 +487,6 @@
           "title": "The Guardian view on AI\u2019s hidden thoughts: machines know more about us than we know about them | Editorial",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
           "date": "Mon, 21 Dec 2026 18:25:41 GMT"
-        },
-        {
-          "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
-          "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-          "date": "Mon, 21 Dec 2026 14:00:38 GMT"
-        },
-        {
-          "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry",
-          "link": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-          "date": "Mon, 21 Dec 2026 12:35:50 GMT"
         }
       ],
       "error": null
@@ -570,13 +570,13 @@
           "date": "Mon, 21 Dec 2026 12:00:00 +0000"
         },
         {
-          "title": "Why People Hate Data Centers This Time Around",
-          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+          "title": "2026 Was the Year of \u2018Too Big to Fire\u2019",
+          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
           "date": "Mon, 21 Dec 2026 11:00:00 +0000"
         },
         {
-          "title": "2026 Was the Year of \u2018Too Big to Fire\u2019",
-          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+          "title": "Why People Hate Data Centers This Time Around",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
           "date": "Mon, 21 Dec 2026 11:00:00 +0000"
         },
         {
