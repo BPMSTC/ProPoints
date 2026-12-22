@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:07:28.949185+00:00",
+  "generatedAt": "2026-12-22T09:10:48.212886+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "India is ChatGPT's Largest Market With 1.2 Billion Weekly Users Globally",
+          "link": "https://analyticsindiamag.com/ai-news/india-emerges-as-chatgpts-largest-market-with-12-billion-weekly-users-globally",
+          "date": "Tue, 22 Dec 2026 08:52:33 GMT"
+        },
+        {
+          "title": "Cognizant Launches Oracle Finance Service With OpenAI Models",
+          "link": "https://analyticsindiamag.com/ai-news/cognizant-launches-oracle-finance-service-with-openai-models",
+          "date": "Tue, 22 Dec 2026 08:10:01 GMT"
+        },
+        {
           "title": "Anthropic Puts a 14-Day Speed Bump on AI Self-Improvement",
           "link": "https://analyticsindiamag.com/ai-news/anthropic-puts-a-14-day-speed-bump-on-ai-self-improvement",
           "date": "Tue, 22 Dec 2026 08:05:19 GMT"
@@ -343,16 +353,6 @@
           "title": "OpenAI Puts Its Frontier Models on Sale to Enterprises",
           "link": "https://analyticsindiamag.com/ai-news/openai-puts-its-frontier-models-on-sale-to-enterprises",
           "date": "Tue, 22 Dec 2026 07:42:12 GMT"
-        },
-        {
-          "title": "Mindsets, Evals and Databases Were the MLDS 2026 Talks Developers Kept Replaying",
-          "link": "https://analyticsindiamag.com/ai-features/mlds-2026-most-watched-talks-what-developers-came-for",
-          "date": "Tue, 22 Dec 2026 07:30:00 GMT"
-        },
-        {
-          "title": "HCLTech Expands Swedish Vehicle Maker Deal With AI-Led SRE Work",
-          "link": "https://analyticsindiamag.com/ai-news/hcltech-expands-swedish-vehicle-maker-deal-with-ai-led-sre-work",
-          "date": "Tue, 22 Dec 2026 07:07:52 GMT"
         }
       ],
       "error": null
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "The UK can lead the world in protecting children from online abuse. But there\u2019s still a huge blind spot",
+          "link": "https://theconversation.com/the-uk-can-lead-the-world-in-protecting-children-from-online-abuse-but-theres-still-a-huge-blind-spot-299333",
+          "date": "2026-12-22T08:40:09Z"
+        },
+        {
           "title": "11 must-read books of 2026, curated by experts",
           "link": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103",
           "date": "2026-12-21T14:25:52Z"
@@ -450,11 +455,6 @@
           "title": "AI is changing the cybersecurity threats facing Canada. Is the country ready?",
           "link": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
           "date": "2026-12-18T16:19:50Z"
-        },
-        {
-          "title": "AI can help humanity \u2013 but not without the humanities",
-          "link": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
-          "date": "2026-12-18T13:31:36Z"
         }
       ],
       "error": null
