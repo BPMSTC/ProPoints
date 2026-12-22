@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:09:04.532693+00:00",
+  "generatedAt": "2026-12-22T20:05:27.875598+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+          "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+          "date": "Tue, 22 Dec 2026 19:55:05 +0000"
+        },
+        {
+          "title": "Live-action Legend of Zelda gets first trailer",
+          "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+          "date": "Tue, 22 Dec 2026 19:30:18 +0000"
+        },
+        {
           "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
           "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
           "date": "Tue, 22 Dec 2026 17:20:26 +0000"
@@ -407,16 +417,6 @@
           "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
           "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
           "date": "Tue, 22 Dec 2026 14:12:21 +0000"
-        },
-        {
-          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-          "date": "Tue, 22 Dec 2026 03:49:39 +0000"
-        },
-        {
-          "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-          "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-          "date": "Mon, 21 Dec 2026 22:11:56 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+          "link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
+          "date": "2026-12-22T18:47:01Z"
+        },
         {
           "title": "AI is already part of your health care, often without you knowing",
           "link": "https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600",
@@ -450,11 +455,6 @@
           "title": "\u2018Dumping carcasses of raw meat onto our table\u2019: what happened to mathematics in 2026",
           "link": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
           "date": "2026-12-20T19:08:52Z"
-        },
-        {
-          "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
-          "link": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
-          "date": "2026-12-18T18:14:29Z"
         }
       ],
       "error": null
@@ -471,7 +471,7 @@
         {
           "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House \u2013 live",
           "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-          "date": "Tue, 22 Dec 2026 18:37:49 GMT"
+          "date": "Tue, 22 Dec 2026 19:48:52 GMT"
         },
         {
           "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets",
+          "link": "https://futurism.com/artificial-intelligence/jensen-huang-apologizes-to-nvidia-employees-as-stock-plummets",
+          "date": "Tue, 22 Dec 2026 14:58:53 -0500"
+        },
+        {
           "title": "Fired OpenAI Insider Warns That We Need to Shut Down Work on Superintelligence Indefinitely",
           "link": "https://futurism.com/future-society/openai-insider-warns-superintelligence-safety-research",
           "date": "Tue, 22 Dec 2026 09:46:29 -0500"
@@ -546,11 +551,6 @@
           "title": "$45 Billion Data Center Collapses in on Itself During High Winds",
           "link": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic",
           "date": "Mon, 21 Dec 2026 16:18:45 -0500"
-        },
-        {
-          "title": "An AI Bro Used AI to Rip Off a Game that an Indie Developer Spent Five Years of His Life Making to Punish Him For Being Against AI",
-          "link": "https://futurism.com/artificial-intelligence/ai-steal-video-game-anti-ai",
-          "date": "Mon, 21 Dec 2026 15:27:00 -0500"
         }
       ],
       "error": null
@@ -580,8 +580,8 @@
           "date": "Mon, 21 Dec 2026 12:00:00 +0000"
         },
         {
-          "title": "2026 Was the Year of \u2018Too Big to Fire\u2019",
-          "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+          "title": "Why People Hate Data Centers This Time Around",
+          "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
           "date": "Mon, 21 Dec 2026 11:00:00 +0000"
         }
       ],
