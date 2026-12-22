@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:05:48.619093+00:00",
+  "generatedAt": "2026-12-22T06:14:08.798189+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "link": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "date": "Tue, 22 Dec 2026 05:21:22 +0000"
+        },
+        {
           "title": "Agent harness developer Earendil raises $25M in seed funding",
           "link": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
           "date": "Tue, 22 Dec 2026 01:52:46 +0000"
@@ -272,11 +277,6 @@
           "title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
           "link": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
           "date": "Mon, 21 Dec 2026 23:01:14 +0000"
-        },
-        {
-          "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
-          "link": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
-          "date": "Mon, 21 Dec 2026 22:30:03 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Tamil Nadu Sanctions \u20b95.34 Cr for First Space Tech Startup Cohort",
+          "link": "https://analyticsindiamag.com/ai-news/tamil-nadu-sanctions-534-cr-for-first-space-tech-startup-cohort",
+          "date": "Tue, 22 Dec 2026 05:08:23 GMT"
+        },
+        {
           "title": "Meta Launches Muse Network to Let AI Agents Talk to Each Other",
           "link": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other",
           "date": "Tue, 22 Dec 2026 04:59:51 GMT"
@@ -348,11 +353,6 @@
           "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
           "link": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
           "date": "Mon, 21 Dec 2026 17:00:26 GMT"
-        },
-        {
-          "title": "Precision Cooling Systems: Infrastructure Foundation for Enterprise AI Deployments",
-          "link": "https://analyticsindiamag.com/enterprise-ai/precision-cooling-systems-for-enterprise-ai-deployments",
-          "date": "Mon, 21 Dec 2026 16:37:10 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "date": "Tue, 22 Dec 2026 03:49:39 +0000"
+        },
+        {
           "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
           "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
           "date": "Mon, 21 Dec 2026 22:11:56 +0000"
@@ -412,11 +417,6 @@
           "title": "When AI can outthink us, what still makes humans special?",
           "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
           "date": "Mon, 21 Dec 2026 21:08:03 +0000"
-        },
-        {
-          "title": "Robots build solar farms as US solar power growth faces labor shortage",
-          "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-          "date": "Mon, 21 Dec 2026 20:29:59 +0000"
         }
       ],
       "error": null
