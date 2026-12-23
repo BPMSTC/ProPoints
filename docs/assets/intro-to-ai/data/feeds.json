@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:10:27.410023+00:00",
+  "generatedAt": "2026-12-23T21:04:56.986858+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+          "date": "Wed, 23 Dec 2026 21:00:50 +0000"
+        },
+        {
           "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "date": "Wed, 23 Dec 2026 19:00:10 +0000"
@@ -412,11 +417,6 @@
           "title": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
           "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
           "date": "Wed, 23 Dec 2026 17:22:03 +0000"
-        },
-        {
-          "title": "Roku's home screen is recommending Fox apps following acquisition",
-          "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-          "date": "Wed, 23 Dec 2026 17:20:38 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
+          "link": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
+          "date": "Wed, 23 Dec 2026 15:50:47 -0500"
+        },
+        {
           "title": "Anthropic Reportedly Doesn\u2019t Understand or Even Meaningfully Monitor Its Frontier AIs, and They\u2019re Running Wildly Amok",
           "link": "https://futurism.com/artificial-intelligence/group-monitoring-anthropic-catastrophe",
           "date": "Wed, 23 Dec 2026 14:51:02 -0500"
@@ -546,11 +551,6 @@
           "title": "MrBeast\u2019s Novel Shows Signs That It Was AI-Generated",
           "link": "https://futurism.com/artificial-intelligence/mrbeasts-novel-ai-generated",
           "date": "Wed, 23 Dec 2026 09:53:29 -0500"
-        },
-        {
-          "title": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets",
-          "link": "https://futurism.com/artificial-intelligence/jensen-huang-apologizes-to-nvidia-employees-as-stock-plummets",
-          "date": "Tue, 22 Dec 2026 14:58:53 -0500"
         }
       ],
       "error": null
