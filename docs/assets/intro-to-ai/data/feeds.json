@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:04:18.491127+00:00",
+  "generatedAt": "2026-12-23T20:10:27.410023+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,7 +394,7 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
-          "title": "Europe's BepiColombo spacecraft finds another obstacle on rocky ride to Mercury",
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "date": "Wed, 23 Dec 2026 19:00:10 +0000"
         },
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Anthropic Reportedly Doesn\u2019t Understand or Even Meaningfully Monitor Its Frontier AIs, and They\u2019re Running Wildly Amok",
+          "link": "https://futurism.com/artificial-intelligence/group-monitoring-anthropic-catastrophe",
+          "date": "Wed, 23 Dec 2026 14:51:02 -0500"
+        },
+        {
           "title": "Gen Z Is Reacting to AI Slop With Visceral and Overwhelming Disgust",
           "link": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
           "date": "Wed, 23 Dec 2026 11:54:10 -0500"
@@ -546,11 +551,6 @@
           "title": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets",
           "link": "https://futurism.com/artificial-intelligence/jensen-huang-apologizes-to-nvidia-employees-as-stock-plummets",
           "date": "Tue, 22 Dec 2026 14:58:53 -0500"
-        },
-        {
-          "title": "Fired OpenAI Insider Warns That We Need to Shut Down Work on Superintelligence Indefinitely",
-          "link": "https://futurism.com/future-society/openai-insider-warns-superintelligence-safety-research",
-          "date": "Tue, 22 Dec 2026 09:46:29 -0500"
         }
       ],
       "error": null
