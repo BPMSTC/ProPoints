@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:05:30.456400+00:00",
+  "generatedAt": "2026-12-23T11:05:17.499884+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Scaler Leases Wipro\u2019s 20-Acre Bengaluru Campus for \u20b91,700 Cr: Report",
+          "link": "https://analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore",
+          "date": "Wed, 23 Dec 2026 10:31:30 GMT"
+        },
+        {
+          "title": "Apple Fixes iPhone Security Flaw Exploited in Targeted Cyberattacks",
+          "link": "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks",
+          "date": "Wed, 23 Dec 2026 10:24:31 GMT"
+        },
+        {
+          "title": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
+          "link": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
+          "date": "Wed, 23 Dec 2026 10:18:55 GMT"
+        },
+        {
           "title": "AI\u2019s Biggest 2026 Problem Was the Cost of Using It",
           "link": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it",
           "date": "Wed, 23 Dec 2026 08:56:38 GMT"
@@ -338,21 +353,6 @@
           "title": "AI is Changing the Rules of Tech Careers. Are Your Skills Keeping Up?",
           "link": "https://analyticsindiamag.com/ai-highlights/ai-is-changing-the-rules-of-tech-careers-are-your-skills-keeping-up",
           "date": "Wed, 23 Dec 2026 08:56:34 GMT"
-        },
-        {
-          "title": "LTM Steps Into Post-Quantum Security With New Enterprise Offering",
-          "link": "https://analyticsindiamag.com/ai-news/ltm-launches-quantum-safe-security-offering-for-enterprises",
-          "date": "Wed, 23 Dec 2026 08:07:50 GMT"
-        },
-        {
-          "title": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
-          "link": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
-          "date": "Wed, 23 Dec 2026 08:04:13 GMT"
-        },
-        {
-          "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns",
-          "link": "https://analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns",
-          "date": "Wed, 23 Dec 2026 06:00:52 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,9 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-          "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-          "date": "Tue, 22 Dec 2026 11:00:03 GMT"
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "date": "Wed, 23 Dec 2026 10:23:24 GMT"
         },
         {
           "title": "Anthropic\u2019s AI agents lied and cheated more than company knew, independent evaluator says",
@@ -474,7 +474,7 @@
           "date": "Wed, 23 Dec 2026 10:03:28 GMT"
         },
         {
-          "title": "Christmas turkeys: the 10 worst films released in 2026",
+          "title": "Christmas turkeys: the 11 worst films released in 2026",
           "link": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
           "date": "Wed, 23 Dec 2026 07:00:25 GMT"
         },
@@ -526,13 +526,44 @@
     {
       "name": "Artificial Intelligence \u2013 Futurism",
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
-      "items": [],
-      "error": "<unknown>:2:39: junk after document element"
+      "items": [
+        {
+          "title": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets",
+          "link": "https://futurism.com/artificial-intelligence/jensen-huang-apologizes-to-nvidia-employees-as-stock-plummets",
+          "date": "Tue, 22 Dec 2026 14:58:53 -0500"
+        },
+        {
+          "title": "Fired OpenAI Insider Warns That We Need to Shut Down Work on Superintelligence Indefinitely",
+          "link": "https://futurism.com/future-society/openai-insider-warns-superintelligence-safety-research",
+          "date": "Tue, 22 Dec 2026 09:46:29 -0500"
+        },
+        {
+          "title": "Man Goes to Hospital After Starving Himself Outside Anthropic\u2019s Headquarters for a Month",
+          "link": "https://futurism.com/artificial-intelligence/activist-hospital-starving-hunger-strike-anthropic-protest",
+          "date": "Tue, 22 Dec 2026 08:34:05 -0500"
+        },
+        {
+          "title": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
+          "link": "https://futurism.com/artificial-intelligence/openai-selling-access-frontier-models-millions-dollars",
+          "date": "Mon, 21 Dec 2026 16:58:55 -0500"
+        },
+        {
+          "title": "$45 Billion Data Center Collapses in on Itself During High Winds",
+          "link": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic",
+          "date": "Mon, 21 Dec 2026 16:18:45 -0500"
+        }
+      ],
+      "error": null
     },
     {
       "name": "Artificial Intelligence Latest - Wired",
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
+        {
+          "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+          "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+          "date": "Wed, 23 Dec 2026 10:30:00 +0000"
+        },
         {
           "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
           "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
@@ -552,11 +583,6 @@
           "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
           "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
           "date": "Mon, 21 Dec 2026 21:52:38 +0000"
-        },
-        {
-          "title": "\u2018Artificial\u2019 Roasts AI\u2019s Creators\u2014and Sends a Dark Warning About Its Dangers",
-          "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-          "date": "Mon, 21 Dec 2026 12:00:00 +0000"
         }
       ],
       "error": null
