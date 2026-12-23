@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:05:43.556110+00:00",
+  "generatedAt": "2026-12-23T08:07:22.420537+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
+          "link": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
+          "date": "Wed, 23 Dec 2026 08:04:13 GMT"
+        },
+        {
           "title": "NVIDIA Credit Rating Cut To AA- As S&P Flags Governance Concerns",
           "link": "https://analyticsindiamag.com/ai-news/nvidia-credit-rating-cut-to-aa-as-sp-flags-governance-concerns",
           "date": "Wed, 23 Dec 2026 06:00:52 GMT"
@@ -348,11 +353,6 @@
           "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa",
           "link": "https://analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated",
           "date": "Wed, 23 Dec 2026 02:30:00 GMT"
-        },
-        {
-          "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026",
-          "link": "https://analyticsindiamag.com/ai-features/best-firm-2026-what-certified-firms-for-data-talent-had-in-common",
-          "date": "Wed, 23 Dec 2026 01:30:00 GMT"
         }
       ],
       "error": null
