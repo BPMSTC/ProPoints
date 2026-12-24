@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:06:30.714325+00:00",
+  "generatedAt": "2026-12-24T04:11:09.583433+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -118,6 +118,11 @@
           "date": "Wed, 23 Dec 2026 18:51:10 +0000"
         },
         {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "date": "Wed, 23 Dec 2026 18:12:10 +0000"
+        },
+        {
           "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
           "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
           "date": "Wed, 23 Dec 2026 16:43:29 +0000"
@@ -126,11 +131,6 @@
           "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
           "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
           "date": "Tue, 22 Dec 2026 21:13:30 +0000"
-        },
-        {
-          "title": "AI agents are asking questions about their consciousness",
-          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-          "date": "Tue, 22 Dec 2026 20:43:51 +0000"
         }
       ],
       "error": null
