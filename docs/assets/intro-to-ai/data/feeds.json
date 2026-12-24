@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:10:03.259324+00:00",
+  "generatedAt": "2026-12-24T21:04:55.766863+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -432,6 +432,11 @@
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
         {
+          "title": "Feeling sick at 3am? What AI can and can\u2019t tell you",
+          "link": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
+          "date": "2026-12-24T20:00:57Z"
+        },
+        {
           "title": "Dinosaurs: the best of 2026 research",
           "link": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
           "date": "2026-12-23T12:25:47Z"
@@ -450,11 +455,6 @@
           "title": "The UK can lead the world in protecting children from online abuse. But there\u2019s still a huge blind spot",
           "link": "https://theconversation.com/the-uk-can-lead-the-world-in-protecting-children-from-online-abuse-but-theres-still-a-huge-blind-spot-299333",
           "date": "2026-12-22T08:40:09Z"
-        },
-        {
-          "title": "11 must-read books of 2026, curated by experts",
-          "link": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103",
-          "date": "2026-12-21T14:25:52Z"
         }
       ],
       "error": null
