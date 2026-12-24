@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:04:41.070427+00:00",
+  "generatedAt": "2026-12-24T00:18:49.052886+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -254,6 +254,21 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "AI safety report reveals new details about Anthropic\u2019s internal agent swarms",
+          "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
+          "date": "Wed, 23 Dec 2026 23:43:29 +0000"
+        },
+        {
+          "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+          "link": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+          "date": "Wed, 23 Dec 2026 23:38:20 +0000"
+        },
+        {
+          "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+          "link": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+          "date": "Wed, 23 Dec 2026 23:24:15 +0000"
+        },
+        {
           "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
           "link": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
           "date": "Wed, 23 Dec 2026 16:00:30 +0000"
@@ -262,21 +277,6 @@
           "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
           "link": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
           "date": "Wed, 23 Dec 2026 02:05:16 +0000"
-        },
-        {
-          "title": "Google reportedly testing new advertising features in AI search results",
-          "link": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
-          "date": "Wed, 23 Dec 2026 01:21:02 +0000"
-        },
-        {
-          "title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
-          "link": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
-          "date": "Wed, 23 Dec 2026 00:36:26 +0000"
-        },
-        {
-          "title": "Three insights you might have missed from theCUBE\u2019s coverage of Infor Velocity Week",
-          "link": "https://siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity/",
-          "date": "Wed, 23 Dec 2026 00:21:06 +0000"
         }
       ],
       "error": null
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "In Memoriam: Clint Eastwood",
+          "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "date": "Wed, 23 Dec 2026 23:10:59 +0000"
+        },
+        {
           "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
           "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
           "date": "Wed, 23 Dec 2026 21:00:50 +0000"
@@ -412,11 +417,6 @@
           "title": "Hundreds of papers include randomly generated data",
           "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
           "date": "Wed, 23 Dec 2026 17:50:51 +0000"
-        },
-        {
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
-          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-          "date": "Wed, 23 Dec 2026 17:22:03 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,16 @@
           "date": "Wed, 23 Dec 2026 14:38:20 GMT"
         },
         {
+          "title": "What is Yotpo and what was accessed? - video",
+          "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
+          "date": "Wed, 23 Dec 2026 23:40:59 GMT"
+        },
+        {
+          "title": "This year I\u2019m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+          "date": "Wed, 23 Dec 2026 23:34:05 GMT"
+        },
+        {
           "title": "Ben Jennings on AI-enabled hacks at Christmas \u2013 cartoon",
           "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
           "date": "Wed, 23 Dec 2026 17:56:11 GMT"
@@ -477,16 +487,6 @@
           "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
           "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
           "date": "Wed, 23 Dec 2026 17:14:53 GMT"
-        },
-        {
-          "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-          "link": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-          "date": "Wed, 23 Dec 2026 12:48:31 GMT"
-        },
-        {
-          "title": "Anthropic\u2019s AI agents lied and cheated more than company knew, independent evaluator says",
-          "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-          "date": "Wed, 23 Dec 2026 10:03:28 GMT"
         }
       ],
       "error": null
