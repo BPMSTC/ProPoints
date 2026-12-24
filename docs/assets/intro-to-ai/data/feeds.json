@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-24T13:05:38.141479+00:00",
+  "generatedAt": "2026-12-24T14:10:46.080392+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
+          "link": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
+          "date": "Thu, 24 Dec 2026 14:01:00 GMT"
+        },
+        {
+          "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+          "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+          "date": "Thu, 24 Dec 2026 14:00:00 GMT"
+        },
         {
           "title": "Beautiful bird photos inside",
           "link": "https://www.404media.co/beautiful-bird-photos-inside/",
@@ -19,16 +29,6 @@
           "title": "Stop Talking to Me With AI",
           "link": "https://www.404media.co/stop-talking-to-me-with-ai/",
           "date": "Tue, 22 Dec 2026 15:07:56 GMT"
-        },
-        {
-          "title": "Please Stop Talking to Me with AI",
-          "link": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-          "date": "Tue, 22 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "Years of Flock data is slated for deletion",
-          "link": "https://www.404media.co/years-of-flock-data-is-slated-for-deletion/",
-          "date": "Mon, 21 Dec 2026 15:22:45 GMT"
         }
       ],
       "error": null
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,12 +394,17 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "date": "Thu, 24 Dec 2026 13:00:41 +0000"
+        },
+        {
           "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
           "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
           "date": "Thu, 24 Dec 2026 12:00:10 +0000"
         },
         {
-          "title": "In Memoriam: Clint Eastwood",
+          "title": "In Memoriam: Our top 12 Clint Eastwood films",
           "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
           "date": "Wed, 23 Dec 2026 23:10:59 +0000"
         },
@@ -412,11 +417,6 @@
           "title": "One of the most intricate planetary missions ever stung by its own complexity",
           "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
           "date": "Wed, 23 Dec 2026 19:00:10 +0000"
-        },
-        {
-          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-          "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-          "date": "Wed, 23 Dec 2026 18:30:32 +0000"
         }
       ],
       "error": null
@@ -469,7 +469,7 @@
           "date": "Thu, 24 Dec 2026 07:00:54 GMT"
         },
         {
-          "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+          "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
           "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
           "date": "Thu, 24 Dec 2026 12:00:22 GMT"
         },
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "Signs Are Growing of a Massive AI Backlash",
+          "link": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
+          "date": "Thu, 24 Dec 2026 08:44:42 -0500"
+        },
+        {
           "title": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
           "link": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
           "date": "Wed, 23 Dec 2026 15:50:47 -0500"
@@ -546,11 +551,6 @@
           "title": "You\u2019ll Get a Weird Churning Sensation in Your Stomach When You See These AI-Generated Videos of Influencers",
           "link": "https://futurism.com/artificial-intelligence/ai-marketing-clone-videos",
           "date": "Wed, 23 Dec 2026 10:47:04 -0500"
-        },
-        {
-          "title": "MrBeast\u2019s Novel Shows Signs That It Was AI-Generated",
-          "link": "https://futurism.com/artificial-intelligence/mrbeasts-novel-ai-generated",
-          "date": "Wed, 23 Dec 2026 09:53:29 -0500"
         }
       ],
       "error": null
