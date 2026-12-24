@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:18:49.052886+00:00",
+  "generatedAt": "2026-12-24T01:05:54.256135+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Tech Audiences Chose 4-Minute Explainers Over Shorts in 2026",
+          "link": "https://analyticsindiamag.com/ai-highlights/short-vs-long-video-what-tech-audiences-watched-2026",
+          "date": "Thu, 24 Dec 2026 00:30:00 GMT"
+        },
+        {
           "title": "The 10 Biggest AI Compute Deals of 2026",
           "link": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
           "date": "Wed, 23 Dec 2026 11:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
           "link": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
           "date": "Wed, 23 Dec 2026 10:18:55 GMT"
-        },
-        {
-          "title": "AI\u2019s Biggest 2026 Problem Was the Cost of Using It",
-          "link": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it",
-          "date": "Wed, 23 Dec 2026 08:56:38 GMT"
         }
       ],
       "error": null
