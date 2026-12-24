@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:07:27.180522+00:00",
+  "generatedAt": "2026-12-24T03:06:30.714325+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "India's Developers Picked the Code Reviewer Over the Pitch Deck in 2026",
+          "link": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
+          "date": "Thu, 24 Dec 2026 02:30:00 GMT"
+        },
+        {
           "title": "AIM\u2019s 25 Most-Read AI Stories of 2026 Reveal What Readers Actually Cared About",
           "link": "https://analyticsindiamag.com/ai-features/most-read-aim-stories-of-2026",
           "date": "Thu, 24 Dec 2026 02:00:00 GMT"
@@ -348,11 +353,6 @@
           "title": "The 10 Biggest AI Compute Deals of 2026",
           "link": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
           "date": "Wed, 23 Dec 2026 11:30:00 GMT"
-        },
-        {
-          "title": "Scaler Leases Wipro\u2019s 20-Acre Bengaluru Campus for \u20b91,700 Cr: Report",
-          "link": "https://analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore",
-          "date": "Wed, 23 Dec 2026 10:31:30 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 23 Dec 2026 14:38:20 GMT"
         },
         {
+          "title": "How the Guardian reported 2026 \u2013 podcast",
+          "link": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+          "date": "Thu, 24 Dec 2026 03:00:49 GMT"
+        },
+        {
           "title": "What is Yotpo and what was accessed? - video",
           "link": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
           "date": "Wed, 23 Dec 2026 23:40:59 GMT"
@@ -482,11 +487,6 @@
           "title": "Ben Jennings on AI-enabled hacks at Christmas \u2013 cartoon",
           "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
           "date": "Wed, 23 Dec 2026 17:56:11 GMT"
-        },
-        {
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "date": "Wed, 23 Dec 2026 17:14:53 GMT"
         }
       ],
       "error": null
