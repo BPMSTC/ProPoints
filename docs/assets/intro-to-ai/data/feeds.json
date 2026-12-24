@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:12:32.856927+00:00",
+  "generatedAt": "2026-12-24T13:05:38.141479+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "What India Actually Shipped in 2026: 13 Semiconductor Milestones",
+          "link": "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
+          "date": "Thu, 24 Dec 2026 13:00:00 GMT"
+        },
+        {
           "title": "India Clears 23 Deep Tech Projects for \u20b91,214 Cr Under Second RDI Cohort: Report",
           "link": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
           "date": "Thu, 24 Dec 2026 11:28:38 GMT"
@@ -348,11 +353,6 @@
           "title": "Gigawatts, GPUs, and Groundwater: Decoding India\u2019s AI Data Centre Boom in 2026",
           "link": "https://analyticsindiamag.com/ai-features/gigawatts-gpus-and-groundwater-decoding-indias-ai-data-centre-boom-in-2026",
           "date": "Thu, 24 Dec 2026 09:18:48 GMT"
-        },
-        {
-          "title": "Sam Altman Proposes US Agency to Regulate Only a 'Handful' of AI Giants",
-          "link": "https://analyticsindiamag.com/ai-news/openais-sam-altman-pushes-for-a-federal-agency-to-regulate-ai",
-          "date": "Thu, 24 Dec 2026 07:04:20 GMT"
         }
       ],
       "error": null
