@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:10:01.511933+00:00",
+  "generatedAt": "2026-12-25T00:14:19.173944+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+          "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+          "date": "Thu, 24 Dec 2026 23:22:00 +0000"
+        },
+        {
           "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
           "link": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
           "date": "Thu, 24 Dec 2026 21:09:04 +0000"
@@ -272,11 +277,6 @@
           "title": "AI safety report reveals new details about Anthropic\u2019s internal agent swarms",
           "link": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
           "date": "Wed, 23 Dec 2026 23:43:29 +0000"
-        },
-        {
-          "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
-          "link": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
-          "date": "Wed, 23 Dec 2026 23:38:20 +0000"
         }
       ],
       "error": null
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
+          "link": "https://analyticsindiamag.com/ai-highlights/what-enterprise-leaders-discussed-in-aim-closed-door-roundtables-2026",
+          "date": "Thu, 24 Dec 2026 23:30:00 GMT"
+        },
+        {
           "title": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
           "link": "https://analyticsindiamag.com/ai-news/cloudflare-blocks-385-bn-malicious-requests-across-131-countries-this-year",
           "date": "Thu, 24 Dec 2026 16:43:52 GMT"
@@ -348,11 +353,6 @@
           "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
           "link": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
           "date": "Thu, 24 Dec 2026 10:54:48 GMT"
-        },
-        {
-          "title": "IBM Ventures-Backed BQP To Join Andhra Quantum Mission in Amaravati",
-          "link": "https://analyticsindiamag.com/ai-news/ibm-ventures-backed-bqp-to-join-ap-quantum-mission-in-amaravati",
-          "date": "Thu, 24 Dec 2026 10:02:34 GMT"
         }
       ],
       "error": null
