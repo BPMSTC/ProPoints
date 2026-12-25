@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:14:13.883327+00:00",
+  "generatedAt": "2026-12-25T07:06:01.193085+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -464,11 +464,6 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "How AI \u2018bad bots\u2019 are threatening public access to UK cultural archives",
-          "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-          "date": "Thu, 24 Dec 2026 07:00:54 GMT"
-        },
-        {
           "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
           "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
           "date": "Fri, 25 Dec 2026 06:00:45 GMT"
@@ -487,6 +482,11 @@
           "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
           "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
           "date": "Fri, 25 Dec 2026 00:33:24 GMT"
+        },
+        {
+          "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+          "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+          "date": "Thu, 24 Dec 2026 19:00:31 GMT"
         }
       ],
       "error": null
