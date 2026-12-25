@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:05:50.178960+00:00",
+  "generatedAt": "2026-12-25T06:14:13.883327+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+          "link": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+          "date": "Fri, 25 Dec 2026 05:30:00 GMT"
+        },
+        {
           "title": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026",
           "link": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026",
           "date": "Fri, 25 Dec 2026 01:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
           "link": "https://analyticsindiamag.com/ai-news/cloudflare-blocks-385-bn-malicious-requests-across-131-countries-this-year",
           "date": "Thu, 24 Dec 2026 16:43:52 GMT"
-        },
-        {
-          "title": "What India Actually Shipped in 2026: 13 Semiconductor Milestones",
-          "link": "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
-          "date": "Thu, 24 Dec 2026 13:00:00 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Thu, 24 Dec 2026 07:00:54 GMT"
         },
         {
+          "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+          "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+          "date": "Fri, 25 Dec 2026 06:00:45 GMT"
+        },
+        {
           "title": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
           "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
           "date": "Fri, 25 Dec 2026 05:00:45 GMT"
@@ -482,11 +487,6 @@
           "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
           "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
           "date": "Fri, 25 Dec 2026 00:33:24 GMT"
-        },
-        {
-          "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-          "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-          "date": "Thu, 24 Dec 2026 19:00:31 GMT"
         }
       ],
       "error": null
