@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:10:45.085669+00:00",
+  "generatedAt": "2026-12-26T08:06:09.098301+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -469,6 +469,11 @@
           "date": "Fri, 25 Dec 2026 17:26:00 GMT"
         },
         {
+          "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
+          "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+          "date": "Sat, 26 Dec 2026 08:00:16 GMT"
+        },
+        {
           "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
           "date": "Fri, 25 Dec 2026 17:30:01 GMT"
@@ -482,11 +487,6 @@
           "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
           "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
           "date": "Fri, 25 Dec 2026 06:00:45 GMT"
-        },
-        {
-          "title": "Former head of civil service says he is \u2018big into\u2019 power of AI to transform state",
-          "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-          "date": "Fri, 25 Dec 2026 05:00:45 GMT"
         }
       ],
       "error": null
