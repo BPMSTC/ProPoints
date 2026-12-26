@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:05:26.448798+00:00",
+  "generatedAt": "2026-12-26T10:09:24.560396+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "You\u2019ll Need to Update Your Phone More Often Now",
+          "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "date": "Sat, 26 Dec 2026 10:00:00 +0000"
+        },
+        {
           "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
           "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
           "date": "Thu, 24 Dec 2026 11:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
           "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
           "date": "Wed, 23 Dec 2026 07:00:00 +0000"
-        },
-        {
-          "title": "There\u2019s Good News and Bad News in Anthropic\u2019s New Open-Source Patch Report",
-          "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-          "date": "Tue, 22 Dec 2026 18:00:43 +0000"
         }
       ],
       "error": null
