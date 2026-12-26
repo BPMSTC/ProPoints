@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:04:43.034472+00:00",
+  "generatedAt": "2026-12-26T15:09:12.969134+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "It Turns Out That Amazon Dropped \u201cArtificial\u201d Because It Didn\u2019t Want to Trash Its Business Partners at OpenAI",
+          "link": "https://futurism.com/artificial-intelligence/amazon-dropped-artificial-trash-business-partners-openai",
+          "date": "Sat, 26 Dec 2026 09:50:00 -0500"
+        },
+        {
           "title": "Cursed New App Creates Fake Edit History for AI-Generated Documents by Typing Them in Over Several Days, Complete With Edits and Backspaces",
           "link": "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents",
           "date": "Sat, 26 Dec 2026 08:49:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film",
           "link": "https://futurism.com/future-society/netflix-cleans-mocked-ai-scence-david-fincher",
           "date": "Fri, 25 Dec 2026 07:01:00 -0500"
-        },
-        {
-          "title": "Jensen Huang Was Pounding \u201cLarge Glasses\u201d of Whiskey Onstage Right Before Scandal Broke",
-          "link": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal",
-          "date": "Thu, 24 Dec 2026 13:50:46 -0500"
         }
       ],
       "error": null
