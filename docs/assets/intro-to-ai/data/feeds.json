@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:09:24.560396+00:00",
+  "generatedAt": "2026-12-26T11:04:11.683773+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,16 @@
           "date": "Sat, 26 Dec 2026 08:08:11 GMT"
         },
         {
+          "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+          "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+          "date": "Sat, 26 Dec 2026 11:00:22 GMT"
+        },
+        {
+          "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
+          "date": "Sat, 26 Dec 2026 11:00:20 GMT"
+        },
+        {
           "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
           "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
           "date": "Sat, 26 Dec 2026 08:00:16 GMT"
@@ -477,16 +487,6 @@
           "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
           "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
           "date": "Fri, 25 Dec 2026 17:30:01 GMT"
-        },
-        {
-          "title": "OpenAI\u2019s rogue model must do better, just like me | Brief letters",
-          "link": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-          "date": "Fri, 25 Dec 2026 17:26:00 GMT"
-        },
-        {
-          "title": "King\u2019s Christmas address warns against letting \u2018white heat\u2019 of AI eclipse \u2018light of humanity\u2019",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-          "date": "Fri, 25 Dec 2026 15:10:36 GMT"
         }
       ],
       "error": null
@@ -560,6 +560,11 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+          "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "date": "Sat, 26 Dec 2026 10:30:00 +0000"
+        },
+        {
           "title": "You\u2019ll Need to Update Your Phone More Often Now",
           "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
           "date": "Sat, 26 Dec 2026 10:00:00 +0000"
@@ -578,11 +583,6 @@
           "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
           "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
           "date": "Wed, 23 Dec 2026 10:30:00 +0000"
-        },
-        {
-          "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-          "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-          "date": "Wed, 23 Dec 2026 07:00:00 +0000"
         }
       ],
       "error": null
