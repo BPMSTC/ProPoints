@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:09:12.969134+00:00",
+  "generatedAt": "2026-12-26T16:05:18.298180+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -469,6 +469,11 @@
           "date": "Sat, 26 Dec 2026 13:00:23 GMT"
         },
         {
+          "title": "The year the big tech backlash got real",
+          "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+          "date": "Sat, 26 Dec 2026 16:00:26 GMT"
+        },
+        {
           "title": "Cash for cachet: tech bros are buying their way into fashion and film",
           "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
           "date": "Sat, 26 Dec 2026 11:00:22 GMT"
@@ -482,11 +487,6 @@
           "title": "Western public opinion towards AI defined by distrust, survey finds",
           "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
           "date": "Sat, 26 Dec 2026 08:08:11 GMT"
-        },
-        {
-          "title": "From AI crash to El Ni\u00f1o: five threats to the global economy in 2027",
-          "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-          "date": "Sat, 26 Dec 2026 08:00:16 GMT"
         }
       ],
       "error": null
