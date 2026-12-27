@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:04:13.560373+00:00",
+  "generatedAt": "2026-12-27T20:05:07.233958+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -108,6 +108,11 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "date": "Sun, 27 Dec 2026 19:32:22 +0000"
+        },
+        {
           "title": "Asia-Pacific ends 2026 on high cyber alert",
           "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
           "date": "Sun, 27 Dec 2026 17:00:00 +0000"
@@ -126,11 +131,6 @@
           "title": "2026 was the year AI pace-quitting became a thing",
           "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
           "date": "Fri, 25 Dec 2026 23:25:29 +0000"
-        },
-        {
-          "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "date": "Thu, 24 Dec 2026 22:32:42 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
