@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:09:22.914092+00:00",
+  "generatedAt": "2026-12-27T11:04:18.402839+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -560,6 +560,16 @@
       "url": "https://www.wired.com/feed/tag/ai/latest/rss",
       "items": [
         {
+          "title": "Vibe Printing Is the Future of Manufacturing",
+          "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+          "date": "Sun, 27 Dec 2026 11:00:00 +0000"
+        },
+        {
+          "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
+          "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+          "date": "Sun, 27 Dec 2026 10:30:00 +0000"
+        },
+        {
           "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
           "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
           "date": "Sat, 26 Dec 2026 10:30:00 +0000"
@@ -573,16 +583,6 @@
           "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
           "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
           "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-        },
-        {
-          "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-          "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-          "date": "Thu, 24 Dec 2026 11:00:00 +0000"
-        },
-        {
-          "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-          "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-          "date": "Wed, 23 Dec 2026 10:30:00 +0000"
         }
       ],
       "error": null
