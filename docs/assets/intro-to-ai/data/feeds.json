@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:11:04.906257+00:00",
+  "generatedAt": "2026-12-28T06:13:40.339348+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Two-Thirds of Meesho\u2019s Engineering Pods Now Run on AI Agents",
+          "link": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+          "date": "Mon, 28 Dec 2026 05:18:18 GMT"
+        },
+        {
           "title": "Three Markets, Three Playbooks: How US, China, India AI IPOs Fared in 2026",
           "link": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
           "date": "Mon, 28 Dec 2026 03:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme",
           "link": "https://analyticsindiamag.com/ai-highlights/des-2027-preview-bengaluru-agentic-data-stack",
           "date": "Mon, 28 Dec 2026 00:30:00 GMT"
-        },
-        {
-          "title": "5 Lessons From 2026 for Tech Brands That Want to Go Viral on YouTube",
-          "link": "https://analyticsindiamag.com/ai-highlights/youtube-for-b2b-tech-brands-lessons-2026",
-          "date": "Sun, 27 Dec 2026 23:30:00 GMT"
         }
       ],
       "error": null
