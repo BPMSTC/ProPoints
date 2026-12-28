@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:04:11.648400+00:00",
+  "generatedAt": "2026-12-28T20:05:26.021442+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,7 +254,7 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
-          "title": "Understanding OpenAI\u2019s Skydive: It\u2019s a co-pilot seat, not an autopilot",
+          "title": "Understanding OpenAI\u2019s Skydive: It\u2019s a copilot seat, not an autopilot",
           "link": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
           "date": "Mon, 28 Dec 2026 18:54:02 +0000"
         },
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Scientists turned fish cells into lasers",
+          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "date": "Mon, 28 Dec 2026 19:35:02 +0000"
+        },
+        {
           "title": "Why zombie-ant corpses linger longer",
           "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
           "date": "Mon, 28 Dec 2026 17:05:07 +0000"
@@ -412,11 +417,6 @@
           "title": "2026 was the year that AI changed security forever",
           "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
           "date": "Mon, 28 Dec 2026 13:00:38 +0000"
-        },
-        {
-          "title": "TV Technica: Our picks for best 2026 shows",
-          "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-          "date": "Mon, 28 Dec 2026 12:00:05 +0000"
         }
       ],
       "error": null
