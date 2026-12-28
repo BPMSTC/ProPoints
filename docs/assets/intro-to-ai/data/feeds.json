@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:15:56.102281+00:00",
+  "generatedAt": "2026-12-28T01:05:58.870650+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "DES 2027 Moves to NIMHANS With Agentic Data Stack Theme",
+          "link": "https://analyticsindiamag.com/ai-highlights/des-2027-preview-bengaluru-agentic-data-stack",
+          "date": "Mon, 28 Dec 2026 00:30:00 GMT"
+        },
+        {
           "title": "5 Lessons From 2026 for Tech Brands That Want to Go Viral on YouTube",
           "link": "https://analyticsindiamag.com/ai-highlights/youtube-for-b2b-tech-brands-lessons-2026",
           "date": "Sun, 27 Dec 2026 23:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "IT Company Rivalries to Watch in AIM Chess League 2027",
           "link": "https://analyticsindiamag.com/ai-highlights/company-rivalries-to-watch-aim-chess-league-2027",
           "date": "Sun, 27 Dec 2026 00:30:00 GMT"
-        },
-        {
-          "title": "Learning was Weak Spot Even at India's Best Firms for Data Scientists in 2026",
-          "link": "https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists",
-          "date": "Sat, 26 Dec 2026 23:30:00 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Sun, 27 Dec 2026 16:03:10 GMT"
         },
         {
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "date": "Mon, 28 Dec 2026 00:39:46 GMT"
+        },
+        {
           "title": "The best of: First Dog on the Moon cartoons 2026 | First Dog on the Moon",
           "link": "https://www.theguardian.com/commentisfree/gallery/2026/dec/28/the-best-of-first-dog-on-the-moon-cartoons-2026",
           "date": "Sun, 27 Dec 2026 23:01:03 GMT"
@@ -482,11 +487,6 @@
           "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
           "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
           "date": "Sun, 27 Dec 2026 14:00:53 GMT"
-        },
-        {
-          "title": "The year the big tech backlash got real",
-          "link": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-          "date": "Sat, 26 Dec 2026 16:00:26 GMT"
         }
       ],
       "error": null
