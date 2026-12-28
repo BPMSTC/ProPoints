@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:05:39.160034+00:00",
+  "generatedAt": "2026-12-28T23:09:22.896401+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "date": "Mon, 28 Dec 2026 22:30:28 +0000"
+        },
         {
           "title": "Can a word-guessing game keep AI under control?",
           "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -126,11 +131,6 @@
           "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
           "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "date": "Sun, 27 Dec 2026 19:32:22 +0000"
-        },
-        {
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "date": "Sun, 27 Dec 2026 17:00:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
