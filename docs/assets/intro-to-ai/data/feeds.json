@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:05:49.238998+00:00",
+  "generatedAt": "2026-12-29T14:05:36.081268+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "2026 Made Forward Deployed Engineers a Hot Hire. Finding Them is Harder",
+          "link": "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
+          "date": "Tue, 29 Dec 2026 13:30:00 GMT"
+        },
+        {
           "title": "India\u2019s Data Centre Capacity to Double by 2029, Drawing \u20b91.7 Lakh Cr: ICRA",
           "link": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
           "date": "Tue, 29 Dec 2026 12:29:38 GMT"
@@ -348,11 +353,6 @@
           "title": "Hyderabad Startup Ojanvu Launches 336-Qubit Quantum Computer That Runs at Room Temperature",
           "link": "https://analyticsindiamag.com/ai-news/hyderabads-ojanvu-quantum-labs-puts-336-qubit-quantum-computer-on-public-cloud",
           "date": "Tue, 29 Dec 2026 11:36:47 GMT"
-        },
-        {
-          "title": "India\u2019s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital",
-          "link": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
-          "date": "Tue, 29 Dec 2026 11:28:49 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Tue, 29 Dec 2026 10:09:46 GMT"
         },
         {
+          "title": "Black Box: The Chatbots | 14 Days | Episode 2",
+          "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
+          "date": "Tue, 29 Dec 2026 14:00:53 GMT"
+        },
+        {
           "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
           "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
           "date": "Tue, 29 Dec 2026 13:00:54 GMT"
@@ -482,11 +487,6 @@
           "title": "Black Box: The Chatbots | 14 days | Ep 2 \u2013 podcast",
           "link": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
           "date": "Tue, 29 Dec 2026 03:00:37 GMT"
-        },
-        {
-          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-          "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-          "date": "Mon, 28 Dec 2026 14:35:19 GMT"
         }
       ],
       "error": null
