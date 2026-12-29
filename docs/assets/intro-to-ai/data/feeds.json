@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2026-12-29T15:05:12.708871+00:00",
+  "generatedAt": "2026-12-29T16:06:07.465156+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Sure looks like insider trading",
+          "link": "https://www.404media.co/sure-looks-like-insider-trading/",
+          "date": "Tue, 29 Dec 2026 15:22:03 GMT"
+        },
         {
           "title": "How We Made a Riso-Printed Zine",
           "link": "https://www.404media.co/how-we-made-a-riso-printed-zine/",
@@ -24,11 +29,6 @@
           "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
           "link": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
           "date": "Thu, 24 Dec 2026 14:01:00 GMT"
-        },
-        {
-          "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-          "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-          "date": "Thu, 24 Dec 2026 14:00:00 GMT"
         }
       ],
       "error": null
@@ -108,6 +108,16 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
         {
+          "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "date": "Tue, 29 Dec 2026 16:05:00 +0000"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "date": "Tue, 29 Dec 2026 15:45:00 +0000"
+        },
+        {
           "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
           "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "date": "Mon, 28 Dec 2026 22:30:28 +0000"
@@ -121,16 +131,6 @@
           "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
           "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
           "date": "Mon, 28 Dec 2026 20:33:01 +0000"
-        },
-        {
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
-          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "date": "Sun, 27 Dec 2026 22:15:00 +0000"
-        },
-        {
-          "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-          "date": "Sun, 27 Dec 2026 19:32:22 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain",
+          "link": "https://futurism.com/artificial-intelligence/bad-ai-health-advice-chatbot-engagement",
+          "date": "Tue, 29 Dec 2026 10:31:00 -0500"
+        },
+        {
           "title": "Claude Desktop Caught Gathering Information About Users\u2019 Computers",
           "link": "https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers",
           "date": "Mon, 28 Dec 2026 13:59:55 -0500"
@@ -546,11 +551,6 @@
           "title": "Flock Employees Disgusted by Police Abusing the AI Surveillance Panopticon They Built",
           "link": "https://futurism.com/future-society/flock-safety-alpr-employees-disgusted-police-abuse-ai-panopticon",
           "date": "Sun, 27 Dec 2026 06:51:00 -0500"
-        },
-        {
-          "title": "McKinsey Cracks Down on AI Use by Its Consultants",
-          "link": "https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants",
-          "date": "Sat, 26 Dec 2026 12:50:00 -0500"
         }
       ],
       "error": null
