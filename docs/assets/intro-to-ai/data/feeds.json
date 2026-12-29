@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:05:46.035364+00:00",
+  "generatedAt": "2026-12-29T08:12:41.755758+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Why Cypher 2027 Will Take Place Across Three Days",
+          "link": "https://analyticsindiamag.com/ai-highlights/why-cypher-2027-is-three-days",
+          "date": "Tue, 29 Dec 2026 07:30:00 GMT"
+        },
+        {
+          "title": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
+          "link": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
+          "date": "Tue, 29 Dec 2026 07:24:01 GMT"
+        },
+        {
+          "title": "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months",
+          "link": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
+          "date": "Tue, 29 Dec 2026 07:13:39 GMT"
+        },
+        {
           "title": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident",
           "link": "https://analyticsindiamag.com/ai-news/bandhan-bank-flags-cybersecurity-incident-days-after-a-string-of-similar-alerts-across-sector",
           "date": "Tue, 29 Dec 2026 07:02:24 GMT"
@@ -338,21 +353,6 @@
           "title": "Fewer Young Workers Are Getting Hired, but Don\u2019t Blame AI Alone: Study",
           "link": "https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt",
           "date": "Tue, 29 Dec 2026 06:23:23 GMT"
-        },
-        {
-          "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
-          "link": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
-          "date": "Tue, 29 Dec 2026 05:58:02 GMT"
-        },
-        {
-          "title": "TSMC\u2019s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
-          "link": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports",
-          "date": "Tue, 29 Dec 2026 05:13:25 GMT"
-        },
-        {
-          "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
-          "link": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
-          "date": "Mon, 28 Dec 2026 11:05:18 GMT"
         }
       ],
       "error": null
