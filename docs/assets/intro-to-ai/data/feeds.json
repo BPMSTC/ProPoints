@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:10:46.451722+00:00",
+  "generatedAt": "2026-12-29T21:04:40.135655+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,17 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "date": "Tue, 29 Dec 2026 20:15:00 +0000"
+        },
         {
           "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
           "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -126,11 +131,6 @@
           "title": "Can a word-guessing game keep AI under control?",
           "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
           "date": "Mon, 28 Dec 2026 21:27:00 +0000"
-        },
-        {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-          "date": "Mon, 28 Dec 2026 20:33:01 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,7 +254,7 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
-          "title": "Robbyant raises $890M to build a general-purpose robot \u201cbrain\u201d",
+          "title": "Robbyant raises $890M to build a general-purpose robot \u2018brain\u2019",
           "link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
           "date": "Tue, 29 Dec 2026 17:15:06 +0000"
         },
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "date": "Tue, 29 Dec 2026 20:41:40 +0000"
+        },
+        {
           "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
           "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
           "date": "Tue, 29 Dec 2026 18:10:01 +0000"
@@ -412,11 +417,6 @@
           "title": "Trump's attempts to prop up coal aren't working",
           "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
           "date": "Mon, 28 Dec 2026 21:06:04 +0000"
-        },
-        {
-          "title": "Scientists turned fish cells into lasers",
-          "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-          "date": "Mon, 28 Dec 2026 19:35:02 +0000"
         }
       ],
       "error": null
