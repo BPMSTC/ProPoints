@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:09:16.367714+00:00",
+  "generatedAt": "2026-12-29T06:14:10.268221+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+          "link": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
+          "date": "Tue, 29 Dec 2026 05:58:02 GMT"
+        },
+        {
+          "title": "TSMC\u2019s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
+          "link": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports",
+          "date": "Tue, 29 Dec 2026 05:13:25 GMT"
+        },
+        {
           "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
           "link": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
           "date": "Mon, 28 Dec 2026 11:05:18 GMT"
@@ -343,16 +353,6 @@
           "title": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
           "link": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
           "date": "Mon, 28 Dec 2026 10:47:11 GMT"
-        },
-        {
-          "title": "UNMANND Secures $5 Mn to Scale its Drone Defence Systems",
-          "link": "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems",
-          "date": "Mon, 28 Dec 2026 09:56:43 GMT"
-        },
-        {
-          "title": "Cyient\u2019s AI Ambitions Face Earnings Test After DLM Unit Cuts Guidance",
-          "link": "https://analyticsindiamag.com/ai-news/cyient-dlms-guidance-cut-puts-parent-cyients-earnings-in-focus",
-          "date": "Mon, 28 Dec 2026 09:48:26 GMT"
         }
       ],
       "error": null
