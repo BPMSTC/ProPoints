@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:06:59.104344+00:00",
+  "generatedAt": "2026-12-29T19:04:17.715295+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "link": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "date": "Tue, 29 Dec 2026 18:10:01 +0000"
+        },
+        {
           "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
           "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
           "date": "Tue, 29 Dec 2026 13:00:18 +0000"
@@ -412,11 +417,6 @@
           "title": "Scientists turned fish cells into lasers",
           "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
           "date": "Mon, 28 Dec 2026 19:35:02 +0000"
-        },
-        {
-          "title": "Why zombie-ant corpses linger longer",
-          "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-          "date": "Mon, 28 Dec 2026 17:05:07 +0000"
         }
       ],
       "error": null
@@ -431,6 +431,11 @@
       "name": "Artificial intelligence (AI) \u2013 The Conversation",
       "url": "https://theconversation.com/europe/topics/artificial-intelligence-ai-90/articles.atom",
       "items": [
+        {
+          "title": "Is AI good for our mental health or making it worse?",
+          "link": "https://theconversation.com/is-ai-good-for-our-mental-health-or-making-it-worse-292233",
+          "date": "2026-12-29T18:38:14Z"
+        },
         {
           "title": "Bots are writing 5-star reviews. Here\u2019s how to spot the fakes",
           "link": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
@@ -450,11 +455,6 @@
           "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
           "link": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178",
           "date": "2026-12-28T17:07:50Z"
-        },
-        {
-          "title": "Feeling sick at 3am? What AI can and can\u2019t tell you",
-          "link": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
-          "date": "2026-12-24T20:00:57Z"
         }
       ],
       "error": null
@@ -469,7 +469,12 @@
           "date": "Tue, 29 Dec 2026 10:09:46 GMT"
         },
         {
-          "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+          "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+          "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+          "date": "Tue, 29 Dec 2026 18:11:47 GMT"
+        },
+        {
+          "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
           "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
           "date": "Tue, 29 Dec 2026 17:50:11 GMT"
         },
@@ -482,11 +487,6 @@
           "title": "New AI tool spots heart inflammation years before it can cause heart attack",
           "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
           "date": "Tue, 29 Dec 2026 17:00:03 GMT"
-        },
-        {
-          "title": "Big tech backlash, and even more datacenters: predictions for 2027",
-          "link": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
-          "date": "Tue, 29 Dec 2026 16:29:11 GMT"
         }
       ],
       "error": null
