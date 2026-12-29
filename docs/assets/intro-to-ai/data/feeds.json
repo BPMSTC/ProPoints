@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:07:40.747185+00:00",
+  "generatedAt": "2026-12-29T13:05:49.238998+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "India\u2019s Data Centre Capacity to Double by 2029, Drawing \u20b91.7 Lakh Cr: ICRA",
+          "link": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
+          "date": "Tue, 29 Dec 2026 12:29:38 GMT"
+        },
+        {
+          "title": "Cyber Losses at Indian Banks, NBFCs Surge 5.5x to \u20b9419 Cr in 2026",
+          "link": "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore",
+          "date": "Tue, 29 Dec 2026 12:19:05 GMT"
+        },
+        {
           "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
           "link": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
           "date": "Tue, 29 Dec 2026 11:43:28 GMT"
@@ -343,16 +353,6 @@
           "title": "India\u2019s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital",
           "link": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
           "date": "Tue, 29 Dec 2026 11:28:49 GMT"
-        },
-        {
-          "title": "Who Actually Ran AI in 2026? Meet the Year\u2019s Biggest Power Players",
-          "link": "https://analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players",
-          "date": "Tue, 29 Dec 2026 11:17:33 GMT"
-        },
-        {
-          "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
-          "link": "https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts",
-          "date": "Tue, 29 Dec 2026 10:28:11 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+          "date": "Tue, 29 Dec 2026 13:00:18 +0000"
+        },
+        {
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "date": "Tue, 29 Dec 2026 12:00:15 +0000"
+        },
+        {
           "title": "Trump's attempts to prop up coal aren't working",
           "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
           "date": "Mon, 28 Dec 2026 21:06:04 +0000"
@@ -407,16 +417,6 @@
           "title": "Why zombie-ant corpses linger longer",
           "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
           "date": "Mon, 28 Dec 2026 17:05:07 +0000"
-        },
-        {
-          "title": "Big scientific publisher down for five days due to cybersecurity incident",
-          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-          "date": "Mon, 28 Dec 2026 15:13:05 +0000"
-        },
-        {
-          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-          "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-          "date": "Mon, 28 Dec 2026 14:00:34 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Tue, 29 Dec 2026 10:09:46 GMT"
         },
         {
+          "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "link": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+          "date": "Tue, 29 Dec 2026 13:00:54 GMT"
+        },
+        {
           "title": "\u2018Probability\u2019 was everywhere in 2026. How do you turn it off? \u2013 Stateside with Kai and Carter",
           "link": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
           "date": "Tue, 29 Dec 2026 11:00:50 GMT"
@@ -482,11 +487,6 @@
           "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
           "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
           "date": "Mon, 28 Dec 2026 14:35:19 GMT"
-        },
-        {
-          "title": "Black Box: The Chatbots | Spirals | Episode 1",
-          "link": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-          "date": "Mon, 28 Dec 2026 14:00:23 GMT"
         }
       ],
       "error": null
