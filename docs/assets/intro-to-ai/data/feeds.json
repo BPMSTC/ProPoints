@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:14:10.268221+00:00",
+  "generatedAt": "2026-12-29T07:05:46.035364+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident",
+          "link": "https://analyticsindiamag.com/ai-news/bandhan-bank-flags-cybersecurity-incident-days-after-a-string-of-similar-alerts-across-sector",
+          "date": "Tue, 29 Dec 2026 07:02:24 GMT"
+        },
+        {
+          "title": "Fewer Young Workers Are Getting Hired, but Don\u2019t Blame AI Alone: Study",
+          "link": "https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt",
+          "date": "Tue, 29 Dec 2026 06:23:23 GMT"
+        },
+        {
           "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
           "link": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
           "date": "Tue, 29 Dec 2026 05:58:02 GMT"
@@ -343,16 +353,6 @@
           "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
           "link": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
           "date": "Mon, 28 Dec 2026 11:05:18 GMT"
-        },
-        {
-          "title": "Lam Research Moves Ahead With $1 Bn Semiconductor Project in Karnataka",
-          "link": "https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka",
-          "date": "Mon, 28 Dec 2026 10:49:17 GMT"
-        },
-        {
-          "title": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
-          "link": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
-          "date": "Mon, 28 Dec 2026 10:47:11 GMT"
         }
       ],
       "error": null
