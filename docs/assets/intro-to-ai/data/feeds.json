@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:04:48.693385+00:00",
+  "generatedAt": "2026-12-29T18:06:59.104344+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Robbyant raises $890M to build a general-purpose robot \u201cbrain\u201d",
+          "link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "date": "Tue, 29 Dec 2026 17:15:06 +0000"
+        },
+        {
           "title": "Stalled growth and soaring costs reportedly threaten OpenAI\u2019s $1T IPO plan",
           "link": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
           "date": "Tue, 29 Dec 2026 03:32:20 +0000"
@@ -272,11 +277,6 @@
           "title": "Don\u2019t suppress the Jevons paradox. In the AI era, own it instead",
           "link": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
           "date": "Sat, 26 Dec 2026 16:00:20 +0000"
-        },
-        {
-          "title": "China\u2019s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-          "link": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
-          "date": "Fri, 25 Dec 2026 02:35:08 +0000"
         }
       ],
       "error": null
@@ -469,6 +469,16 @@
           "date": "Tue, 29 Dec 2026 10:09:46 GMT"
         },
         {
+          "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "date": "Tue, 29 Dec 2026 17:50:11 GMT"
+        },
+        {
+          "title": "Beyond the UK, 1975 was also a landmark year | Brief letters",
+          "link": "https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+          "date": "Tue, 29 Dec 2026 17:23:37 GMT"
+        },
+        {
           "title": "New AI tool spots heart inflammation years before it can cause heart attack",
           "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
           "date": "Tue, 29 Dec 2026 17:00:03 GMT"
@@ -477,16 +487,6 @@
           "title": "Big tech backlash, and even more datacenters: predictions for 2027",
           "link": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
           "date": "Tue, 29 Dec 2026 16:29:11 GMT"
-        },
-        {
-          "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-          "date": "Tue, 29 Dec 2026 16:12:23 GMT"
-        },
-        {
-          "title": "Black Box: The Chatbots | 14 Days | Episode 2",
-          "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
-          "date": "Tue, 29 Dec 2026 14:00:53 GMT"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "The SEC\u2019s Proposed Crypto Regulations Cite a \u201cStudy\u201d by Two Nonexistent Authors With Fraudulent Academic Credentials",
+          "link": "https://futurism.com/artificial-intelligence/sec-crypto-regulatons-cite-study-nonexistent-authors",
+          "date": "Tue, 29 Dec 2026 12:21:35 -0500"
+        },
+        {
           "title": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain",
           "link": "https://futurism.com/artificial-intelligence/bad-ai-health-advice-chatbot-engagement",
           "date": "Tue, 29 Dec 2026 10:31:00 -0500"
@@ -546,11 +551,6 @@
           "title": "Andreessen Horowitz Has Invested Huge Sums in Disgusting \u201cUndressing\u201d Apps",
           "link": "https://futurism.com/artificial-intelligence/andreessen-horowitz-ai-undressing",
           "date": "Sun, 27 Dec 2026 07:51:00 -0500"
-        },
-        {
-          "title": "Flock Employees Disgusted by Police Abusing the AI Surveillance Panopticon They Built",
-          "link": "https://futurism.com/future-society/flock-safety-alpr-employees-disgusted-police-abuse-ai-panopticon",
-          "date": "Sun, 27 Dec 2026 06:51:00 -0500"
         }
       ],
       "error": null
