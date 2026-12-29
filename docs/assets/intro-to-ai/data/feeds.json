@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:09:22.896401+00:00",
+  "generatedAt": "2026-12-29T00:16:42.590141+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "Anthropic removes Claude Desktop module that collected user device data",
+          "link": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+          "date": "Mon, 28 Dec 2026 23:14:19 +0000"
+        },
+        {
           "title": "Understanding OpenAI\u2019s Skydive: It\u2019s a copilot seat, not an autopilot",
           "link": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
           "date": "Mon, 28 Dec 2026 18:54:02 +0000"
@@ -272,11 +277,6 @@
           "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
           "link": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
           "date": "Thu, 24 Dec 2026 23:22:00 +0000"
-        },
-        {
-          "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
-          "link": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
-          "date": "Thu, 24 Dec 2026 21:09:04 +0000"
         }
       ],
       "error": null
