@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:12:41.755758+00:00",
+  "generatedAt": "2026-12-29T09:06:03.755214+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Tripura Partners With Google and IIT Madras to Bring AI Into Schools",
+          "link": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+          "date": "Tue, 29 Dec 2026 08:48:10 GMT"
+        },
+        {
           "title": "Why Cypher 2027 Will Take Place Across Three Days",
           "link": "https://analyticsindiamag.com/ai-highlights/why-cypher-2027-is-three-days",
           "date": "Tue, 29 Dec 2026 07:30:00 GMT"
@@ -348,11 +353,6 @@
           "title": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident",
           "link": "https://analyticsindiamag.com/ai-news/bandhan-bank-flags-cybersecurity-incident-days-after-a-string-of-similar-alerts-across-sector",
           "date": "Tue, 29 Dec 2026 07:02:24 GMT"
-        },
-        {
-          "title": "Fewer Young Workers Are Getting Hired, but Don\u2019t Blame AI Alone: Study",
-          "link": "https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt",
-          "date": "Tue, 29 Dec 2026 06:23:23 GMT"
         }
       ],
       "error": null
