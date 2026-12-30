@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:04:48.898690+00:00",
+  "generatedAt": "2026-12-30T00:19:22.690190+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,12 +101,22 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "items": [
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "date": "Wed, 30 Dec 2026 00:02:26 +0000"
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "date": "Tue, 29 Dec 2026 23:23:56 +0000"
+        },
         {
           "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
           "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -121,16 +131,6 @@
           "title": "AI will get cheaper to use, and pricier to build, in 2027",
           "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
           "date": "Tue, 29 Dec 2026 15:45:00 +0000"
-        },
-        {
-          "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
-          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-          "date": "Mon, 28 Dec 2026 22:30:28 +0000"
-        },
-        {
-          "title": "Can a word-guessing game keep AI under control?",
-          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "date": "Mon, 28 Dec 2026 21:27:00 +0000"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "AI-assisted proof claims to settle part of math\u2019s grand unified theory, the Langlands program",
+          "link": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+          "date": "Tue, 29 Dec 2026 23:10:52 +0000"
+        },
+        {
           "title": "Robbyant raises $890M to build a general-purpose robot \u2018brain\u2019",
           "link": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
           "date": "Tue, 29 Dec 2026 17:15:06 +0000"
@@ -272,11 +277,6 @@
           "title": "Understanding OpenAI\u2019s Skydive: It\u2019s a copilot seat, not an autopilot",
           "link": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
           "date": "Mon, 28 Dec 2026 18:54:02 +0000"
-        },
-        {
-          "title": "Don\u2019t suppress the Jevons paradox. In the AI era, own it instead",
-          "link": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
-          "date": "Sat, 26 Dec 2026 16:00:20 +0000"
         }
       ],
       "error": null
