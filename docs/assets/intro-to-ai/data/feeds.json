@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:06:06.797952+00:00",
+  "generatedAt": "2026-12-30T08:07:26.856976+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,29 +330,29 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
-          "title": "30 People Who Will Shape Indian AI in 2027, From Model Builders to Ministers",
-          "link": "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
-          "date": "Wed, 30 Dec 2026 02:00:00 GMT"
+          "title": "Oracle Lines Up $15.7 Bn Broadcom Loan for OpenAI's Jalape\u00f1o Chips: Report",
+          "link": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
+          "date": "Wed, 30 Dec 2026 08:05:14 GMT"
         },
         {
-          "title": "2026 Made Forward Deployed Engineers a Hot Hire. Finding Them is Harder",
-          "link": "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
-          "date": "Tue, 29 Dec 2026 13:30:00 GMT"
+          "title": "Google\u2019s Gemini 4 Breach Was Big Enough for Alphabet\u2019s First Investor Cyber Warning",
+          "link": "https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft",
+          "date": "Wed, 30 Dec 2026 08:02:18 GMT"
         },
         {
-          "title": "India\u2019s Data Centre Capacity to Double by 2029, Drawing \u20b91.7 Lakh Cr: ICRA",
-          "link": "https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029",
-          "date": "Tue, 29 Dec 2026 12:29:38 GMT"
+          "title": "1X Ships First NEO Humanoid Robots to Homes\u2014Without Remote Human Control",
+          "link": "https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027",
+          "date": "Wed, 30 Dec 2026 07:40:31 GMT"
         },
         {
-          "title": "Cyber Losses at Indian Banks, NBFCs Surge 5.5x to \u20b9419 Cr in 2026",
-          "link": "https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore",
-          "date": "Tue, 29 Dec 2026 12:19:05 GMT"
+          "title": "After Cybersecurity Gaps, RBI Raises Concerns Over Agentic AI Liability in Finance",
+          "link": "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
+          "date": "Wed, 30 Dec 2026 07:34:05 GMT"
         },
         {
-          "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
-          "link": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
-          "date": "Tue, 29 Dec 2026 11:43:28 GMT"
+          "title": "Six Cities and One Crown, How AIM Chess League 2027 Will Work",
+          "link": "https://analyticsindiamag.com/ai-highlights/how-aim-chess-league-2027-works",
+          "date": "Wed, 30 Dec 2026 07:30:00 GMT"
         }
       ],
       "error": null
@@ -464,9 +464,19 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-          "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-          "date": "Tue, 29 Dec 2026 22:09:49 GMT"
+          "title": "AI agents could be tasked with running disinformation drives, experts warn",
+          "link": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+          "date": "Wed, 30 Dec 2026 08:00:16 GMT"
+        },
+        {
+          "title": "How \u2018insidious\u2019 nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+          "link": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+          "date": "Wed, 30 Dec 2026 08:00:16 GMT"
+        },
+        {
+          "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+          "date": "Wed, 30 Dec 2026 08:00:15 GMT"
         },
         {
           "title": "The Last Best Place on the Internet by Richard Cooke review \u2013 how Wikipedia conquered the world",
@@ -477,16 +487,6 @@
           "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
           "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
           "date": "Wed, 30 Dec 2026 06:00:13 GMT"
-        },
-        {
-          "title": "Black Box: The Chatbots | Happy Accident | Ep 3 \u2013 podcast",
-          "link": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
-          "date": "Wed, 30 Dec 2026 03:00:09 GMT"
-        },
-        {
-          "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
-          "date": "Tue, 29 Dec 2026 21:57:03 GMT"
         }
       ],
       "error": null
