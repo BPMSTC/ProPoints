@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:07:32.618446+00:00",
+  "generatedAt": "2026-12-31T09:05:53.726408+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,7 +330,7 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
-          "title": "Andhra Pradesh Offers NVIDIA H100 GPUs at \u20b9100 an Hour to Students, Startups",
+          "title": "Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at \u20b9100 an Hour",
           "link": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
           "date": "Thu, 31 Dec 2026 06:50:43 GMT"
         },
