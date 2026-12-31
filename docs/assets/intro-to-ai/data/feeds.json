@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:09:45.225407+00:00",
+  "generatedAt": "2026-12-31T07:05:53.626712+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,16 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "Andhra Pradesh Offers NVIDIA H100 GPUs at \u20b9100 an Hour to Students, Startups",
+          "link": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+          "date": "Thu, 31 Dec 2026 06:50:43 GMT"
+        },
+        {
+          "title": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
+          "link": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
+          "date": "Thu, 31 Dec 2026 06:40:07 GMT"
+        },
+        {
           "title": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
           "link": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
           "date": "Thu, 31 Dec 2026 06:05:24 GMT"
@@ -343,16 +353,6 @@
           "title": "Zoho Suffers Data Breach After Social Engineering Attack Tricks Employees",
           "link": "https://analyticsindiamag.com/ai-news/zoho-hit-by-data-breach-after-employees-fall-for-social-engineering-attack",
           "date": "Thu, 31 Dec 2026 05:23:26 GMT"
-        },
-        {
-          "title": "CES 2027: Samsung\u2019s Rumoured Humanoid, Intel\u2019s Nova Lake, and Every Big Leak So Far",
-          "link": "https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far",
-          "date": "Thu, 31 Dec 2026 03:39:00 GMT"
-        },
-        {
-          "title": "Indian IT Firms Only Added 120,000 Employees in 2026: Report",
-          "link": "https://analyticsindiamag.com/ai-news/indias-tech-workforce-additions-fall-to-257000-as-it-hiring-slows-report",
-          "date": "Wed, 30 Dec 2026 13:48:36 GMT"
         }
       ],
       "error": null
