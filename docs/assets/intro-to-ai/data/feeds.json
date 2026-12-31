@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:11:35.297443+00:00",
+  "generatedAt": "2026-12-31T04:06:34.606383+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "CES 2027: Samsung\u2019s Rumoured Humanoid, Intel\u2019s Nova Lake, and Every Big Leak So Far",
+          "link": "https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far",
+          "date": "Thu, 31 Dec 2026 03:39:00 GMT"
+        },
+        {
           "title": "Indian IT Firms Only Added 120,000 Employees in 2026: Report",
           "link": "https://analyticsindiamag.com/ai-news/indias-tech-workforce-additions-fall-to-257000-as-it-hiring-slows-report",
           "date": "Wed, 30 Dec 2026 13:48:36 GMT"
@@ -348,11 +353,6 @@
           "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing",
           "link": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
           "date": "Wed, 30 Dec 2026 11:54:29 GMT"
-        },
-        {
-          "title": "After Months of Grim Warnings, Sridhar Vembu Now Sees Silver Lining for Software Jobs",
-          "link": "https://analyticsindiamag.com/ai-news/sridhar-vembu-sees-a-possible-upside-for-software-jobs-in-ais-code-boom",
-          "date": "Wed, 30 Dec 2026 11:52:12 GMT"
         }
       ],
       "error": null
