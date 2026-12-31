@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:05:54.139891+00:00",
+  "generatedAt": "2026-12-31T06:09:45.225407+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,21 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
+          "link": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
+          "date": "Thu, 31 Dec 2026 06:05:24 GMT"
+        },
+        {
+          "title": "Months After Musk's Public Spat, Starlink Clears India Licence But Awaits Allocation",
+          "link": "https://analyticsindiamag.com/ai-news/starlinks-india-entry-moves-ahead-but-spectrum-allocation-remains-pending",
+          "date": "Thu, 31 Dec 2026 05:52:42 GMT"
+        },
+        {
+          "title": "Zoho Suffers Data Breach After Social Engineering Attack Tricks Employees",
+          "link": "https://analyticsindiamag.com/ai-news/zoho-hit-by-data-breach-after-employees-fall-for-social-engineering-attack",
+          "date": "Thu, 31 Dec 2026 05:23:26 GMT"
+        },
+        {
           "title": "CES 2027: Samsung\u2019s Rumoured Humanoid, Intel\u2019s Nova Lake, and Every Big Leak So Far",
           "link": "https://analyticsindiamag.com/ai-trends/ces-2027-samsungs-rumoured-humanoid-intels-nova-lake-and-every-big-leak-so-far",
           "date": "Thu, 31 Dec 2026 03:39:00 GMT"
@@ -338,21 +353,6 @@
           "title": "Indian IT Firms Only Added 120,000 Employees in 2026: Report",
           "link": "https://analyticsindiamag.com/ai-news/indias-tech-workforce-additions-fall-to-257000-as-it-hiring-slows-report",
           "date": "Wed, 30 Dec 2026 13:48:36 GMT"
-        },
-        {
-          "title": "Indian AI Raised $1.7 Bn in 2026\u2014And Left Most Startups Out in the Cold",
-          "link": "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
-          "date": "Wed, 30 Dec 2026 12:14:18 GMT"
-        },
-        {
-          "title": "From Alzheimer\u2019s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups",
-          "link": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule",
-          "date": "Wed, 30 Dec 2026 11:59:08 GMT"
-        },
-        {
-          "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing",
-          "link": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
-          "date": "Wed, 30 Dec 2026 11:54:29 GMT"
         }
       ],
       "error": null
@@ -469,6 +469,11 @@
           "date": "Wed, 30 Dec 2026 19:53:28 GMT"
         },
         {
+          "title": "AI doesn\u2019t scare me. Why? Because humans will always want more | Naomi Alderman",
+          "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+          "date": "Thu, 31 Dec 2026 06:00:42 GMT"
+        },
+        {
           "title": "\u2018Our deep soul need for intimacy gets buried by AI rubble\u2019: Andrew Garfield on cults, daddies and doomsday",
           "link": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
           "date": "Thu, 31 Dec 2026 05:00:44 GMT"
@@ -482,11 +487,6 @@
           "title": "Black Box: The Chatbots | Life Raft | Ep 4 \u2013 podcast",
           "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
           "date": "Thu, 31 Dec 2026 03:00:38 GMT"
-        },
-        {
-          "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-          "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-          "date": "Wed, 30 Dec 2026 16:00:26 GMT"
         }
       ],
       "error": null
