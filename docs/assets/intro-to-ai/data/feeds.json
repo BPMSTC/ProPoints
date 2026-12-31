@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:07:46.172757+00:00",
+  "generatedAt": "2026-12-31T03:11:35.297443+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -469,6 +469,11 @@
           "date": "Wed, 30 Dec 2026 19:53:28 GMT"
         },
         {
+          "title": "Black Box: The Chatbots | Life Raft | Ep 4 \u2013 podcast",
+          "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast",
+          "date": "Thu, 31 Dec 2026 03:00:38 GMT"
+        },
+        {
           "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
           "link": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
           "date": "Wed, 30 Dec 2026 16:00:26 GMT"
@@ -482,11 +487,6 @@
           "title": "Australia\u2019s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
           "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
           "date": "Wed, 30 Dec 2026 14:00:25 GMT"
-        },
-        {
-          "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
-          "link": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3",
-          "date": "Wed, 30 Dec 2026 14:00:23 GMT"
         }
       ],
       "error": null
