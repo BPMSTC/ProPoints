@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:05:14.914976+00:00",
+  "generatedAt": "2026-12-31T23:04:38.740315+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "date": "Thu, 31 Dec 2026 22:35:14 +0000"
+        },
+        {
           "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
           "link": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
           "date": "Thu, 31 Dec 2026 19:33:27 +0000"
@@ -272,11 +277,6 @@
           "title": "Meta\u2019s AI chief Alexandr Wang said humans are \u2018retards\u2019 and predicted they\u2019ll soon become \u2018obsolete\u2019",
           "link": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
           "date": "Wed, 30 Dec 2026 02:13:26 +0000"
-        },
-        {
-          "title": "AI-assisted proof claims to settle part of math\u2019s grand unified theory, the Langlands program",
-          "link": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
-          "date": "Tue, 29 Dec 2026 23:10:52 +0000"
         }
       ],
       "error": null
