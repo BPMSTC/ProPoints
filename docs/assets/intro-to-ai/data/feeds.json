@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:07:41.415116+00:00",
+  "generatedAt": "2026-12-31T13:05:14.960260+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -38,6 +38,11 @@
       "url": "https://magazine.sebastianraschka.com/feed",
       "items": [
         {
+          "title": "The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next",
+          "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+          "date": "Thu, 31 Dec 2026 12:06:14 GMT"
+        },
+        {
           "title": "Is It Still Worth Learning to Code in the Age of AI?",
           "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
           "date": "Mon, 21 Dec 2026 23:10:40 GMT"
@@ -56,11 +61,6 @@
           "title": "How US and Chinese LLMs Build on Each Other",
           "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
           "date": "Sat, 12 Dec 2026 12:21:28 GMT"
-        },
-        {
-          "title": "Understanding Positional Embeddings in Modern LLMs",
-          "link": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-          "date": "Sun, 15 Nov 2026 12:10:37 GMT"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -330,6 +330,11 @@
       "url": "https://analyticsindiamag.com/feed/",
       "items": [
         {
+          "title": "AI Didn\u2019t Just Shake Indian IT Stocks in 2026\u2014It Broke Its Business Model",
+          "link": "https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model",
+          "date": "Thu, 31 Dec 2026 13:00:00 GMT"
+        },
+        {
           "title": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
           "link": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
           "date": "Thu, 31 Dec 2026 10:55:44 GMT"
@@ -348,11 +353,6 @@
           "title": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report",
           "link": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
           "date": "Thu, 31 Dec 2026 06:40:07 GMT"
-        },
-        {
-          "title": "The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook",
-          "link": "https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook",
-          "date": "Thu, 31 Dec 2026 06:05:24 GMT"
         }
       ],
       "error": null
@@ -394,6 +394,16 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Amazon's \u201cindigenous breads,\u201d thought to be a fungus, were actually bread",
+          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "date": "Thu, 31 Dec 2026 13:00:55 +0000"
+        },
+        {
+          "title": "The best cars Ars Technica drove in 2026",
+          "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "date": "Thu, 31 Dec 2026 12:00:03 +0000"
+        },
+        {
           "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
           "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
           "date": "Wed, 30 Dec 2026 21:07:58 +0000"
@@ -407,16 +417,6 @@
           "title": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026",
           "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
           "date": "Wed, 30 Dec 2026 13:00:27 +0000"
-        },
-        {
-          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-          "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-          "date": "Wed, 30 Dec 2026 12:00:04 +0000"
-        },
-        {
-          "title": "Politics overrules personal experience: partisanship and antidepressants",
-          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-          "date": "Tue, 29 Dec 2026 20:41:40 +0000"
         }
       ],
       "error": null
@@ -528,6 +528,11 @@
       "url": "https://futurism.com/categories/ai-artificial-intelligence/feed",
       "items": [
         {
+          "title": "It Seems Like Everyone\u2019s Aunt Got Them Mangled AI Slop Gifts for Christmas",
+          "link": "https://futurism.com/artificial-intelligence/christmas-holiday-mangled-ai-slop-gifts",
+          "date": "Thu, 31 Dec 2026 07:50:00 -0500"
+        },
+        {
           "title": "Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show",
           "link": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
           "date": "Wed, 30 Dec 2026 11:28:20 -0500"
@@ -546,11 +551,6 @@
           "title": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain",
           "link": "https://futurism.com/artificial-intelligence/bad-ai-health-advice-chatbot-engagement",
           "date": "Tue, 29 Dec 2026 10:31:00 -0500"
-        },
-        {
-          "title": "Claude Desktop Caught Gathering Information About Users\u2019 Computers",
-          "link": "https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers",
-          "date": "Mon, 28 Dec 2026 13:59:55 -0500"
         }
       ],
       "error": null
