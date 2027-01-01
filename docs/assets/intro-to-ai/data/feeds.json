@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:08:52.007319+00:00",
+  "generatedAt": "2027-01-01T20:05:08.005228+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "<unknown>:2:1430: mismatched tag"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:2:125: not well-formed (invalid token)"
+      "error": "<unknown>:7:2: mismatched tag"
     },
     {
       "name": "AI News | VentureBeat",
@@ -394,6 +394,11 @@
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "items": [
         {
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "date": "Fri, 01 Jan 2027 19:01:50 +0000"
+        },
+        {
           "title": "Bacterial debris can reset cells' internal clocks",
           "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
           "date": "Fri, 01 Jan 2027 17:01:02 +0000"
@@ -412,11 +417,6 @@
           "title": "Strange prehistoric squid was the chunkiest of its kind",
           "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
           "date": "Fri, 01 Jan 2027 13:00:00 +0000"
-        },
-        {
-          "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-          "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-          "date": "Fri, 01 Jan 2027 12:00:59 +0000"
         }
       ],
       "error": null
