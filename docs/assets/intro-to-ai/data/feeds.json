@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:06:07.288709+00:00",
+  "generatedAt": "2027-01-01T19:08:52.007319+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -254,6 +254,11 @@
       "url": "https://siliconangle.com/category/ai/feed",
       "items": [
         {
+          "title": "2027 will be the year of the AI backlash",
+          "link": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+          "date": "Fri, 01 Jan 2027 15:30:56 +0000"
+        },
+        {
           "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
           "link": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
           "date": "Fri, 01 Jan 2027 02:04:34 +0000"
@@ -267,11 +272,6 @@
           "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
           "link": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
           "date": "Thu, 31 Dec 2026 22:35:14 +0000"
-        },
-        {
-          "title": "2027 will be the year of the AI backlash",
-          "link": "https://siliconangle.com/2026/12/31/2027-will-be-the-year-of-the-ai-backlash/",
-          "date": "Thu, 31 Dec 2026 20:30:56 +0000"
         },
         {
           "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
