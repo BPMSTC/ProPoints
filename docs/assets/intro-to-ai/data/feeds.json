@@ -1,10 +1,15 @@
 {
-  "generatedAt": "2027-01-02T11:04:07.979905+00:00",
+  "generatedAt": "2027-01-02T12:07:34.899571+00:00",
   "feeds": [
     {
       "name": "404 Media",
       "url": "https://www.404media.co/rss",
       "items": [
+        {
+          "title": "Here\u2019s All the Best Undersung Science from 2026",
+          "link": "https://www.404media.co/heres-all-the-best-undersung-science-from-2026/",
+          "date": "Sat, 02 Jan 2027 12:00:00 GMT"
+        },
         {
           "title": "Our favorite moments of 2026",
           "link": "https://www.404media.co/our-favorite-moments-of-2026/",
@@ -24,11 +29,6 @@
           "title": "Sure looks like insider trading",
           "link": "https://www.404media.co/sure-looks-like-insider-trading/",
           "date": "Tue, 29 Dec 2026 15:22:03 GMT"
-        },
-        {
-          "title": "How We Made a Riso-Printed Zine",
-          "link": "https://www.404media.co/how-we-made-a-riso-printed-zine/",
-          "date": "Mon, 28 Dec 2026 14:00:00 GMT"
         }
       ],
       "error": null
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
