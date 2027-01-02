@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T14:04:13.117049+00:00",
+  "generatedAt": "2027-01-02T15:09:12.464825+00:00",
   "feeds": [
     {
       "name": "404 Media",
@@ -101,7 +101,7 @@
       "name": "AI \u2013 AI-TechPark",
       "url": "https://ai-techpark.com/category/ai/feed/",
       "items": [],
-      "error": "<unknown>:2:1430: mismatched tag"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "AI | TechCrunch",
@@ -203,7 +203,7 @@
       "name": "AI News",
       "url": "https://www.artificialintelligence-news.com/feed/rss/",
       "items": [],
-      "error": "<unknown>:7:2: mismatched tag"
+      "error": "<unknown>:2:125: not well-formed (invalid token)"
     },
     {
       "name": "AI News | VentureBeat",
@@ -464,18 +464,13 @@
       "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "items": [
         {
-          "title": "How to speak AI: \u2018meat proxy\u2019, \u2018agentic\u2019 and 38 more terms for surviving our new reality",
-          "link": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-          "date": "Fri, 01 Jan 2027 15:00:23 GMT"
+          "title": "The Inaugural Patriarchy awards: my roundup of the heroes, horrors (and a horse) to watch out for in 2027 | Arwa Mahdawi",
+          "link": "https://www.theguardian.com/commentisfree/2027/jan/02/patriarchy-awards-2027-trump-fifa-democrats-republicans",
+          "date": "Sat, 02 Jan 2027 14:00:50 GMT"
         },
         {
           "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
           "link": "https://www.theguardian.com/technology/video/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-episode-6",
-          "date": "Sat, 02 Jan 2027 14:00:50 GMT"
-        },
-        {
-          "title": "The Inaugural Patriarchy awards: my roundup of the heroes, horrors (and a horse) to watch out for in 2027 | Arwa Mahdawi",
-          "link": "https://www.theguardian.com/commentisfree/2027/jan/02/patriarchy-awards-2027-trump-fifa-democrats-republicans",
           "date": "Sat, 02 Jan 2027 14:00:50 GMT"
         },
         {
@@ -487,6 +482,11 @@
           "title": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
           "link": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
           "date": "Sat, 02 Jan 2027 13:00:50 GMT"
+        },
+        {
+          "title": "The human touch: AI backlash fuels trend for hand-crafted \u2018love-worn\u2019 look",
+          "link": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+          "date": "Sat, 02 Jan 2027 13:00:49 GMT"
         }
       ],
       "error": null
